@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>historia-timelapse — la historia de la ciudad en 3D</title>
+<meta name="description" content="Motor local que convierte la historia de una ciudad en un timelapse 3D: relieve real, edificios de OpenStreetMap que nacen año a año, línea de tiempo y tarjetas con fuente. Ejemplos: Porto Alegre y Florianópolis.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/historia-timelapse/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/historia-timelapse/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/historia-timelapse/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light pre{background:#0e0e14;color:#d6d6e0}
+  body.light pre .c{color:#8a8a98}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code,pre{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro:hover{filter:brightness(1.15)}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:760px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;height:auto;display:block}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(226,162,59,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+  .step>div,.card{min-width:0}
+  p code,li code,td code{overflow-wrap:anywhere}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:1.12rem;margin-bottom:.3em}
+  .step p{color:var(--mut);margin:.2em 0 .7em}
+  .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:680px){.ex{grid-template-columns:1fr}}
+  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .ex figure img{width:100%;height:auto;display:block}
+  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border:none}
+  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+  .phase .d strong{display:block;margin-bottom:.2em}
+  .phase .d span{color:var(--mut);font-size:.92rem}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+  .yt{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .vid h3{margin:.9em 0 .3em}.vid p{color:var(--mut);margin:0}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="emoji">🗺️</span> historia-timelapse</a>
+  <span class="sep">|</span>
+  <span class="clubpro">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <div class="links">
+    <a class="sec" href="#exemplos">Videos</a>
+    <a class="sec" href="#oque">Qué es</a>
+    <a class="sec" href="#fluxo">Cómo funciona</a>
+    <a class="sec" href="#guia">Guía de uso</a>
+    <a class="sec" href="#roadmap">Roadmap</a>
+    <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
+    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/historia-timelapse" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="chip">Timelapse 3D · 100 % local</span>
+      <h1>La historia de la ciudad, creciendo <span class="amb">en el mapa</span></h1>
+      <p class="lead">Desde el primer poblado hasta hoy: la ciudad nace y crece en 3D, con año, población, bandera de cada época y tarjetas con fuente. Sin IA de video y sin costo de render.</p>
+      <div class="cta">
+        <a class="btn" href="#exemplos">Ver los videos</a>
+        <a class="btn ghost" href="#guia">Empezar la guía</a>
+      </div>
+    </div>
+    <figure><img src="../assets/banner-es.jpg" alt="Banner: Historia en 3D"></figure>
+  </div>
+</header>
+
+<section id="resumo" class="resumo"><div class="wrap">
+  <span class="chip">En resumen</span>
+  <p>historia-timelapse es un conjunto de scripts que convierte la historia de una ciudad en un video en 3D, en timelapse. Usa el relieve real del terreno y los edificios de OpenStreetMap: cada edificio "nace" en el año en que se ocupó su barrio, y la ciudad crece en pantalla junto con el contador de población del IBGE. Los acontecimientos aparecen en tarjetas con número, explicación y fuente. Para usarlo necesitas una computadora con tarjeta de video, Python y Node, y una investigación histórica de la ciudad.</p>
+</div></section>
+
+<section id="exemplos"><div class="wrap">
+  <span class="chip">Videos</span>
+  <h2>Los videos</h2>
+  <p class="sub">Hechos con este motor, en el canal Aventuras INEMA (en portugués). Cada ciudad tiene versión sin narración y narrada.</p>
+  <div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px">
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/auBCnC78Xtk" title="Florianópolis — de Desterro a capital" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Florianópolis — de Desterro a capital</h3>
+      <p>6 min: sambaquíes, Dias Velho, fortalezas, azorianos, la invasión española de 1777, los puentes y los rellenos. Narrada: <a href="https://www.youtube.com/watch?v=GBJRZvfHRVU" target="_blank" rel="noopener">aquí</a>. <a href="https://www.youtube.com/watch?v=auBCnC78Xtk" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Ij4KsTN_SB0" title="Río de Janeiro — de 1500 a la metrópoli" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Río de Janeiro — de 1500 a la metrópoli</h3>
+      <p>7 min: tupinambás, Francia Antártica, la Corte en 1808, Imperio y República. Narrada: <a href="https://www.youtube.com/watch?v=Useg7_N_38E" target="_blank" rel="noopener">aquí</a>. <a href="https://www.youtube.com/watch?v=Ij4KsTN_SB0" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/NY7K_vMYLx8" title="Itaguaí — de la aldea al puerto" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Itaguaí — de la aldea al puerto</h3>
+      <p>6 min: de la aldea jesuita a la hacienda de Santa Cruz y al puerto. Narrada: <a href="https://www.youtube.com/watch?v=CNwLpoIqQ_A" target="_blank" rel="noopener">aquí</a>. <a href="https://www.youtube.com/watch?v=NY7K_vMYLx8" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/dalR1xWPFlE" title="Centro de Itaguaí — las calles, de cerca" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Centro de Itaguaí — las calles, de cerca</h3>
+      <p>5 min, con la cámara en las calles y los edificios históricos. Narrada: <a href="https://www.youtube.com/watch?v=XiF00d20oi8" target="_blank" rel="noopener">aquí</a>. <a href="https://www.youtube.com/watch?v=dalR1xWPFlE" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/WzPVdaal1OY" title="Porto Alegre con luz real (Mitsuba)" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Porto Alegre con luz real (Mitsuba)</h3>
+      <p>1min35, narrado: el mismo Porto Alegre con relieve y edificios iluminados por path tracing en la GPU — sombras reales y edificios que suben en el año del barrio. <a href="https://www.youtube.com/watch?v=WzPVdaal1OY" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/MBBZXnTh6Lg" title="Porto Alegre — 1772 a 2024" loading="lazy" allowfullscreen></iframe></div>
+      <h3>Porto Alegre — 1772 a 2024</h3>
+      <p>1min35, narrado (el piloto): fundación, sitios farrapos, la inundación de 1941, el Muro de Mauá y la de 2024. <a href="https://www.youtube.com/watch?v=MBBZXnTh6Lg" target="_blank" rel="noopener">Abrir en YouTube</a></p></div>
+  </div>
+</div></section>
+
+<section id="oque"><div class="wrap">
+  <span class="chip">Qué es</span>
+  <h2>Un motor de historia en mapa 3D</h2>
+  <p class="sub">Datos reales en lugar de imágenes inventadas.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner con los recursos de historia-timelapse" loading="lazy" style="width:100%;display:block"></figure>
+  <div class="grid g3">
+    <div class="card"><h3>🏙️ La ciudad nace año a año</h3><p>Relieve Copernicus de 30 m y edificios de OpenStreetMap (con la base abierta de Microsoft donde el OSM tiene poco). Cada edificio recibe un año según su barrio y la curva de población.</p></div>
+    <div class="card"><h3>📜 Tarjetas con fuente</h3><p>Cada evento tiene título, número grande, explicación y fuente. Año, población (censos del IBGE) y bandera del régimen cambian en la esquina de la pantalla.</p></div>
+    <div class="card"><h3>🎬 Efectos de historia</h3><p>Globo con zoom hasta la ciudad, línea de tiempo, flotas navegando, sitios, fortalezas, puentes dibujados, rellenos que crecen en color e inundaciones que suben.</p></div>
+  </div>
+</div></section>
+
+<section id="fluxo"><div class="wrap">
+  <span class="chip">Cómo funciona</span>
+  <h2>Del dato al video</h2>
+  <p class="sub">Todo corre en tu máquina: deck.gl en Chrome con la GPU, cerca de 0,1 s por cuadro en 1080p.</p>
+  <div class="flow">
+    <span>Investigación histórica</span><span class="arr">→</span>
+    <span>OSM + relieve</span><span class="arr">→</span>
+    <span>Año de cada edificio</span><span class="arr">→</span>
+    <span>Guion (bloques)</span><span class="arr">→</span>
+    <span>Escena</span><span class="arr">→</span>
+    <span>Render + música</span>
+  </div>
+  <div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px">
+    <figure style="margin:0"><img src="../assets/ex-globo.jpg" alt="Apertura con el globo" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Apertura: globo con zoom hasta la ciudad</figcaption></figure>
+    <figure style="margin:0"><img src="../assets/ex-floripa-forte.jpg" alt="Fortaleza de Anhatomirim destacada" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Fortaleza de Anhatomirim (1739) destacada</figcaption></figure>
+    <figure style="margin:0"><img src="../assets/ex-floripa-ufsc.jpg" alt="Florianópolis en 1961" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Florianópolis en 1961: nace la UFSC</figcaption></figure>
+    <figure style="margin:0"><img src="../assets/ex-poa-cheia.jpg" alt="Porto Alegre durante la inundación de 2024" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Porto Alegre, mayo de 2024: el agua vuelve al Centro</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="pre"><div class="wrap">
+  <span class="chip">Requisitos previos</span>
+  <h2>Qué necesitas</h2>
+  <p class="sub">Linux con tarjeta de video, Python 3, Node 20+ y ffmpeg. Los datos son archivos públicos descargados por un script; no hay API ni costo.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Programas</h3><p>Python, Node, ffmpeg y git.</p><pre><span class="k">sudo apt install</span> python3-venv ffmpeg git
+<span class="c"># Node 20+: con nvm (nvm install 20) o NodeSource — el nodejs de apt es antiguo</span></pre></div>
+    <div class="card"><h3>Tarjeta de video</h3><p>El render usa Chrome con la GPU (Vulkan). Sin Vulkan, ejecuta con <code>GL="--use-angle=gl"</code> antes del comando (más lento).</p><pre><span class="c"># ~0,1 s por cuadro en 1080p en una GPU NVIDIA</span></pre></div>
+    <div class="card"><h3>Espacio en disco</h3><p>El recorte regional del OSM pesa cientos de MB (el Sur de Brasil, ~430 MB). Cada bloque de relieve pesa 20–50 MB.</p><pre><span class="c"># todo queda en la carpeta dl/ (fuera de git)</span></pre></div>
+  </div>
+</div></section>
+
+<section id="guia"><div class="wrap">
+  <span class="chip">Guía de uso · paso a paso</span>
+  <h2>Haz el video de tu ciudad</h2>
+  <p class="sub">Cada ciudad vive en <code>cidades/&lt;id&gt;/</code>. Los scripts leen la ciudad mediante la variable <code>CIDADE</code>. Los ejemplos usan Florianópolis (<code>floripa</code>): cámbialo por el id de tu ciudad en todos los comandos y mantén <code>export CIDADE=&lt;id&gt;</code> en la terminal (sin él los scripts usan <code>poa</code>).</p>
+
+  <div class="step"><div class="b">0</div><div>
+    <h3>Descarga el proyecto e instala</h3>
+    <p>Crea el entorno Python (venv = una carpeta con las bibliotecas solo de este proyecto) e instala Playwright, que abre Chrome para grabar los cuadros.</p>
+<pre><span class="k">git clone</span> https://github.com/inematds/historia-timelapse && <span class="k">cd</span> historia-timelapse
+<span class="k">python3 -m venv .venv</span>
+<span class="k">.venv/bin/pip install</span> osmium tifffile imagecodecs \
+    shapely numpy pyproj scipy pillow
+<span class="k">cd motor && npm i && npx playwright install --with-deps chromium && cd ..</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">1</div><div>
+    <h3>Crea la configuración de la ciudad</h3>
+    <p><code>bbox</code> es el rectángulo del mapa en grados: oeste, sur, este, norte (puedes dibujarlo en bboxfinder.com). <code>municipio_osm</code> es el nombre exacto del municipio en OpenStreetMap. <code>centro_antigo</code> es el punto donde empezó la ciudad.</p>
+<pre><span class="c"># cidades/floripa/config.json</span>
+{ "nome": "Florianópolis", "bbox": [-48.80, -27.92, -48.33, -27.33],
+  "pbf": "dl/sul.osm.pbf",
+  "pbf_url": "https://download.geofabrik.de/south-america/brazil/sul-latest.osm.pbf",
+  "municipio_osm": "Florianópolis", "centro_antigo": [-48.5490, -27.5965],
+  "pais_microsoft": "Brazil" }
+<span class="c"># opcionales: "efeitos" (puentes, fuertes, rellenos), "tex" (tamaño de la textura),</span>
+<span class="c"># "agua_baixa_m", "pop_modelo_extra" — mira cidades/floripa/config.json</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">2</div><div>
+    <h3>Descarga los datos públicos</h3>
+    <p>El script descarga el recorte del OSM (formato <code>.pbf</code>), los bloques de relieve que cubren tu <code>bbox</code> y, con <code>--microsoft</code>, los edificios de Microsoft para donde el OSM tiene pocos edificios.</p>
+<pre><span class="k">export CIDADE=floripa</span>
+<span class="k">.venv/bin/python -I scripts/baixar_dados.py</span> --microsoft</pre>
+  </div></div>
+
+  <div class="step"><div class="b">3</div><div>
+    <h3>Haz la investigación histórica</h3>
+    <p>En <code>cidades/&lt;id&gt;/dados/pesquisa/</code> van tres archivos. Copia los de Florianópolis como modelo y cambia el contenido.</p>
+<pre><span class="c"># populacao.json — censos y estimaciones</span>
+{ "serie": [ { "ano": 1872, "pop": 25709, "fonte_url": "https://..." } ] }
+<span class="c"># eventos.json — un evento por ítem, con coordenada y fuente</span>
+{ "eventos": [ { "id": "ponte-hercilio", "ano": 1926, "titulo_curto_PT": "A PONTE HERCÍLIO LUZ",
+    "legenda": "...", "detalhe": "...", "numero_impacto": "821 METROS",
+    "local": { "lat": -27.5935, "lon": -48.5649 }, "fontes": ["https://..."] } ] }
+<span class="c"># bairros_epocas.json — año en que cada barrio empezó a ser ocupado</span>
+{ "bairros": [ { "bairro": "Trindade", "ano_aprox_ocupacao": 1960 } ] }</pre>
+  </div></div>
+
+  <div class="step"><div class="b">4</div><div>
+    <h3>Prepara el mapa</h3>
+    <p>Recorta edificios, agua y barrios, arma el relieve con el mar, da a cada edificio un año de nacimiento y prepara puentes, fuertes y rellenos.</p>
+<pre><span class="k">.venv/bin/python -I scripts/extrai_osm.py</span>   <span class="c"># usa el "pbf" del config</span>
+<span class="k">.venv/bin/python -I scripts/extrai_msbuild.py</span>   <span class="c"># solo si descargaste los edificios de Microsoft</span>
+<span class="k">.venv/bin/python -I scripts/prep_terreno.py</span>
+<span class="k">.venv/bin/python -I scripts/prep_predios.py</span>
+<span class="k">.venv/bin/python -I scripts/modelo_anos.py</span>
+<span class="k">.venv/bin/python -I scripts/extrai_feicoes.py</span>
+<span class="k">.venv/bin/python -I scripts/prep_efeitos.py</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">5</div><div>
+    <h3>Escribe el guion y genera la escena</h3>
+    <p><code>roteiro.json</code> es un objeto con la lista <code>"blocos"</code> (y, si los usas, <code>"linhas"</code>, <code>"fortes"</code>, <code>"areas"</code> y <code>"regimes"</code>). Para una ciudad nueva escribes este archivo a mano, o copias y adaptas <code>cidades/floripa/roteiro_floripa.py</code>, que lo arma a partir de <code>eventos.json</code>. Cada bloque tiene los años (inicio, año del evento, fin), la cámara de salida y de llegada, la duración y la tarjeta. En Florianópolis lo arma <code>roteiro_floripa.py</code> a partir de la investigación; úsalo como modelo.</p>
+<pre><span class="c"># un bloque del roteiro.json</span>
+{ "id": "ponte-hercilio", "anos": [1895, 1926, 1927], "pulo": 2.0, "dur": 9.5,
+  "cam": [ {"lon": -48.552, "lat": -27.600, "zoom": 14, "pitch": 58, "bearing": -40},
+           {"lon": -48.570, "lat": -27.602, "zoom": 13.7, "pitch": 60, "bearing": -70} ],
+  "cartao": { "numero": "821 METROS", "titulo": "A ponte <b>Hercílio Luz</b>",
+              "legenda": "...", "detalhe": "...", "fonte": "IBGE" },
+  "destaca": ["linha:hercilio"] }
+<span class="c"># anos: [inicio, año del evento, fin]; "pulo": segundos en que el tiempo corre hasta el año del evento</span>
+<span class="c"># cam: lon/lat del centro, zoom (12 = barrio, 14 = manzana), pitch (inclinación 0–60), bearing (rumbo en grados)</span>
+<span class="c"># "destaca": "linha:&lt;id&gt;" | "forte:&lt;id&gt;" | "area:&lt;id&gt;" — ids definidos en "efeitos" del config y listados al inicio del guion</span>
+<span class="c"># ajusta la cámara mirando los cuadros del paso 6</span>
+<span class="k">python3</span> cidades/floripa/roteiro_floripa.py
+<span class="k">.venv/bin/python -I scripts/gerar_cena.py</span>   <span class="c"># genera cidades/floripa/cena/cena.js</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">6</div><div>
+    <h3>Revisa algunos cuadros</h3>
+    <p>Graba solo los segundos indicados, para revisar encuadre, tarjetas y efectos antes del video completo.</p>
+<pre><span class="k">cd motor && node render.mjs</span> ../cidades/floripa/cena --quadros 20,60,120 && <span class="k">cd ..</span>
+<span class="c"># las imágenes q_*.jpg quedan en cidades/floripa/cena/</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">7</div><div>
+    <h3>Renderiza, pon la música y une</h3>
+    <p>El render se hace en tramos de 60 s (el navegador se reinicia entre ellos, para que no falte memoria). Pon tus músicas instrumentales (.mp3) en <code>cidades/floripa/musica/</code>; suenan en orden alfabético, en bucle.</p>
+<pre><span class="k">bash motor/render_trechos.sh</span> cidades/floripa/cena cidades/floripa/final/video.mp4
+<span class="k">.venv/bin/python -I scripts/montar_musica.py</span>   <span class="c"># cidades/floripa/final/audio.wav</span>
+<span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio.wav \
+  -map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa.mp4</pre>
+  </div></div>
+
+  <div class="step"><div class="b">8</div><div>
+    <h3>Versión narrada (opcional)</h3>
+    <p>La narración es una capa de audio sobre el mismo video: un texto por bloque en <code>cidades/&lt;id&gt;/narracao.json</code>, encajado al inicio de cada evento. La grabación usa un motor de voz local del autor (<code>cardshorts</code>, fuera de este repositorio); con otra voz, graba un archivo por bloque y completa <code>narracao/tempos.json</code>.</p>
+<pre><span class="c"># narracao/tempos.json, si grabas con otra voz: {"&lt;bloque&gt;": {"dur": 6.2, "wav": "ruta.wav", "texto": "...", "ouvido": "..."}}</span>
+<span class="k">python3 scripts/narrar.py</span>          <span class="c"># solo con cardshorts; con otra voz, sáltalo y llena tempos.json</span>
+<span class="k">python3 scripts/montar_narrada.py</span>   <span class="c"># final/audio-narrado.wav</span>
+<span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio-narrado.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa-narrado.mp4</pre>
+  </div></div>
+  <div class="step"><div class="b">9</div><div>
+    <h3>Render con luz real (opcional, GPU NVIDIA)</h3>
+    <p>El mismo video con el relieve y los edificios iluminados por <em>path tracing</em> en <strong>Mitsuba 3</strong>: sombras entre edificios, aspecto de maqueta y edificios que suben en su año. El motor sigue dibujando encima el HUD, las tarjetas y los efectos. Unos 45 min para 95 s de video (el render normal, ~5 min). Detalles (en portugués): <a href="https://github.com/inematds/historia-timelapse/blob/main/docs/RENDER-LUZ-REAL.md">docs/RENDER-LUZ-REAL.md</a>.</p>
+    <p><strong>Los dos formatos y Blender</strong> (mismo guion, mismas tarjetas y efectos; solo cambian el relieve y los edificios):</p>
+    <ul>
+      <li><strong>Estándar</strong> (deck.gl en Chrome): 0,07–0,11 s por cuadro. Porto Alegre (95 s) en ~5 min, Florianópolis (6 min) en ~17 min. Es el de todo video y toda revisión.</li>
+      <li><strong>Luz real</strong> (Mitsuba + motor encima): ~0,75–0,95 s por cuadro. Porto Alegre en ~45 min, Florianópolis en ~3 h (estimado). Versión destacada, después de aprobar la estándar.</li>
+      <li><strong>Blender</strong> (no usado): aquí corre solo por procesador, ~40 s por cuadro. Porto Alegre tardaría ~32 h y Florianópolis ~5 días. No hay Blender oficial con GPU para Linux ARM64.</li>
+    </ul>
+<pre><span class="k">.venv/bin/pip install</span> mitsuba==3.9.1 drjit==1.5.0 mapbox-earcut
+<span class="k">bash motor/render_luz.sh</span> cidades/floripa/cena cidades/floripa/final/floripa-mitsuba-video.mp4 64</pre>
+  </div></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <span class="chip">Roadmap</span>
+  <h2>Próximos pasos</h2>
+  <p class="sub">Lo que ya existe y lo que viene.</p>
+  <div class="phase"><div class="tag">Hecho</div><div class="d"><strong>Porto Alegre e Florianópolis</strong><span>Motor con globo, línea de tiempo, tarjetas con fuente, inundaciones, sitios, fortalezas, puentes y rellenos.</span></div></div>
+  <div class="phase"><div class="tag">Nuevo</div><div class="d"><strong>Luz real con Mitsuba (GPU)</strong><span>Sombras y luz de maqueta por path tracing. <a href="https://github.com/inematds/historia-timelapse/blob/main/docs/RENDER-GPU-ALTERNATIVAS.md">Comparación medida: deck.gl × Blender × Mitsuba</a> (en portugués).</span></div></div>
+  <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Versión con imágenes antiguas</strong><span>Grabados y fotos históricas de dominio público entrando junto con los eventos.</span></div></div>
+  <div class="phase"><div class="tag">Después</div><div class="d"><strong>Más ciudades y skill</strong><span>Convertir el flujo en una skill para hacer una ciudad nueva solo con la investigación.</span></div></div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div class="pill">deck.gl</div><div class="pill">OpenStreetMap</div><div class="pill">Copernicus DEM</div><div class="pill">Playwright</div>
+    <p style="margin-top:18px">historia-timelapse · datos abiertos, render local ·
+      <a href="https://github.com/inematds/historia-timelapse">inematds/historia-timelapse</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+  </div>
+</footer>
+<script>
+  (function(){
+    var KEY='historia-timelapse-theme'; // cambia historia-timelapse por el nombre del proyecto
+    var b=document.body, t=document.getElementById('themeToggle');
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      localStorage.setItem(KEY, light?'light':'dark');
+    });
+  })();
+</script>
+</body>
+</html>

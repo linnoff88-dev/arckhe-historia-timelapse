@@ -1,0 +1,32 @@
+{
+ "nome": "Porto Alegre",
+ "bbox": [
+  -51.36,
+  -30.3,
+  -50.95,
+  -29.9
+ ],
+ "pbf": "dl/sul.osm.pbf",
+ "municipio_osm": "Porto Alegre",
+ "centro_antigo": [
+  -51.2306,
+  -30.0333
+ ],
+ "agua_baixa_m": 6.0,
+ "feicoes": {
+  "muro": {
+   "nome_osm": "Muro da Mauá"
+  },
+  "aterro": {
+   "bairros_osm": [
+    "Praia de Belas"
+   ]
+  }
+ },
+ "pbf_url": "https://download.geofabrik.de/south-america/brazil/sul-latest.osm.pbf",
+ "musicas": [
+  "~/projetos/output/musicas/balao-exploracao-20260818/faixa-1.mp3",
+  "~/projetos/output/musicas/balao-exploracao-20260818/faixa-2.mp3"
+ ],
+ "km_lon": 96.3
+}
