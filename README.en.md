@@ -1,6 +1,6 @@
 # historia-timelapse
 
-[![historia-timelapse](guia/assets/banner-en.jpg)](https://inematds.github.io/historia-timelapse/guia/en/)
+[![historia-timelapse](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ historia-timelapse is a set of scripts that turns the history of a city into a 3
 
 ## 📖 Guide
 
-Full guide (landing + step by step): **https://inematds.github.io/historia-timelapse/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/
 
 ## 🎬 Videos
 
-[Aventuras INEMA](https://www.youtube.com/@aventurasinema) channel (in Portuguese). Each city comes in a version without narration (cards and music) and a narrated one.
+[Aventuras ARCKHÉ](https://www.youtube.com/@aventurasARCKHÉ) channel (in Portuguese). Each city comes in a version without narration (cards and music) and a narrated one.
 
 - **Florianópolis** — from Desterro to capital (6 min): no narration https://www.youtube.com/watch?v=auBCnC78Xtk · narrated https://www.youtube.com/watch?v=GBJRZvfHRVU
 - **Rio de Janeiro** — from 1500 to the metropolis (7 min): no narration https://www.youtube.com/watch?v=Ij4KsTN_SB0 · narrated https://www.youtube.com/watch?v=Useg7_N_38E
@@ -69,4 +69,4 @@ Details (in Portuguese): measured comparison per city in [docs/RENDER-GPU-ALTERN
 - `cidades/<id>/` — `config.json`, `dados/pesquisa/` (population, events, neighborhoods, regimes, images), `roteiro.json`, `cena/`
 - Heavy data (`dl/`, extracts, binaries, videos) stays out of git and is rebuilt by the scripts.
 
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://ARCKHÉ AI

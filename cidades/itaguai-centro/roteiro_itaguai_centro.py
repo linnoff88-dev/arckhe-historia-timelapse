@@ -201,7 +201,7 @@ blocos = [
      "futuro": {"de": 0.05, "nasce": 3.0, "atraso": 0.6, "fica_ate_fim": True, "elementos": FUT["elementos"]},
      "cartao": {"numero": "2050", "titulo": "Como <b>poderia ser</b>", "legenda": "Uma visão imaginada, não é projeto oficial: o centro com sombra, trem e casarões vivos",
                 "detalhe": "Árvores nas ruas, telhados verdes e painéis solares, um VLT até a estação-castelo e a Matriz restaurada. Oficial hoje é o porto: terminal ITG02 e a ampliação do Tecar.",
-                "fonte": "visão INEMA (imaginação); planos do porto: Jornal de Brasília, Datamar News", "local": list(MZ)}, "pulso": False},
+                "fonte": "visão ARCKHÉ (imaginação); planos do porto: Jornal de Brasília, Datamar News", "local": list(MZ)}, "pulso": False},
     {"id": "fecho", "anos": [2050, 2050], "cam": [FUTURO2, FUTURO], "dur": 14.0},
 ]
 ROT = {"capela-1688": None, "caridade-1858": None,
@@ -255,7 +255,7 @@ roteiro = {
     "titulo": "O centro de Itaguaí, em 3D",
     "hud_de_bloco": "capela-1688",
     "linha": {"de": 1680, "ate": 2050},
-    "fim": {"titulo": "Centro de Itaguaí", "sub": "1729 – 2050?", "marca": "INEMA<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
+    "fim": {"titulo": "Centro de Itaguaí", "sub": "1729 – 2050?", "marca": "ARCKHÉ<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
     "longe": {"auto": True},
     "popRotulo": "hab. no município",
     "teto": [[1680, 8], [1900, 10], [1940, 14], [1970, 24], [2000, 40]],

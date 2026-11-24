@@ -1,11 +1,11 @@
 # PLANO — historia-timelapse
 
 ## Origem (21/10/2026)
-O Nei pediu para aprender a fazer histórias de cidades em timelapse 3D. Análise da forma: `docs/ANALISE-FORMATO.md`. Piloto: Porto Alegre, para o canal Aventuras INEMA (lives26).
+O Nei pediu para aprender a fazer histórias de cidades em timelapse 3D. Análise da forma: `docs/ANALISE-FORMATO.md`. Piloto: Porto Alegre, para o canal Aventuras ARCKHÉ (lives26).
 
 ## O que já existe
 - Motor completo e dados de Porto Alegre (ver README).
-- Piloto narrado de ~95 s em 4 versões (bot v3: msg 2189, 2191, 2197, 2199). **A v4 foi publicada no lives10 (eventosextremos-inema) em 21/10 a pedido do Nei: https://www.youtube.com/watch?v=MBBZXnTh6Lg** (link no inemaytbot, msg 2537).
+- Piloto narrado de ~95 s em 4 versões (bot v3: msg 2189, 2191, 2197, 2199). **A v4 foi publicada no lives10 (eventosextremos-ARCKHÉ) em 21/10 a pedido do Nei: https://www.youtube.com/watch?v=MBBZXnTh6Lg** (link no ARCKHÉytbot, msg 2537).
 - 4 revisões independentes (notas 6, 6, 7,5 e 8); a v4 foi aprovada pelo revisor e **reprovada pelo Nei** → `CORRECOES-NEI.md`.
 
 ## Decisões da conversa de 21/10 (ainda não executadas)

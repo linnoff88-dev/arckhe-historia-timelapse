@@ -2421,7 +2421,7 @@ window.CENA = {
  "fim": {
   "titulo": "A construção de Brasília",
   "sub": "1892 Cruls demarca → 1956 Novacap → 41 meses de obra → 21/4/1960 → 2,8 milhões em 2022",
-  "marca": "INEMA<span>.CLUB</span>",
+  "marca": "ARCKHÉ<span>.CLUB</span>",
   "fica": true,
   "escuro": 0.25,
   "dura": 7.0

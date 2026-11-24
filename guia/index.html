@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>historia-timelapse — a história da cidade em 3D</title>
 <meta name="description" content="Motor local que transforma a história de uma cidade num timelapse 3D: relevo real, prédios do OpenStreetMap nascendo ano a ano, linha do tempo e cartões com fonte. Exemplos: Porto Alegre e Florianópolis.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/historia-timelapse/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/historia-timelapse/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/historia-timelapse/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -110,9 +110,9 @@
   <a class="brand" href="#top"><span class="emoji">🗺️</span> historia-timelapse</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#exemplos">Vídeos</a>
@@ -122,7 +122,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/historia-timelapse" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/historia-timelapse" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -150,7 +150,7 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Vídeos</span>
   <h2>Os vídeos</h2>
-  <p class="sub">Feitos com este motor, no canal Aventuras INEMA. Cada cidade tem versão sem narração e narrada.</p>
+  <p class="sub">Feitos com este motor, no canal Aventuras ARCKHÉ. Cada cidade tem versão sem narração e narrada.</p>
   <div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px">
     <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/auBCnC78Xtk" title="Florianópolis — de Desterro à capital" loading="lazy" allowfullscreen></iframe></div>
       <h3>Florianópolis — de Desterro à capital</h3>
@@ -225,7 +225,7 @@
   <div class="step"><div class="b">0</div><div>
     <h3>Baixe o projeto e instale</h3>
     <p>Cria o ambiente Python (venv = uma pasta com as bibliotecas só deste projeto) e instala o Playwright, que abre o Chrome para gravar os quadros.</p>
-<pre><span class="k">git clone</span> https://github.com/inematds/historia-timelapse && <span class="k">cd</span> historia-timelapse
+<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/historia-timelapse && <span class="k">cd</span> historia-timelapse
 <span class="k">python3 -m venv .venv</span>
 <span class="k">.venv/bin/pip install</span> osmium tifffile imagecodecs \
     shapely numpy pyproj scipy pillow
@@ -321,7 +321,7 @@
   </div></div>
   <div class="step"><div class="b">9</div><div>
     <h3>Render com luz real (opcional, GPU NVIDIA)</h3>
-    <p>O mesmo vídeo com o relevo e os prédios iluminados por <em>path tracing</em> no <strong>Mitsuba 3</strong>: sombras entre os prédios, volume de maquete e prédios subindo no ano deles. O motor desenha por cima o HUD, os cartões e os efeitos, como sempre. Leva ~45 min para 95 s de vídeo (o render normal, ~5 min). Detalhes: <a href="https://github.com/inematds/historia-timelapse/blob/main/docs/RENDER-LUZ-REAL.md">docs/RENDER-LUZ-REAL.md</a>.</p>
+    <p>O mesmo vídeo com o relevo e os prédios iluminados por <em>path tracing</em> no <strong>Mitsuba 3</strong>: sombras entre os prédios, volume de maquete e prédios subindo no ano deles. O motor desenha por cima o HUD, os cartões e os efeitos, como sempre. Leva ~45 min para 95 s de vídeo (o render normal, ~5 min). Detalhes: <a href="https://github.com/linnoff88-dev/historia-timelapse/blob/main/docs/RENDER-LUZ-REAL.md">docs/RENDER-LUZ-REAL.md</a>.</p>
     <p><strong>Os dois formatos e o Blender</strong> (mesmo roteiro, mesmos cartões e efeitos; muda só o relevo e os prédios):</p>
     <ul>
       <li><strong>Padrão</strong> (deck.gl no Chrome): 0,07–0,11 s por quadro. Porto Alegre (95 s) em ~5 min, Florianópolis (6 min) em ~17 min. É o de todo vídeo e toda revisão.</li>
@@ -338,7 +338,7 @@
   <h2>Próximos passos</h2>
   <p class="sub">O que já existe e o que vem.</p>
   <div class="phase"><div class="tag">Feito</div><div class="d"><strong>Porto Alegre e Florianópolis</strong><span>Motor com globo, linha do tempo, cartões com fonte, cheias, cercos, fortalezas, pontes e aterros.</span></div></div>
-  <div class="phase"><div class="tag">Novo</div><div class="d"><strong>Luz real com Mitsuba (GPU)</strong><span>Sombras e luz de maquete por path tracing. <a href="https://github.com/inematds/historia-timelapse/blob/main/docs/RENDER-GPU-ALTERNATIVAS.md">Comparação medida: deck.gl × Blender × Mitsuba</a>.</span></div></div>
+  <div class="phase"><div class="tag">Novo</div><div class="d"><strong>Luz real com Mitsuba (GPU)</strong><span>Sombras e luz de maquete por path tracing. <a href="https://github.com/linnoff88-dev/historia-timelapse/blob/main/docs/RENDER-GPU-ALTERNATIVAS.md">Comparação medida: deck.gl × Blender × Mitsuba</a>.</span></div></div>
   <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Versão com imagens antigas</strong><span>Gravuras e fotos históricas em domínio público entrando junto dos eventos.</span></div></div>
   <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais cidades e skill</strong><span>Transformar o fluxo numa skill para fazer uma cidade nova só com a pesquisa.</span></div></div>
 </div></section>
@@ -347,8 +347,8 @@
   <div class="wrap">
     <div class="pill">deck.gl</div><div class="pill">OpenStreetMap</div><div class="pill">Copernicus DEM</div><div class="pill">Playwright</div>
     <p style="margin-top:18px">historia-timelapse · dados abertos, render local ·
-      <a href="https://github.com/inematds/historia-timelapse">inematds/historia-timelapse</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/historia-timelapse">linnoff88-dev/historia-timelapse</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 <script>

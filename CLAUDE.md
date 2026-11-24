@@ -7,9 +7,9 @@ Timelapse 3D da história de cidades (mapa real + prédios do OSM + cartões com
 - Toda cidade sai em 3 fases, todas publicadas: 1 sem narração (música); 2 com a narração do Nei por cima; 3 com o avatar do Nei embaixo da bandeira. Plano e estado de Florianópolis em `cidades/floripa/FASES.md` (fase 1 publicada, fases 2 e 3 a fazer).
 
 ## Regras do projeto
-- Commits e push: conta **inematds** (`inematds <inematds@gmail.com>`).
+- Commits e push: conta **linnoff88-dev** (`linnoff88-dev <linnoff88-dev@gmail.com>`).
 - Tudo local: sem API paga. Downloads de arquivos públicos (Geofabrik, Copernicus DEM, Wikimedia Commons) são permitidos; consultas a APIs (IBGE, Wikipédia, Overpass) precisam de autorização do Nei.
-- Design INEMA: ler `~/projetos/inema-design/DESIGN.md` e `video/*` antes de mudar o visual.
+- Design ARCKHÉ: ler `~/projetos/ARCKHÉ-design/DESIGN.md` e `video/*` antes de mudar o visual.
 - Todo número na tela tem fonte escrita; divergências entre fontes ficam em `dados/pesquisa/RESUMO.md`.
 - Mostrar quadros-chave ao Nei antes do render completo (e seguir trabalhando, sem esperar resposta); publicar (Aventuras, lives26) só com OK dele.
 - **Cidade nova: o Nei aprova antes de qualquer publicação (22/10/2026).** Ele vê a fase 1 primeiro ("na fase 1 a gente vê como fica"). Com o OK: a fase 2 (narrada) é publicada direto no lives26 e a fase 1 entra na fila (`python3 ~/projetos/wifi/fila-cidades/fila_cidades.py --add <mp4> --nome "..." --plano|--contexto ...`, 3 por dia às 9, 15 e 21 h). Sem OK, nada sobe.

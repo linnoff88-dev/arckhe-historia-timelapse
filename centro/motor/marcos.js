@@ -736,7 +736,7 @@ function coresDe(m, dest) {
   const cm = m.cor ? (typeof m.cor === 'string' ? P[m.cor] || hex(m.cor) : m.cor.map(v => v / 255)) : null;
   const base = { moldura: cm || (ARQ_MOLD[m.tipo] || P.azul), parede: m.parede ? (P[m.parede] || hex(m.parede)) : undefined,
     telha: m.telha ? (P[m.telha] || hex(m.telha)) : undefined, telha2: m.telha ? esc(P[m.telha] || hex(m.telha), .88) : undefined };
-  if (dest) base.moldura = P.amb;   // destaque: molduras/cunhais/cruz em amarelo INEMA
+  if (dest) base.moldura = P.amb;   // destaque: molduras/cunhais/cruz em amarelo ARCKHÉ
   return base;
 }
 const ARQ_MOLD = { estacao: P.tijolo, prefeitura: P.branco, coreto: P.verde, estacao_castelo: P.branco, chafariz: P.verdeEscuro, moderno: P.concretoFut, catedral_moderna: P.ocre, claustro: P.azul };

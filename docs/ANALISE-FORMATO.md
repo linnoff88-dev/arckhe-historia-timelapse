@@ -1,4 +1,4 @@
-# História em timelapse 3D: como o formato funciona e o plano INEMA
+# História em timelapse 3D: como o formato funciona e o plano ARCKHÉ
 
 Análise de um timelapse 3D de cidade usado como referência de forma (ritmo, câmera, cartões, contador).
 
@@ -74,13 +74,13 @@ Os vídeos mais antigos têm de 4 a 6 min e os mais novos, de 9 a 14 min. O form
 
 ## 4. Nossa versão: com narração (pedido do Nei, 21/10)
 
-O original é mudo. **A versão INEMA terá narração**, e isso muda o desenho:
+O original é mudo. **A versão ARCKHÉ terá narração**, e isso muda o desenho:
 - **O roteiro vira a espinha do vídeo.** Cada cartão vira um trecho narrado de 8 a 15 s. Entre os cartões, a música respira e o tempo acelera sem fala.
 - **A duração é medida pela fala**, e não o contrário: primeiro o áudio narrado, depois a curva de tempo e de câmera ajustada a ele (mesma lógica do explicavideos).
-- **Voz:** voz do Nei local (inemavox chatterbox `nei`, como no Alerta Sul; sem custo).
+- **Voz:** voz do Nei local (ARCKHÉvox chatterbox `nei`, como no Alerta Sul; sem custo).
 - **Avatar (opcional):** HeyGen pelo estúdio, nunca em tela cheia. Pode abrir em meia tela e depois ficar em PiP, mas o mapa é a estrela. Precisa de OK por produção.
 - **O cartão continua na tela** (título e uma linha), porque reforça a fala e funciona sem som.
-- **EN/ES** depois, pelo `inema-traduz` e com as vozes dos idiomas, como nos explicavideos.
+- **EN/ES** depois, pelo `ARCKHÉ-traduz` e com as vozes dos idiomas, como nos explicavideos.
 
 ## 5. Como fazer: o motor
 
@@ -118,11 +118,11 @@ Escopo do piloto: uma cidade, **60–90 s**, **5–6 eventos**, 16:9 (o 9:16 vem
 | 4 | Quadro único | 1 PNG com terreno, cidade, HUD e cartão | Olho e `DESIGN.md` (cores, Sora/serifa, contraste) |
 | 5 | Curva de tempo e câmera | Rascunho em baixa resolução sem efeitos | Ano e população batem com os dados; câmera dentro do `camera.md` |
 | 6 | Recursos dos eventos | Noite, fogo, água etc. por evento | Cada cartão tem o seu recurso visual |
-| 7 | Música e mixagem | Trilha do inemavox, voz na frente, sem whoosh | Escuta |
+| 7 | Música e mixagem | Trilha do ARCKHÉvox, voz na frente, sem whoosh | Escuta |
 | 8 | Render final e QA | `final.mp4` | Revisor independente (Agent novo) e nota no `revisor-nota.py` |
 | 9 | Registrar o método | Guardar como **skill** ("historia-timelapse") depois que o piloto for aprovado | Segunda cidade feita só pela skill |
 
-Antes da etapa 4, ler `~/projetos/inema-design/DESIGN.md`, `video/style.md`, `video/camera.md` e `memoria/correcoes.md`.
+Antes da etapa 4, ler `~/projetos/ARCKHÉ-design/DESIGN.md`, `video/style.md`, `video/camera.md` e `memoria/correcoes.md`.
 
 ## 8. Decisões abertas (do Nei)
 

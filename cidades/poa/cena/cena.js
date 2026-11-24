@@ -714,7 +714,7 @@ window.CENA = {
  "fim": {
   "titulo": "Porto Alegre · 250 anos",
   "sub": "duas vezes debaixo d'água · 1772 → 2024",
-  "marca": "INEMA<span>.</span>CLUB",
+  "marca": "ARCKHÉ<span>.</span>CLUB",
   "dura": 4,
   "escuro": 0.55,
   "fica": true,

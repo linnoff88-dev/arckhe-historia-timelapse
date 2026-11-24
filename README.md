@@ -1,6 +1,6 @@
-﻿# historia-timelapse
+# historia-timelapse
 
-[![historia-timelapse](guia/assets/banner.jpg)](https://inematds.github.io/historia-timelapse/guia/)
+[![historia-timelapse](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -10,11 +10,11 @@ O historia-timelapse Ã© um conjunto de scripts que transforma a histÃ³ria de
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/historia-timelapse/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## ðŸŽ¬ VÃ­deos
 
-Canal [Aventuras INEMA](https://www.youtube.com/@aventurasinema). Cada cidade sai em versÃ£o sem narraÃ§Ã£o (cartÃµes e mÃºsica) e narrada.
+Canal [Aventuras ARCKHÉ](https://www.youtube.com/@aventurasARCKHÉ). Cada cidade sai em versÃ£o sem narraÃ§Ã£o (cartÃµes e mÃºsica) e narrada.
 
 - **FlorianÃ³polis** â€” de Desterro Ã  capital (6 min): sem narraÃ§Ã£o https://www.youtube.com/watch?v=auBCnC78Xtk Â· narrada https://www.youtube.com/watch?v=GBJRZvfHRVU
 - **Rio de Janeiro** â€” de 1500 Ã  metrÃ³pole (7 min): sem narraÃ§Ã£o https://www.youtube.com/watch?v=Ij4KsTN_SB0 Â· narrada https://www.youtube.com/watch?v=Useg7_N_38E
@@ -51,7 +51,7 @@ O motor nÃ£o tem nada preso a uma cidade ou paÃ­s: tudo o que muda fica em `
 | 9 | Fase 2 (narrada) | `narracao.json` â†’ `narrar.py` â†’ `qa_narracao.py` â†’ `montar_narrada.py` (mesmo vÃ­deo, outra trilha) | âš™ï¸ |
 | 10 | Fase 3 (avatar) | avatar do Nei no estÃºdio HeyGen (OK por produÃ§Ã£o) â†’ `montar_avatar.py` | ðŸ§  |
 | 11 | Publicar | com OK do Nei: fase 2 direto no lives26 (`yt-pubx publicar â€¦ --canal lives26`), fase 1 na fila (`fila_cidades.py --add`) | âš™ï¸ |
-| 12 | Avisar | 540p no bot v3 (`~/projetos/r7ex/bin/enviar_bot_v3.mjs`), link no inemaytbot | âš™ï¸ |
+| 12 | Avisar | 540p no bot v3 (`~/projetos/r7ex/bin/enviar_bot_v3.mjs`), link no ARCKHÉytbot | âš™ï¸ |
 
 ## Os dois formatos de vÃ­deo (e o Blender)
 
@@ -83,8 +83,8 @@ Detalhes: comparaÃ§Ã£o medida por cidade em [docs/RENDER-GPU-ALTERNATIVAS.md
 - `cidades/<id>/` â€” `config.json`, `dados/pesquisa/` (populaÃ§Ã£o, eventos, bairros, regimes, imagens), `roteiro.json`, `cena/`
 - Dados pesados (`dl/`, recortes, binÃ¡rios, vÃ­deos) ficam fora do git e sÃ£o regenerados pelos scripts.
 
-INEMA.CLUB Â· https://inema.club
+ARCKHÉ AI Â· https://ARCKHÉ AI
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

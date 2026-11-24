@@ -179,7 +179,7 @@ roteiro = {
     "titulo": "Florianópolis — de Desterro à capital, em 3D",
     "hud_de_bloco": I["cab"],
     "linha": {"de": 1500, "ate": 2024},
-    "fim": {"titulo": "Florianópolis", "sub": "1673 – 2024", "marca": "INEMA<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
+    "fim": {"titulo": "Florianópolis", "sub": "1673 – 2024", "marca": "ARCKHÉ<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
     "longe": {"oeste": -48.66, "terra": [112, 120, 72], "mar": [62, 99, 143]},
     "regimes": [
         {"ano": 1500, "nome": "Terra dos carijós", "bandeira": "portugal"},

@@ -2,7 +2,7 @@
 
 Plano de design + como integrar. Motor desta versão: `centro/motor/` (cópia; `motor/` original não é tocado).
 Gerador: `centro/motor/marcos.js`. Vitrine: `centro/motor/vitrine.html` + `vitrine.mjs` → `centro/vitrine/*.jpg`.
-Antes de mexer no visual: `~/projetos/inema-design/DESIGN.md`, `video/style.md`, `video/camera.md`, `memoria/correcoes.md`.
+Antes de mexer no visual: `~/projetos/ARCKHÉ-design/DESIGN.md`, `video/style.md`, `video/camera.md`, `memoria/correcoes.md`.
 
 ## 1. Linguagem visual — "maquete de arquiteto"
 - Low-poly com cor sólida por face (sem textura), luz direcional + sombra projetada no chão. Lê bem em 1080p entre zoom 18 e 20 e não briga com o terreno (satélite esverdeado) nem com o HUD preto/amarelo.

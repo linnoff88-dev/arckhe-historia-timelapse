@@ -1,6 +1,6 @@
 Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como capa.png, formato PAISAGEM 16:9 (o maior tamanho horizontal disponível).
 
-Cena: um panorama aéreo cinematográfico e realista que funde, da esquerda para a direita, as três capitais do Brasil num só horizonte, ao entardecer:
+Cena: um panorama aéreo cARCKHÉtográfico e realista que funde, da esquerda para a direita, as três capitais do Brasil num só horizonte, ao entardecer:
 - à esquerda, Salvador colonial: a escarpa da Cidade Alta sobre a Baía de Todos os Santos, casario e igrejas barrocas com torres, caravelas portuguesas na baía;
 - no centro, o Rio de Janeiro: a Baía de Guanabara com o Pão de Açúcar e um paço colonial de dois andares junto ao cais, veleiros;
 - à direita, Brasília: o Congresso Nacional (as duas torres gêmeas em H, a cúpula e a cuia) no planalto vermelho do cerrado, céu amplo.

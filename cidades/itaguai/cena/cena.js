@@ -2740,7 +2740,7 @@ window.CENA = {
  "fim": {
   "titulo": "Itaguaí",
   "sub": "1818 – 2024",
-  "marca": "INEMA<span>.CLUB</span>",
+  "marca": "ARCKHÉ<span>.CLUB</span>",
   "fica": true,
   "escuro": 0.25,
   "dura": 7.0

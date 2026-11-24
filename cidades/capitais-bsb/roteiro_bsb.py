@@ -150,7 +150,7 @@ roteiro = {
     "hud_de_bloco": "jk-primeira-visita-1956",
     "linha": linha_completa(),
     "popRotulo": "habitantes no DF",
-    "fim": {"titulo": "As 3 capitais do Brasil", "sub": "Salvador 1549 → Rio 1763: ouro e fronteira sul → Brasília 1960: interiorizar e unir o país", "marca": "INEMA<span>.CLUB</span>",
+    "fim": {"titulo": "As 3 capitais do Brasil", "sub": "Salvador 1549 → Rio 1763: ouro e fronteira sul → Brasília 1960: interiorizar e unir o país", "marca": "ARCKHÉ<span>.CLUB</span>",
             "fica": True, "escuro": 0.25, "dura": 7.0},
     "longe": {"auto": True},
     "regimes": REGIMES,

@@ -199,7 +199,7 @@ roteiro = {
     "titulo": "Rio de Janeiro — da baía à metrópole, em 3D",
     "hud_de_bloco": "rio-de-janeiro-1502",
     "linha": {"de": 1500, "ate": 2024},
-    "fim": {"titulo": "Rio de Janeiro", "sub": "1565 – 2024", "marca": "INEMA<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
+    "fim": {"titulo": "Rio de Janeiro", "sub": "1565 – 2024", "marca": "ARCKHÉ<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
     "longe": {"auto": True},
     "regimes": [
         {"ano": 1500, "nome": "Terra dos tupinambás", "bandeira": "portugal"},
