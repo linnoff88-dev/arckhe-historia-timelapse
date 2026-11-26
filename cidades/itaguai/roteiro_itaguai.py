@@ -1,6 +1,6 @@
-"""Monta cidades/itaguai/roteiro.json a partir de dados/pesquisa/eventos.json + direção visual de cada evento.
-Vídeo SEM narração: o cartão conta a história (título, número de impacto, legenda, detalhe, fonte).
-Padrão copiado de cidades/floripa/roteiro_floripa.py (aprovado em 22/10/2026).
+"""Monta cidades/itaguai/roteiro.json a partir de dados/pesquisa/eventos.json + direçêo visual de cada evento.
+Vídeo SEM narraçêo: o cartêo conta a história (título, número de impacto, legenda, detalhe, fonte).
+Padrêo copiado de cidades/floripa/roteiro_floripa.py (aprovado em 22/10/2026).
 Uso: python3 cidades/itaguai/roteiro_itaguai.py"""
 import json
 import math
@@ -79,7 +79,7 @@ blocos = [
     bloco("tupinambas", [1500, 1500], C0, BAIA, 9.5, numero="SÉC. XVI", titulo="A terra dos <b>tupinambás</b>", pulso_r=2500),
     bloco("nome-tupi", [1500, 1500], BAIA, CENTRO_L, 9.0, numero="ITÁ · KÛÁ · 'Y", titulo="Itaguaí, nome <b>tupi</b>"),
     bloco("sesmaria-1556", [1500, 1556, 1557], CENTRO_L, SANTACRUZ, 8.5, pulo=1.5, destaque=2,
-          frota={"de": [-43.62, -23.06], "para": [-43.70, -22.96], "n": 1, "r": 110, "dura": 6, "rotulo": "Cristóvão Monteiro", "sub": "1556 · sesmaria"}),
+          frota={"de": [-43.62, -23.06], "para": [-43.70, -22.96], "n": 1, "r": 110, "dura": 6, "rotulo": "Cristóvêo Monteiro", "sub": "1556 · sesmaria"}),
     bloco("jesuitas-1589", [1557, 1589, 1590], SANTACRUZ, SANTACRUZ, 8.5, pulo=1.2, destaque=2),
     bloco("jaguaramenom", [1590, 1620, 1621], SANTACRUZ, ITACURUCA, 9.0, pulo=1.0, destaque=1,
           frota={"de": [-43.95, -22.97], "para": [-43.90, -22.925], "n": 5, "r": 40, "dura": 5, "icone": "canoa", "rotulo": "Aldeia indígena", "sub": "da ilha para o continente"}),
@@ -126,7 +126,7 @@ ROT = {"aldeia-itinga": ("ALDEIA DE ITINGA", -43.775, -22.852), "aldeia-desce-17
        "mangaratiba-1831": ("MANGARATIBA", -44.0406, -22.9597), "seropedica-1995": ("SEROPÉDICA", -43.7078, -22.7439),
        "paracambi-1960": ("PARACAMBI ↑", -43.72, -22.64), "inga-1962": ("INGÁ", -43.8469, -22.9295),
        "nuclep-1975": ("NUCLEP", -43.8282, -22.8832), "porto-1982": ("PORTO DE ITAGUAÍ", -43.835, -22.925),
-       "prosub-2008": ("BASE DE SUBMARINOS", -43.8469, -22.9295), "rio-sp-1928": ("RIO–SÃO PAULO", -43.70, -22.765),
+       "prosub-2008": ("BASE DE SUBMARINOS", -43.8469, -22.9295), "rio-sp-1928": ("RIO–SêO PAULO", -43.70, -22.765),
        "rio-santos-1974": ("RIO–SANTOS", -43.86, -22.89), "arco-2014": ("ARCO METROPOLITANO", -43.74, -22.78)}
 ALTO = {"jaguaramenom": 320, "porto-1982": 300, "prosub-2008": 200}   # rótulos acima dos morros
 EP = json.load(open(f"{AQUI}/assets/epoca/indice.json"))

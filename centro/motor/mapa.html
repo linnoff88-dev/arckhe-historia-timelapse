@@ -92,7 +92,7 @@
 <div id="fim" style="position:absolute;inset:0;background:#0c0c10;opacity:0"></div>
 <div id="fimt" class="sombra"><div class="t"></div><div class="s"></div><div class="m"></div></div>
 <div id="marca" class="sombra">ARCKHÉ<i>.</i>CLUB</div>
-<div id="visao"><b>VISÃO DE FUTURO</b><small>imaginação, não é projeto aprovado</small></div>
+<div id="visao"><b>VISêO DE FUTURO</b><small>imaginaçêo, nêo é projeto aprovado</small></div>
 <script>
 const C = window.CENA;
 const EXZ = C.exz || 1.6, EXB = C.exb || 1.5;
@@ -148,7 +148,7 @@ async function carrega() {
   const ANO = new Float32Array(await buf('pred_ano.f32'));
   const n = D.ALT.length, nv = POS.length / 3;
   for (let i = 2; i < POS.length; i += 3) POS[i] *= EXZ;
-  const rf = await fetch('assets/pred_fim.f32');   // versão centro: ano em que o prédio some (cidade futura)
+  const rf = await fetch('assets/pred_fim.f32');   // versêo centro: ano em que o prédio some (cidade futura)
   const FIM = rf.ok ? new Float32Array(await rf.arrayBuffer()) : null;
   const anoV = new Float32Array(nv * 2), cor = new Uint8Array(nv * 3);
   for (let p = 0; p < n; p++) {
@@ -156,7 +156,7 @@ async function carrega() {
     const alto = Math.min(1, D.ALT[p] / 40);
     const PAST = [[234, 226, 206], [228, 206, 196], [236, 222, 178], [204, 216, 224], [206, 222, 208], [238, 236, 230], [224, 198, 176], [232, 214, 214]];
     const pc = PAST[Math.floor(h * PAST.length)], v = 0.94 + 0.06 * ((p * 7919 % 13) / 13);
-    const c = C.predios_neutros ? pc.map(x => Math.min(255, x * v + alto * 6))   // versão centro: casario em pastel discreto, marcos coloridos
+    const c = C.predios_neutros ? pc.map(x => Math.min(255, x * v + alto * 6))   // versêo centro: casario em pastel discreto, marcos coloridos
       : [lerp(226, 238, h) + alto * 10, lerp(122, 150, h) + alto * 70, lerp(58, 82, h) + alto * 80];
     for (let v = INI[p]; v < INI[p + 1]; v++) { anoV[2 * v] = ANO[p]; anoV[2 * v + 1] = FIM ? FIM[p] : 9e4; cor.set(c, v * 3); }
   }
@@ -177,11 +177,11 @@ async function carrega() {
     D.paises = topojson.feature(mundo, mundo.objects.countries).features;
     const rs = await fetch('assets/' + (G0.subdiv_arquivo || 'brasil-uf.geojson'));   // estados/províncias do país (opcional)
     D.ufs = rs.ok ? (await rs.json()).features : [];
-    for (const f of D.ufs) if (d3.geoArea(f) > 2 * Math.PI) {   // anel na orientação errada = "o mundo menos o estado"
+    for (const f of D.ufs) if (d3.geoArea(f) > 2 * Math.PI) {   // anel na orientaçêo errada = "o mundo menos o estado"
       const g = f.geometry; const inv = pol => pol.map(r => r.slice().reverse());
       g.coordinates = g.type === 'Polygon' ? inv(g.coordinates) : g.coordinates.map(inv); }
   }
-  if (C.globos) $('cartao').style.zIndex = 2;   // globo no meio do vídeo: o cartão fica por cima dele
+  if (C.globos) $('cartao').style.zIndex = 2;   // globo no meio do vídeo: o cartêo fica por cima dele
   if ((C.globos || [C.globo]).some(g => g && g.raster)) {
     const dados = async src => { const im = new Image(); im.src = src; await im.decode(); const c = document.createElement('canvas');
       c.width = im.width; c.height = im.height; const x = c.getContext('2d'); x.drawImage(im, 0, 0); return { w: im.width, h: im.height, d: x.getImageData(0, 0, im.width, im.height).data }; };
@@ -216,7 +216,7 @@ function camadas(t) {
   const [w0, s0, e0, n0] = D.T.bbox;
   const lg = C.longe;   // fundo além do recorte: auto (terra = contorno dos países, mar no resto) ou legado (terra a oeste de lg.oeste)
   const ret = [[w0 - 1, s0 - 1, -3], [e0 + 1, s0 - 1, -3], [e0 + 1, n0 + 1, -3], [w0 - 1, n0 + 1, -3]];
-  const luzC = c => c.map(v => Math.min(255, v * ((lg && lg.luz) || 1.45)));   // o fundo não recebe luz: clareia como o terreno iluminado
+  const luzC = c => c.map(v => Math.min(255, v * ((lg && lg.luz) || 1.45)));   // o fundo nêo recebe luz: clareia como o terreno iluminado
   const longe = lg && lg.auto ? [{ p: ret, c: lg.mar || luzC(D.T.cor_agua || [43, 68, 99]) }, ...D.longeTerra.map(p => ({ p, c: lg.terra || luzC(D.T.cor_terra || [77, 83, 50]) }))]
     : lg ? [{ p: [[w0 - 1, s0 - 1, -3], [lg.oeste, s0 - 1, -3], [lg.oeste, n0 + 1, -3], [w0 - 1, n0 + 1, -3]], c: lg.terra },
                       { p: [[lg.oeste, s0 - 1, -3], [e0 + 1, s0 - 1, -3], [e0 + 1, n0 + 1, -3], [lg.oeste, n0 + 1, -3]], c: lg.mar }]
@@ -289,7 +289,7 @@ function camadas(t) {
         jointRounded: true, updateTriggers: { getColor: dest } }));
     }
   }
-  // MARCOS históricos e cidade futura (versão centro: centro/motor/marcos.js)
+  // MARCOS históricos e cidade futura (versêo centro: centro/motor/marcos.js)
   if (window.MARCOS) L.push(...window.MARCOS.camadas(t, ano, C, D, { terreno: EXT_TERRA }));
   // LEGADO (POA): aterro único e muro
   if (C.aterro && D.F.aterro && ano < C.aterro.ano1) {
@@ -468,9 +468,9 @@ function html(t) {
   const hud = C.hud_de ?? 0, kh = clamp01((t - hud) / 0.8);
   $('ano').innerHTML = `<small>ano</small>${Math.floor(ano)}`;
   const fut = C.futuro && t >= C.futuro.t0 - 0.3;
-  $('ano').innerHTML = fut ? `<small>visão</small>${Math.floor(ano)}?` : $('ano').innerHTML;
-  $('pop').innerHTML = fut ? `—<span>imaginação</span>` : ano < C.pop[0][0] ? `—<span>sem contagem</span>` : `${(C.popArredAte && ano < C.popArredAte) ? '~' + fmt(Math.round(popEm(ano) / (popEm(ano) > 20000 ? 1000 : 100)) * (popEm(ano) > 20000 ? 1000 : 100)) : fmt(popEm(ano))}<span>${C.popRotulo || 'habitantes'}</span>`;
-  $('popf').textContent = fut ? 'visão imaginada · não é dado nem projeto oficial' : ano >= (C.ultimoCenso || 2022) ? `último censo: ${C.ultimoCenso || 2022} · fonte: IBGE` : 'fonte: IBGE e estimativas históricas';
+  $('ano').innerHTML = fut ? `<small>visêo</small>${Math.floor(ano)}?` : $('ano').innerHTML;
+  $('pop').innerHTML = fut ? `—<span>imaginaçêo</span>` : ano < C.pop[0][0] ? `—<span>sem contagem</span>` : `${(C.popArredAte && ano < C.popArredAte) ? '~' + fmt(Math.round(popEm(ano) / (popEm(ano) > 20000 ? 1000 : 100)) * (popEm(ano) > 20000 ? 1000 : 100)) : fmt(popEm(ano))}<span>${C.popRotulo || 'habitantes'}</span>`;
+  $('popf').textContent = fut ? 'visêo imaginada · nêo é dado nem projeto oficial' : ano >= (C.ultimoCenso || 2022) ? `último censo: ${C.ultimoCenso || 2022} · fonte: IBGE` : 'fonte: IBGE e estimativas históricas';
   const r = [...C.regimes].reverse().find(x => ano >= x.ano) || C.regimes[0];
   if ($('regnome').textContent !== r.nome) { $('regnome').textContent = r.nome; $('bandeira').innerHTML = `<img src="assets/bandeiras/${r.bandeira}.svg">`; }
   linhaDoTempo(t, ano);
@@ -513,7 +513,7 @@ function html(t) {
     svg += `<line x1="${x}" y1="${y}" x2="${ex}" y2="${ey2 + 24}" stroke="#FACC15" stroke-width="3" opacity="${a.o}"/><circle cx="${x}" cy="${y}" r="7" fill="#FACC15" opacity="${a.o}"/>`;
     htm += `<div class="et" style="left:${ex}px;top:${ey2}px;opacity:${a.o}">${a.txt}${a.sub ? `<small>${a.sub}</small>` : ''}</div>`;
   }
-  // SETAS NA TELA (opcional): direção de um lugar fora do mapa (Rio, Anápolis...), em posição fixa da tela
+  // SETAS NA TELA (opcional): direçêo de um lugar fora do mapa (Rio, Anápolis...), em posiçêo fixa da tela
   for (const st of (C.setasTela || [])) if (t >= st.t0 && t <= st.t1)
     htm += `<div class="et" style="left:${st.x}px;top:${st.y}px;opacity:${Math.min(1, (t - st.t0) / .5, (st.t1 - t) / .5)}">${st.texto}${st.sub ? `<small>${st.sub}</small>` : ''}</div>`;
   lin.innerHTML = svg; ch.innerHTML = htm;

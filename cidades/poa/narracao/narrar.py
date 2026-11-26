@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Grava uma fala por bloco do roteiro com a voz do Nei (motor do cardshorts: chatterbox nei, confere por
-transcrição e corta o fim). Acelera com atempo, mede e grava narracao/tempos.json {id: {dur, wav, texto}}."""
+transcriçêo e corta o fim). Acelera com atempo, mede e grava narracao/tempos.json {id: {dur, wav, texto}}."""
 import json, subprocess, sys
 from pathlib import Path
 

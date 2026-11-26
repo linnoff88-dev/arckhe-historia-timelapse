@@ -1,5 +1,5 @@
 """Recorta do OSM (recorte regional do config "pbf") o que o timelapse da cidade precisa.
-Níveis administrativos do config: "nivel_municipio" (padrão "8") e "nivel_bairro" (padrão "10", convenção do Brasil).
+Níveis administrativos do config: "nivel_municipio" (padrêo "8") e "nivel_bairro" (padrêo "10", convençêo do Brasil).
 
 Saída em dados/brutos/: predios.json, agua.geojson, ruas.geojson, bairros.geojson, municipio.geojson
 Uso: CIDADE=<id> .venv/bin/python -I scripts/extrai_osm.py [pbf] [saida]

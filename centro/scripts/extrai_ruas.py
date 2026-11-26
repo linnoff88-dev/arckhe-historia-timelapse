@@ -1,4 +1,4 @@
-"""Versão centro: TODAS as ruas (highway=*) e praças/parques/igrejas do recorte → dados/brutos/ruas_todas.geojson, areas.geojson
+"""Versêo centro: TODAS as ruas (highway=*) e praças/parques/igrejas do recorte → dados/brutos/ruas_todas.geojson, areas.geojson
 Uso: CIDADE=itaguai-centro .venv/bin/python -I centro/scripts/extrai_ruas.py"""
 import json, os, sys
 import osmium

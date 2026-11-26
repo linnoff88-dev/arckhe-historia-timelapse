@@ -1,4 +1,4 @@
-"""Caminhos e configuração da cidade ativa (env CIDADE obrigatório: cidades/<CIDADE>/config.json)."""
+"""Caminhos e configuraçêo da cidade ativa (env CIDADE obrigatório: cidades/<CIDADE>/config.json)."""
 import json
 import os
 

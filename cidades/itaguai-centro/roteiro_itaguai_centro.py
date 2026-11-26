@@ -1,6 +1,6 @@
-"""Monta cidades/itaguai-centro/roteiro.json — versão CENTRO de Itaguaí (centro histórico, prédios históricos, cidade futura).
-Não confundir com cidades/itaguai (história do município). Motor: centro/motor (cópia), cena: centro/scripts/gerar_cena.py.
-Vídeo SEM narração (fase 1): o cartão conta a história. Padrão de cidades/itaguai/roteiro_itaguai.py.
+"""Monta cidades/itaguai-centro/roteiro.json — versêo CENTRO de Itaguaí (centro histórico, prédios históricos, cidade futura).
+Nêo confundir com cidades/itaguai (história do município). Motor: centro/motor (cópia), cena: centro/scripts/gerar_cena.py.
+Vídeo SEM narraçêo (fase 1): o cartêo conta a história. Padrêo de cidades/itaguai/roteiro_itaguai.py.
 Uso: python3 cidades/itaguai-centro/roteiro_itaguai_centro.py"""
 import json
 import math
@@ -56,11 +56,11 @@ def titulo(e, n=1):
     return " ".join(pal[:k]) + " <b>" + " ".join(pal[k:]) + "</b>"
 
 
-BASTIDOR = re.compile(r"não ach|Não ach|sem documento primário|provável erro|fontes divergem|sem foto|A fonte só diz")
+BASTIDOR = re.compile(r"nêo ach|Nêo ach|sem documento primário|provável erro|fontes divergem|sem foto|A fonte só diz")
 
 
 def limpa(txt):   # tira da tela as frases de bastidor (a dúvida fica no RESUMO.md)
-    txt = re.sub(r"\s*\((?:data|ano) não achad[ao]\)", "", txt)
+    txt = re.sub(r"\s*\((?:data|ano) nêo achad[ao]\)", "", txt)
     return " ".join(f for f in re.split(r"(?<=[.])\s+", txt) if not BASTIDOR.search(f)).strip()
 
 
@@ -82,7 +82,7 @@ import numpy as np
 CH = np.load(f"{AQUI}/dados/chao.npy"); CFG = json.load(open(f"{AQUI}/config.json")); BW, BS, BE, BN = CFG["bbox"]
 
 
-def zc(lon, lat):   # chão (m) na grade do relevo
+def zc(lon, lat):   # chêo (m) na grade do relevo
     c = int(np.clip((lon - BW) / (BE - BW) * CH.shape[1], 0, CH.shape[1] - 1)); r = int(np.clip((BN - lat) / (BN - BS) * CH.shape[0], 0, CH.shape[0] - 1))
     return round(float(CH[r, c]), 2)
 
@@ -97,9 +97,9 @@ MARCOS = [
     {"id": "candeeiro", "tipo": "casa", "lon": -43.7774, "lat": -22.8644, "rumo": 240, "raio_limpa": 22, "larg": 14, "comp": 10, "cor": "vinho", "ano": 1841, "rotulo": "Casa do Candeeiro", "sub": "casa térrea colonial", "alt_rotulo": 10},
     {"id": "chafariz", "tipo": "chafariz", "lon": -43.7778, "lat": -22.8640, "rumo": 240, "raio_limpa": 12, "larg": 3.5, "comp": 3.5, "ano": 1847, "rotulo": "Chafariz", "sub": "1847 · Estrada Real", "alt_rotulo": 7},
     {"id": "paco", "tipo": "sobrado", "lon": -43.77815, "lat": -22.8663, "rumo": 60, "larg": 16, "comp": 12, "cor": "verde", "ano": 1880, "rotulo": "Paço da Câmara", "sub": "1880 · local aproximado", "alt_rotulo": 15},
-    {"id": "estacao", "tipo": "estacao_castelo", "lon": -43.777518, "lat": -22.874347, "rumo": 30, "larg": 26, "comp": 10, "plataforma": True, "ano": 1910, "rotulo": "Estação-castelo", "sub": "1910 · hoje Casa de Cultura", "alt_rotulo": 16},
+    {"id": "estacao", "tipo": "estacao_castelo", "lon": -43.777518, "lat": -22.874347, "rumo": 30, "larg": 26, "comp": 10, "plataforma": True, "ano": 1910, "rotulo": "Estaçêo-castelo", "sub": "1910 · hoje Casa de Cultura", "alt_rotulo": 16},
     {"id": "coreto", "tipo": "coreto", "lon": -43.7789, "lat": -22.8677, "rumo": 90, "rumo_fixo": 90, "raio": 4.2, "raio_limpa": 20, "ano": 1943, "rotulo": "Coreto", "sub": "1943 · adro da Matriz", "alt_rotulo": 9},
-    {"id": "patronato", "tipo": "moderno", "lon": -43.77968, "lat": -22.86735, "rumo": 90, "larg": 26, "comp": 14, "andares": 3, "estatua": True, "ano": 1962, "pronto": 1968, "rotulo": "Patronato São José", "sub": "prédio de 1968", "alt_rotulo": 16},
+    {"id": "patronato", "tipo": "moderno", "lon": -43.77968, "lat": -22.86735, "rumo": 90, "larg": 26, "comp": 14, "andares": 3, "estatua": True, "ano": 1962, "pronto": 1968, "rotulo": "Patronato Sêo José", "sub": "prédio de 1968", "alt_rotulo": 16},
     {"id": "catedral", "tipo": "catedral_moderna", "lon": -43.778562, "lat": -22.869189, "rumo": 90, "larg": 22, "comp": 30, "ano": 1985, "rotulo": "Catedral nova", "sub": "Rua Coronel Freitas", "alt_rotulo": 22},
     {"id": "casapai", "tipo": "casarao", "lon": -43.77224, "lat": -22.87337, "rumo": 0, "larg": 18, "comp": 13, "raio_limpa": 32, "cor": "verde", "ano": 2007, "rotulo": "Instituto Casa do Pai", "sub": "2007 · Monte Serrat", "alt_rotulo": 11},
 ]
@@ -142,7 +142,7 @@ FUT = json.load(open(f"{AQUI}/futuro_auto.json")) if os.path.exists(f"{AQUI}/fut
 C0 = cam(-43.7780, -22.8690, 16.0, 0, 0)
 blocos = [
     {"id": "capa", "anos": [1680, 1680], "cam": [C0, C0], "dur": 5.5,
-     "capa": {"kicker": "Itaguaí · Rio de Janeiro", "titulo": "O <b>centro</b> de Itaguaí", "sub": "A Matriz, os casarões, a estação-castelo e a cidade que pode vir", "segura": 5.5, "some": 0.8}},
+     "capa": {"kicker": "Itaguaí · Rio de Janeiro", "titulo": "O <b>centro</b> de Itaguaí", "sub": "A Matriz, os casarões, a estaçêo-castelo e a cidade que pode vir", "segura": 5.5, "some": 0.8}},
     {"id": "globo", "anos": [1680, 1680], "cam": [C0, C0], "dur": 9.0, "corte": True,
      "globo": {"raster": True, "uf": "RJ", "uf_de": 1500, "uf_ate": 60000, "br_ate": 9000, "some": 1.2,
                "chaves": [[0, {"lon": -30, "lat": -6, "ls": 5.95}], [0.3, {"lon": -42, "lat": -16, "ls": 6.6}],
@@ -165,17 +165,17 @@ blocos = [
     bloco("chafariz-1847", [1842, 1847, 1848], CENTRO, BOCAIUVA, 9.0, pulo=0.6, titulo="O <b>chafariz</b>", destaca=["marco:chafariz"]),
     bloco("caridade-1858", [1848, 1858.8, 1859], BOCAIUVA, CENTRO, 8.5, pulo=0.6, titulo="Casa de <b>Caridade</b>"),
     bloco("quintino-casa-1873", [1859, 1873, 1874], CENTRO, BOCAIUVA, 9.0, pulo=0.8, titulo="O sobrado de <b>Quintino</b>",
-          detalhe="Sobrado de 2 andares e 11 janelas, com balcão de ferro. A tradição o liga a Quintino Bocaiúva e à Guarda do Imperador."),
+          detalhe="Sobrado de 2 andares e 11 janelas, com balcêo de ferro. A tradiçêo o liga a Quintino Bocaiúva e à Guarda do Imperador."),
     bloco("biblioteca-1880", [1874, 1880.9, 1881], BOCAIUVA, PACO, 9.0, pulo=0.6, titulo="A casa <b>de leitura</b>", destaque=2, destaca=["marco:paco"]),
     bloco("cidade-1892", [1881, 1892.4, 1893], PACO, CENTRO, 8.5, pulo=0.8, titulo="Vira <b>cidade</b>",
           detalhe="Decreto estadual 1-A, de 3 de junho de 1892. Com o fim do café, as febres e a perda de terras, o município encolhe: de 17 mil para menos de 13 mil moradores."),
-    bloco("estacao-1910", [1893, 1910.87, 1911], CENTRO, ESTACAO, 10.0, pulo=1.2, titulo="A estação-<b>castelo</b>", destaca=["marco:estacao", "linha:trem"]),
+    bloco("estacao-1910", [1893, 1910.87, 1911], CENTRO, ESTACAO, 10.0, pulo=1.2, titulo="A estaçêo-<b>castelo</b>", destaca=["marco:estacao", "linha:trem"]),
     bloco("coreto-1943", [1911, 1943, 1944], ESTACAO, ADRO, 9.0, pulo=1.2, titulo="O <b>coreto</b>", destaca=["marco:coreto"]),
-    bloco("patronato-1953", [1944, 1953.5, 1954], ADRO, MORRO, 9.0, pulo=0.6, titulo="Patronato <b>São José</b>", destaque=2, destaca=["marco:colegio"]),
+    bloco("patronato-1953", [1944, 1953.5, 1954], ADRO, MORRO, 9.0, pulo=0.6, titulo="Patronato <b>Sêo José</b>", destaque=2, destaca=["marco:colegio"]),
     bloco("pracas-anos50", [1954, 1955, 1956], MORRO, PRACAS, 9.0, pulo=0.3,
           chamadas=[{"lon": -43.77868, "lat": -22.86989, "z": 3, "texto": "Praça Vicente Cicarino", "sub": "antiga Praça 5 de Julho"},
-                    {"lon": -43.777913, "lat": -22.870063, "z": 3, "texto": "Praça Barão de Tefé", "sub": "anos 1950"}], numero="ANOS 1950", titulo="As praças <b>novas</b>",
-          detalhe="Praça Barão de Teffé e Praça 5 de Julho (hoje Vicente Cicarino), no pé do morro da Matriz."),
+                    {"lon": -43.777913, "lat": -22.870063, "z": 3, "texto": "Praça Barêo de Tefé", "sub": "anos 1950"}], numero="ANOS 1950", titulo="As praças <b>novas</b>",
+          detalhe="Praça Barêo de Teffé e Praça 5 de Julho (hoje Vicente Cicarino), no pé do morro da Matriz."),
     bloco("colegio-demolido-1961", [1956, 1961, 1962], PRACAS, PATRONATO, 9.5, pulo=0.6, titulo="O colégio vem <b>abaixo</b>", destaque=2,
           destaca=["marco:colegio", "marco:patronato"], tom={"cor": "#6a5a5a", "forca": 0.22}),
     bloco("relogio-1967", [1962, 1967, 1968], MORRO2, cam(-43.7796, -22.8676, 19.3, 50, 60), 8.5, pulo=0.6, titulo="O relógio <b>de sol</b>", destaque=2,
@@ -187,21 +187,21 @@ blocos = [
     bloco("tombamento-2006", [2006.3, 2006.4, 2006.6], ESTACAO2, MORRO2, 9.0, pulo=0.3, titulo="Matriz <b>tombada</b>", destaca=["marco:matriz"]),
     {"id": "casa-do-pai-2007", "anos": [2006.6, 2007.45, 2008], "pulo": 0.4, "cam": [MORRO2, CASAPAI], "dur": 9.0, "destaca": ["marco:casapai"],
      "cartao": {"numero": "2007", "titulo": "Instituto <b>Casa do Pai</b>",
-                "legenda": "Associação social fundada em 11 de junho de 2007 no Monte Serrat, a 600 m da Matriz",
-                "detalhe": "Não é prédio histórico: é uma obra social do bairro, na Rua Prefeito José Maria de Brito, no Monte Serrat.",
+                "legenda": "Associaçêo social fundada em 11 de junho de 2007 no Monte Serrat, a 600 m da Matriz",
+                "detalhe": "Nêo é prédio histórico: é uma obra social do bairro, na Rua Prefeito José Maria de Brito, no Monte Serrat.",
                 "fonte": "Mapa das OSCs (Ipea); site do Instituto", "local": [-43.77224, -22.87337]}},
     bloco("fachadas-2019", [2008, 2019, 2020], CASAPAI, BOCAIUVA, 9.0, pulo=1.0, titulo="Fachadas <b>pintadas</b>", destaca=["marco:chafariz"]),
     bloco("quintino-interdita-2023", [2020, 2023.4, 2024], BOCAIUVA, cam(-43.7776, -22.8650, 18.4, 55, -20), 9.0, pulo=0.6, titulo="A casa de Quintino <b>cai</b>", destaque=2,
           tom={"cor": "#6a4a4a", "forca": 0.25}),
     {"id": "hoje", "anos": [2024, 2025], "cam": [CENTRO, ALTO], "dur": 9.0,
      "cartao": {"numero": "116.841", "titulo": "Itaguaí <b>hoje</b>", "legenda": "Habitantes do município no Censo 2022; o centro cabe num raio de 700 m em volta da Matriz",
-                "detalhe": "No mapa, cada prédio do OpenStreetMap e da Microsoft nasce no ano estimado do bairro; os marcos históricos são desenhos a partir de fotos, sem medidas oficiais.",
+                "detalhe": "No mapa, cada prédio do OpenStreetMap e da Microsoft nasce no ano estimado do bairro; os marcos históricos sêo desenhos a partir de fotos, sem medidas oficiais.",
                 "fonte": "IBGE, Censo 2022; OpenStreetMap; Microsoft Building Footprints", "local": list(MZ)}, "pulso": False},
     {"id": "futuro", "anos": [2025, 2050, 2050], "pulo": 1.5, "cam": [ALTO, FUTURO2], "dur": 16.0, "chega": 0.25,
      "futuro": {"de": 0.05, "nasce": 3.0, "atraso": 0.6, "fica_ate_fim": True, "elementos": FUT["elementos"]},
-     "cartao": {"numero": "2050", "titulo": "Como <b>poderia ser</b>", "legenda": "Uma visão imaginada, não é projeto oficial: o centro com sombra, trem e casarões vivos",
-                "detalhe": "Árvores nas ruas, telhados verdes e painéis solares, um VLT até a estação-castelo e a Matriz restaurada. Oficial hoje é o porto: terminal ITG02 e a ampliação do Tecar.",
-                "fonte": "visão ARCKHÉ (imaginação); planos do porto: Jornal de Brasília, Datamar News", "local": list(MZ)}, "pulso": False},
+     "cartao": {"numero": "2050", "titulo": "Como <b>poderia ser</b>", "legenda": "Uma visêo imaginada, nêo é projeto oficial: o centro com sombra, trem e casarões vivos",
+                "detalhe": "Árvores nas ruas, telhados verdes e painéis solares, um VLT até a estaçêo-castelo e a Matriz restaurada. Oficial hoje é o porto: terminal ITG02 e a ampliaçêo do Tecar.",
+                "fonte": "visêo ARCKHÉ (imaginaçêo); planos do porto: Jornal de Brasília, Datamar News", "local": list(MZ)}, "pulso": False},
     {"id": "fecho", "anos": [2050, 2050], "cam": [FUTURO2, FUTURO], "dur": 14.0},
 ]
 ROT = {"capela-1688": None, "caridade-1858": None,
@@ -212,7 +212,7 @@ IMG = {"graham-1823": {"src": f"{EPD}/graham_1823.jpg", "legenda": "A vila de It
        "vila-1818": {"src": f"{EPD}/graham_1823.jpg", "legenda": "Igreja e colégio no alto, 1823", "credito": "Maria Graham · 1823 · domínio público (Wikimedia Commons)"},
        "cidade-1892": {"src": f"{EPD}/carta_1870.jpg", "legenda": "Carta náutica da Baía de Sepetiba, 1870", "credito": "Almirantado britânico · 1870 · domínio público (Wikimedia Commons)"},
        "estacao-1910": {"src": f"{EPD}/planta_efcb_1890.jpg", "legenda": "Planta da Estrada de Ferro Central, 1890", "credito": "Arquivo Nacional · 1890 · domínio público (Wikimedia Commons)"},
-       "casa-cultura-2006": {"src": f"{EPD}/castelo_2021.jpg", "legenda": "A estação-castelo, hoje Casa de Cultura (2021)", "credito": "Almanaque Lusofonista · 2021 · domínio público (Wikimedia Commons)"},
+       "casa-cultura-2006": {"src": f"{EPD}/castelo_2021.jpg", "legenda": "A estaçêo-castelo, hoje Casa de Cultura (2021)", "credito": "Almanaque Lusofonista · 2021 · domínio público (Wikimedia Commons)"},
        "se-1980": {"src": f"{EPD}/catedral_2017.jpg", "legenda": "A catedral nova, Rua Coronel Freitas (2017)", "credito": "Hierarchicus · 2017 · CC BY-SA 4.0 (Wikimedia Commons)"}}
 for b in blocos:
     if b["id"] in IMG:
@@ -225,7 +225,7 @@ for b in blocos:
                         "itens": [f"{EPD}/{x}" for x in ("graham_1823.jpg", "carta_1870.jpg", "planta_efcb_1890.jpg", "castelo_2021.jpg", "catedral_2017.jpg")],
                         "creditos": "Maria Graham (1823), Almirantado britânico (1870), Arquivo Nacional (1890), Almanaque Lusofonista (2021), Hierarchicus (2017, CC BY-SA 4.0) · via Wikimedia Commons"}
 
-# câmera mira a altura do chão (position z no viewState), senão prédio em morro sai do quadro
+# câmera mira a altura do chêo (position z no viewState), senêo prédio em morro sai do quadro
 for b in blocos:
     for c in b["cam"]:
         c["z"] = round(zc(c["lon"], c["lat"]) * 1.6, 2)

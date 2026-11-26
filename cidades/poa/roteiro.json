@@ -125,8 +125,8 @@
   },
   {
    "id": "cerco",
-   "fala": "Na Revolução Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até 1840, e ganha o título de Leal e Valerosa.",
-   "tts": "Na Revolução Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até mil oitocentos e quarenta, e ganha o título de Leal e Valerosa.",
+   "fala": "Na Revoluçêo Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até 1840, e ganha o título de Leal e Valerosa.",
+   "tts": "Na Revoluçêo Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até mil oitocentos e quarenta, e ganha o título de Leal e Valerosa.",
    "anos": [
     1773,
     1836,
@@ -174,8 +174,8 @@
   },
   {
    "id": "cresce",
-   "fala": "Chegam o trem, o bonde, as fábricas. Em 1940, já são 272 mil moradores.",
-   "tts": "Chegam o trem, o bonde, as fábricas. Em mil novecentos e quarenta, já são duzentos e setenta e dois mil moradores.",
+   "fala": "Chegam o trem, o bonde, as fábricas. Em 1940, já sêo 272 mil moradores.",
+   "tts": "Chegam o trem, o bonde, as fábricas. Em mil novecentos e quarenta, já sêo duzentos e setenta e dois mil moradores.",
    "anos": [
     1841,
     1940.0,
@@ -206,8 +206,8 @@
   },
   {
    "id": "cheia1941",
-   "fala": "Então, em maio de 1941, o Guaíba sobe até 4 metros e 76. Setenta mil pessoas perdem a casa.",
-   "tts": "Então, em maio de mil novecentos e quarenta e um, o Guaíba sobe até quatro metros e setenta e seis. Setenta mil pessoas perdem a casa.",
+   "fala": "Entêo, em maio de 1941, o Guaíba sobe até 4 metros e 76. Setenta mil pessoas perdem a casa.",
+   "tts": "Entêo, em maio de mil novecentos e quarenta e um, o Guaíba sobe até quatro metros e setenta e seis. Setenta mil pessoas perdem a casa.",
    "anos": [
     1941.3,
     1941.42
@@ -305,8 +305,8 @@
   },
   {
    "id": "pico",
-   "fala": "Em 2010, Porto Alegre passa de um milhão e quatrocentos mil moradores.",
-   "tts": "Em dois mil e dez, Porto Alegre passa de um milhão e quatrocentos mil moradores.",
+   "fala": "Em 2010, Porto Alegre passa de um milhêo e quatrocentos mil moradores.",
+   "tts": "Em dois mil e dez, Porto Alegre passa de um milhêo e quatrocentos mil moradores.",
    "anos": [
     1979,
     2010.05,
@@ -329,7 +329,7 @@
     }
    ],
    "cartao": {
-    "titulo": "<b>1,4 milhão</b>",
+    "titulo": "<b>1,4 milhêo</b>",
     "legenda": "Censo de 2010: o maior número de moradores da história",
     "fonte": "IBGE",
     "de": 0.45
@@ -399,8 +399,8 @@
   },
   {
    "id": "fecho",
-   "fala": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que não desiste.",
-   "tts": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que não desiste.",
+   "fala": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que nêo desiste.",
+   "tts": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que nêo desiste.",
    "anos": [
     2024.36,
     2024.6

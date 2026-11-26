@@ -1,5 +1,5 @@
 """Brasília: os dois eixos do Plano Piloto ("o sinal da cruz") como 4 linhas que saem do Marco Zero (Rodoviária)
-→ acrescentadas a assets/efeitos.json (linhas eixo_l, eixo_o, eixo_n, eixo_s), com z do chão.
+→ acrescentadas a assets/efeitos.json (linhas eixo_l, eixo_o, eixo_n, eixo_s), com z do chêo.
 Eixo Rodoviário: geometria do OSM (ways 'Eixo Rodoviário*', DF-002); Eixo Monumental: pontos de dados/pesquisa/eixos.json.
 Rodar depois de scripts/prep_efeitos.py. Uso: CIDADE=capitais-bsb .venv/bin/python -I cidades/capitais-bsb/scripts/eixos.py"""
 import json, math, os, sys

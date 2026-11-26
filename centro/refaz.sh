@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Refaz a cena da versão centro na ordem certa (roteiro → anos → limpa marcos → futuro → roteiro de novo → cena)
+# Refaz a cena da versêo centro na ordem certa (roteiro → anos → limpa marcos → futuro → roteiro de novo → cena)
 set -e; cd "$(dirname "$0")/.."; export CIDADE=itaguai-centro; PY=.venv/bin/python
 (cd cidades/itaguai-centro && ../../$PY -I roteiro_itaguai_centro.py)
 $PY -I scripts/modelo_anos.py | tail -1

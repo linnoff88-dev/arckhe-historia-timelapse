@@ -179,7 +179,7 @@
    "comp": 10,
    "plataforma": true,
    "ano": 1910,
-   "rotulo": "Estação-castelo",
+   "rotulo": "Estaçêo-castelo",
    "sub": "1910 · hoje Casa de Cultura",
    "alt_rotulo": 16,
    "z": 3.54
@@ -211,7 +211,7 @@
    "estatua": true,
    "ano": 1962,
    "pronto": 1968,
-   "rotulo": "Patronato São José",
+   "rotulo": "Patronato Sêo José",
    "sub": "prédio de 1968",
    "alt_rotulo": 16,
    "z": 33.66
@@ -149949,7 +149949,7 @@
    "capa": {
     "kicker": "Itaguaí · Rio de Janeiro",
     "titulo": "O <b>centro</b> de Itaguaí",
-    "sub": "A Matriz, os casarões, a estação-castelo e a cidade que pode vir",
+    "sub": "A Matriz, os casarões, a estaçêo-castelo e a cidade que pode vir",
     "segura": 5.5,
     "some": 0.8
    }
@@ -150169,8 +150169,8 @@
    "cartao": {
     "titulo": "A Matriz fica <b>pronta</b>",
     "numero": "1729",
-    "legenda": "Concluída em 3 de dezembro a igreja de São Francisco Xavier, de pedra e cal, com uma torre",
-    "detalhe": "Frontão triangular com óculo, porta de madeira almofadada e torre sineira com cúpula. É o 1º prédio da futura vila e ainda existe.",
+    "legenda": "Concluída em 3 de dezembro a igreja de Sêo Francisco Xavier, de pedra e cal, com uma torre",
+    "detalhe": "Frontêo triangular com óculo, porta de madeira almofadada e torre sineira com cúpula. É o 1º prédio da futura vila e ainda existe.",
     "fonte": "Coletânea de Nossas Memórias (SMEC, 2010); Prefeitura de Itaguaí; INEPAC",
     "de": 0.26,
     "local": [
@@ -150214,7 +150214,7 @@
     "titulo": "Jesuítas <b>expulsos</b>",
     "numero": "1759",
     "legenda": "Pombal expulsa a Companhia de Jesus; a aldeia perde a escola, mas o povoado continua",
-    "detalhe": "O colégio do morro fica sem os padres. A Prefeitura escreve 1759 na linha do tempo e um guia regional escreve 1755; a data nacional da expulsão é 1759.",
+    "detalhe": "O colégio do morro fica sem os padres. A Prefeitura escreve 1759 na linha do tempo e um guia regional escreve 1755; a data nacional da expulsêo é 1759.",
     "fonte": "Prefeitura de Itaguaí; https://redescobrindoosvales.tur.br/rj/microrregiao-itaguai/itaguai/historia.php",
     "de": 0.26,
     "local": [
@@ -150261,7 +150261,7 @@
    "cartao": {
     "titulo": "Vira <b>freguesia</b>",
     "numero": "1795",
-    "legenda": "Em 22 de dezembro, a aldeia passa a paróquia de São Francisco Xavier de Itaguaí",
+    "legenda": "Em 22 de dezembro, a aldeia passa a paróquia de Sêo Francisco Xavier de Itaguaí",
     "detalhe": "A antiga igreja jesuítica vira matriz da freguesia, por alvará que valia para todas as aldeias do Brasil.",
     "fonte": "Prefeitura de Itaguaí; IBGE",
     "de": 0.26,
@@ -150305,7 +150305,7 @@
    "cartao": {
     "titulo": "Vila de <b>itaguaí</b>",
     "numero": "1818",
-    "legenda": "Alvará de 5 de julho cria a Vila de São Francisco Xavier de Itaguaí em volta da Matriz",
+    "legenda": "Alvará de 5 de julho cria a Vila de Sêo Francisco Xavier de Itaguaí em volta da Matriz",
     "detalhe": "Suprimida em novembro de 1818, restaurada em 1819 e instalada em 11/02/1820. A data de 5 de julho deu nome à Praça 5 de Julho, hoje Vicente Cicarino.",
     "fonte": "Prefeitura de Itaguaí; IBGE",
     "de": 0.26,
@@ -150354,8 +150354,8 @@
    "cartao": {
     "titulo": "D. Pedro <b>no adro</b>",
     "numero": "1822",
-    "legenda": "D. Pedro para em Itaguaí na viagem a São Paulo, no largo em frente à Matriz",
-    "detalhe": "O largo era chamado Praça da Aclamação; hoje é a Praça Dom Luís Guanella. A Prefeitura diz que ele foi aclamado ali na volta; a Câmara fala só do pernoite.",
+    "legenda": "D. Pedro para em Itaguaí na viagem a Sêo Paulo, no largo em frente à Matriz",
+    "detalhe": "O largo era chamado Praça da Aclamaçêo; hoje é a Praça Dom Luís Guanella. A Prefeitura diz que ele foi aclamado ali na volta; a Câmara fala só do pernoite.",
     "fonte": "Prefeitura de Itaguaí; Câmara de Itaguaí",
     "de": 0.26,
     "local": [
@@ -150451,7 +150451,7 @@
     "titulo": "Porto Real e <b>132 casas</b>",
     "numero": "36 → 132",
     "legenda": "Em 22 de março abre o Porto Real; com o café, a vila salta de 36 para 132 casas",
-    "detalhe": "Projeto de Frederico von Hoonholtz, pai do Barão de Teffé, e Antônio Danemberg. O café descia em lombo de burro até o Trapiche do Barroso, no rio Itaguaí. Em 1840 o município tinha mais de 17 mil pessoas.",
+    "detalhe": "Projeto de Frederico von Hoonholtz, pai do Barêo de Teffé, e Antônio Danemberg. O café descia em lombo de burro até o Trapiche do Barroso, no rio Itaguaí. Em 1840 o município tinha mais de 17 mil pessoas.",
     "fonte": "Prefeitura de Itaguaí",
     "de": 0.26
    },
@@ -150535,8 +150535,8 @@
    "cartao": {
     "titulo": "Casa de <b>Caridade</b>",
     "numero": "1858",
-    "legenda": "Em 31 de outubro nasce a Casa de Caridade, hoje Hospital Municipal São Francisco Xavier",
-    "detalhe": "Mantida por uma associação do Império, funcionou o século XX inteiro. Em 1968 fez o 1º reimplante de mão do Brasil, e a Rainha Elizabeth II doou uma sala de cirurgia.",
+    "legenda": "Em 31 de outubro nasce a Casa de Caridade, hoje Hospital Municipal Sêo Francisco Xavier",
+    "detalhe": "Mantida por uma associaçêo do Império, funcionou o século XX inteiro. Em 1968 fez o 1º reimplante de mêo do Brasil, e a Rainha Elizabeth II doou uma sala de cirurgia.",
     "fonte": "Prefeitura de Itaguaí",
     "de": 0.26
    },
@@ -150573,8 +150573,8 @@
    "cartao": {
     "titulo": "O sobrado de <b>Quintino</b>",
     "numero": "1873",
-    "legenda": "Sobrado de 2 andares que a tradição liga a Quintino Bocaiúva e à Guarda do Imperador",
-    "detalhe": "Sobrado de 2 andares e 11 janelas, com balcão de ferro. A tradição o liga a Quintino Bocaiúva e à Guarda do Imperador.",
+    "legenda": "Sobrado de 2 andares que a tradiçêo liga a Quintino Bocaiúva e à Guarda do Imperador",
+    "detalhe": "Sobrado de 2 andares e 11 janelas, com balcêo de ferro. A tradiçêo o liga a Quintino Bocaiúva e à Guarda do Imperador.",
     "fonte": "Jornal Atual; Prefeitura de Itaguaí; Coletânea de Nossas Memórias (SMEC, 2010)",
     "de": 0.26
    },
@@ -150699,9 +150699,9 @@
    ],
    "dur": 10.0,
    "cartao": {
-    "titulo": "A estação-<b>castelo</b>",
+    "titulo": "A estaçêo-<b>castelo</b>",
     "numero": "1910",
-    "legenda": "Em 14 de novembro abre a estação do Ramal de Mangaratiba, um prédio com ameias de castelo",
+    "legenda": "Em 14 de novembro abre a estaçêo do Ramal de Mangaratiba, um prédio com ameias de castelo",
     "detalhe": "Torre de 2 andares com janelas góticas e alas térreas, tudo coroado de ameias. Ligava Itaguaí ao Rio pelo trem 'Macaquinho'. O ramal chegou a Mangaratiba em 1914.",
     "fonte": "Estações Ferroviárias do Brasil; Prefeitura de Itaguaí; Coletânea de Nossas Memórias (SMEC, 2010)",
     "de": 0.26,
@@ -150793,7 +150793,7 @@
    ],
    "dur": 9.0,
    "cartao": {
-    "titulo": "Patronato <b>São José</b>",
+    "titulo": "Patronato <b>Sêo José</b>",
     "numero": "1953",
     "legenda": "Em 5 de julho, padres guanellianos abrem o Patronato dentro do velho convento jesuíta",
     "detalhe": "Primeira obra guanelliana fora do Rio Grande do Sul. O povo ajudou a reformar o convento, que ganhou salas, quartos, cozinha e pátio. A praça da Matriz leva o nome de Dom Luís Guanella.",
@@ -150839,8 +150839,8 @@
    "cartao": {
     "titulo": "As praças <b>novas</b>",
     "numero": "ANOS 1950",
-    "legenda": "Anos 1950: o centro ganha as praças Barão de Teffé e 5 de Julho (hoje Vicente Cicarino)",
-    "detalhe": "Praça Barão de Teffé e Praça 5 de Julho (hoje Vicente Cicarino), no pé do morro da Matriz.",
+    "legenda": "Anos 1950: o centro ganha as praças Barêo de Teffé e 5 de Julho (hoje Vicente Cicarino)",
+    "detalhe": "Praça Barêo de Teffé e Praça 5 de Julho (hoje Vicente Cicarino), no pé do morro da Matriz.",
     "fonte": "Prefeitura de Itaguaí",
     "de": 0.26,
     "local": [
@@ -150861,7 +150861,7 @@
      "lon": -43.777913,
      "lat": -22.870063,
      "z": 13.44,
-     "texto": "Praça Barão de Tefé",
+     "texto": "Praça Barêo de Tefé",
      "sub": "anos 1950"
     }
    ],
@@ -150946,7 +150946,7 @@
     "titulo": "O relógio <b>de sol</b>",
     "numero": "1967",
     "legenda": "Um andarilho paraguaio, Gutierrez, faz o relógio de sol em frente ao cemitério",
-    "detalhe": "Mostrador redondo num canteiro de flores, com uma espátula no meio: a hora é lida pela sombra. Fica ao lado da Matriz, em frente ao Cemitério São Francisco Xavier.",
+    "detalhe": "Mostrador redondo num canteiro de flores, com uma espátula no meio: a hora é lida pela sombra. Fica ao lado da Matriz, em frente ao Cemitério Sêo Francisco Xavier.",
     "fonte": "Prefeitura de Itaguaí; Coletânea de Nossas Memórias (SMEC, 2010)",
     "de": 0.26,
     "local": [
@@ -151004,7 +151004,7 @@
    "cartao": {
     "titulo": "A Matriz vira <b>Sé</b>",
     "numero": "1980",
-    "legenda": "Criada a Diocese de Itaguaí; o 1º bispo toma posse na catedral de São Francisco Xavier",
+    "legenda": "Criada a Diocese de Itaguaí; o 1º bispo toma posse na catedral de Sêo Francisco Xavier",
     "detalhe": "Diocese criada em 14/03/1980 e instalada em 22/06/1980. Por isso a igreja de 1729 é chamada 'Antiga Sé': depois a catedral passou a um prédio moderno na Rua Coronel Freitas.",
     "fonte": "Wikipédia; Mapa das OSCs (Ipea); https://gcatholic.org/churches/brazil/2806.htm",
     "de": 0.26,
@@ -151053,8 +151053,8 @@
    "cartao": {
     "titulo": "O último <b>trem</b>",
     "numero": "1980",
-    "legenda": "Param os trens de passageiros além de Santa Cruz; a estação de Itaguaí fica abandonada",
-    "detalhe": "A Prefeitura e o livro municipal dizem 1980; o site Estações Ferroviárias diz 'por volta de 1982' e 'meados dos anos 80'. Fotos de 2004 mostram a estação abandonada.",
+    "legenda": "Param os trens de passageiros além de Santa Cruz; a estaçêo de Itaguaí fica abandonada",
+    "detalhe": "A Prefeitura e o livro municipal dizem 1980; o site Estações Ferroviárias diz 'por volta de 1982' e 'meados dos anos 80'. Fotos de 2004 mostram a estaçêo abandonada.",
     "fonte": "Prefeitura de Itaguaí; Coletânea de Nossas Memórias (SMEC, 2010); Estações Ferroviárias do Brasil",
     "de": 0.26,
     "local": [
@@ -151101,7 +151101,7 @@
    "cartao": {
     "titulo": "Casa de <b>Cultura</b>",
     "numero": "2006",
-    "legenda": "Em 13 de fevereiro, a estação-castelo reformada reabre como Casa de Cultura",
+    "legenda": "Em 13 de fevereiro, a estaçêo-castelo reformada reabre como Casa de Cultura",
     "detalhe": "Reformada em 2005, ganha salas de curso, exposições e a Biblioteca Municipal, nascida em 1880. A foto livre do Commons chama o prédio de 'Castelo da Biblioteca'.",
     "fonte": "Prefeitura de Itaguaí; Coletânea de Nossas Memórias (SMEC, 2010)",
     "de": 0.26,
@@ -151117,7 +151117,7 @@
    "chega": 0.3,
    "imagem": {
     "src": "assets/epoca/castelo_2021.jpg",
-    "legenda": "A estação-castelo, hoje Casa de Cultura (2021)",
+    "legenda": "A estaçêo-castelo, hoje Casa de Cultura (2021)",
     "credito": "Almanaque Lusofonista · 2021 · domínio público (Wikimedia Commons)"
    }
   },
@@ -151151,7 +151151,7 @@
     "titulo": "Matriz <b>tombada</b>",
     "numero": "2006",
     "legenda": "Em 25 de maio, o INEPAC tomba a Matriz, as imagens antigas e os pórticos do cemitério",
-    "detalhe": "Tombamento provisório estadual (processo E-18/001.478/2005): igreja, imagens de madeira de São Francisco Xavier e N. Sra. do Pilar e os pórticos 1 e 2 do cemitério.",
+    "detalhe": "Tombamento provisório estadual (processo E-18/001.478/2005): igreja, imagens de madeira de Sêo Francisco Xavier e N. Sra. do Pilar e os pórticos 1 e 2 do cemitério.",
     "fonte": "INEPAC",
     "de": 0.26,
     "local": [
@@ -151198,8 +151198,8 @@
    "cartao": {
     "numero": "2007",
     "titulo": "Instituto <b>Casa do Pai</b>",
-    "legenda": "Associação social fundada em 11 de junho de 2007 no Monte Serrat, a 600 m da Matriz",
-    "detalhe": "Não é prédio histórico: é uma obra social do bairro, na Rua Prefeito José Maria de Brito, no Monte Serrat.",
+    "legenda": "Associaçêo social fundada em 11 de junho de 2007 no Monte Serrat, a 600 m da Matriz",
+    "detalhe": "Nêo é prédio histórico: é uma obra social do bairro, na Rua Prefeito José Maria de Brito, no Monte Serrat.",
     "fonte": "Mapa das OSCs (Ipea); site do Instituto",
     "local": [
      -43.77224,
@@ -151237,7 +151237,7 @@
     "titulo": "Fachadas <b>pintadas</b>",
     "numero": "2019",
     "legenda": "Iniciativa particular pinta 7 fachadas antigas da Rua General Bocaiúva, com o chafariz",
-    "detalhe": "Do vereador Nisan César com empresários, não da Prefeitura. Pintaram o Chafariz, o Candeeiro e a Padaria Panaro. Na época, a Matriz tinha arquiteto de restauro, Luciano Cavalcanti.",
+    "detalhe": "Do vereador Nisan César com empresários, nêo da Prefeitura. Pintaram o Chafariz, o Candeeiro e a Padaria Panaro. Na época, a Matriz tinha arquiteto de restauro, Luciano Cavalcanti.",
     "fonte": "Jornal Atual",
     "de": 0.26,
     "local": [
@@ -151281,7 +151281,7 @@
     "titulo": "A casa de Quintino <b>cai</b>",
     "numero": "2023",
     "legenda": "Defesa Civil interdita a Casa de Quintino Bocaiúva: teto e 2º andar desabaram em parte",
-    "detalhe": "O dono disse não poder pagar a obra. A Prefeitura abriu processo e estudo técnico para salvar a fachada.",
+    "detalhe": "O dono disse nêo poder pagar a obra. A Prefeitura abriu processo e estudo técnico para salvar a fachada.",
     "fonte": "Jornal Atual",
     "de": 0.26
    },
@@ -151322,7 +151322,7 @@
     "numero": "116.841",
     "titulo": "Itaguaí <b>hoje</b>",
     "legenda": "Habitantes do município no Censo 2022; o centro cabe num raio de 700 m em volta da Matriz",
-    "detalhe": "No mapa, cada prédio do OpenStreetMap e da Microsoft nasce no ano estimado do bairro; os marcos históricos são desenhos a partir de fotos, sem medidas oficiais.",
+    "detalhe": "No mapa, cada prédio do OpenStreetMap e da Microsoft nasce no ano estimado do bairro; os marcos históricos sêo desenhos a partir de fotos, sem medidas oficiais.",
     "fonte": "IBGE, Censo 2022; OpenStreetMap; Microsoft Building Footprints",
     "local": [
      -43.7792,
@@ -152146,9 +152146,9 @@
    "cartao": {
     "numero": "2050",
     "titulo": "Como <b>poderia ser</b>",
-    "legenda": "Uma visão imaginada, não é projeto oficial: o centro com sombra, trem e casarões vivos",
-    "detalhe": "Árvores nas ruas, telhados verdes e painéis solares, um VLT até a estação-castelo e a Matriz restaurada. Oficial hoje é o porto: terminal ITG02 e a ampliação do Tecar.",
-    "fonte": "visão ARCKHÉ (imaginação); planos do porto: Jornal de Brasília, Datamar News",
+    "legenda": "Uma visêo imaginada, nêo é projeto oficial: o centro com sombra, trem e casarões vivos",
+    "detalhe": "Árvores nas ruas, telhados verdes e painéis solares, um VLT até a estaçêo-castelo e a Matriz restaurada. Oficial hoje é o porto: terminal ITG02 e a ampliaçêo do Tecar.",
+    "fonte": "visêo ARCKHÉ (imaginaçêo); planos do porto: Jornal de Brasília, Datamar News",
     "local": [
      -43.7792,
      -22.8676

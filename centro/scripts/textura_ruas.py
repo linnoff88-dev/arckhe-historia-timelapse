@@ -1,4 +1,4 @@
-"""Versão centro: pinta as ruas do OSM (dados/brutos/ruas.geojson) e as praças (config "pracas") sobre assets/textura.jpg.
+"""Versêo centro: pinta as ruas do OSM (dados/brutos/ruas.geojson) e as praças (config "pracas") sobre assets/textura.jpg.
 Roda depois do prep_terreno.py (que gera a textura lisa). Guarda a lisa em textura_lisa.jpg na 1ª vez.
 Uso: CIDADE=itaguai-centro .venv/bin/python -I centro/scripts/textura_ruas.py"""
 import json
@@ -33,7 +33,7 @@ dc, da = ImageDraw.Draw(calc), ImageDraw.Draw(asf)
 n = 0
 for f in ruas:
     tipo = (f["properties"].get("hw") or "").replace("_link", "")
-    if os.environ.get("SO_PRACAS") or tipo not in LARG_M:   # SO_PRACAS=1: ruas vão como vetor (C.ruas), a textura leva só as praças
+    if os.environ.get("SO_PRACAS") or tipo not in LARG_M:   # SO_PRACAS=1: ruas vêo como vetor (C.ruas), a textura leva só as praças
         continue
     g = f["geometry"]
     linhas = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"] if g["type"] == "MultiLineString" else []

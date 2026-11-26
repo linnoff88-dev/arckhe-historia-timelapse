@@ -437,7 +437,7 @@ window.CENA = {
    "t1": 61.729
   },
   {
-   "titulo": "<b>1,4 milhão</b>",
+   "titulo": "<b>1,4 milhêo</b>",
    "legenda": "Censo de 2010: o maior número de moradores da história",
    "fonte": "IBGE",
    "de": 0.45,

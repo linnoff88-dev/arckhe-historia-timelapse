@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Render em trechos (navegador novo a cada trecho) para não estourar memória em vídeos longos.
+# Render em trechos (navegador novo a cada trecho) para nêo estourar memória em vídeos longos.
 # Uso: bash render_trechos.sh <pasta-da-cena> <saida.mp4> [segundos-por-trecho]
 set -euo pipefail
 CENA=$(realpath "$1"); SAIDA=$(realpath -m "$2"); PASSO=${3:-60}

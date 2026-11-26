@@ -22,7 +22,7 @@
 </head><body>
 <div id="ceu"></div><div id="mapa"></div>
 <div id="hud" class="sombra">VITRINE · <b>marcos</b> do centro histórico<small id="sub">maquete paramétrica · SimpleMeshLayer · tudo local</small></div>
-<div id="tag"><span id="tagt">VISÃO DE FUTURO</span><small>imaginação, não é projeto aprovado</small></div>
+<div id="tag"><span id="tagt">VISêO DE FUTURO</span><small>imaginaçêo, nêo é projeto aprovado</small></div>
 <div id="legenda" class="sombra"></div>
 <div id="marca" class="sombra">ARCKHÉ<i>.</i>CLUB</div>
 <script>
@@ -35,25 +35,25 @@ const { PALETA: P, c255 } = MARCOS;
 
 // ---- cena da vitrine (metros a partir da origem; rumo 180 = frente para o sul, rumo 0 = frente para o norte)
 const marcos = [
-  { id: 'igreja', tipo: 'igreja', ...xy(-70, 32), rumo: 180, larg: 14, comp: 32, pe: 10, torres: 1, cor: 'azul', rot: 'IGREJA MATRIZ (1729)\ncolonial · 1 torre · frontão' },
+  { id: 'igreja', tipo: 'igreja', ...xy(-70, 32), rumo: 180, larg: 14, comp: 32, pe: 10, torres: 1, cor: 'azul', rot: 'IGREJA MATRIZ (1729)\ncolonial · 1 torre · frontêo' },
   { id: 'sobrado', tipo: 'sobrado', ...xy(-38, 13), rumo: 180, larg: 12, comp: 13, cor: 'azul', rot: 'SOBRADO\n2 pavimentos · 4 águas · sacadas' },
   { id: 'casa1', tipo: 'casa', ...xy(-24, 11.5), rumo: 180, larg: 8, comp: 10, cor: 'verde', rot: 'CASA TÉRREA\nporta-e-janela' },
   { id: 'casa2', tipo: 'casa', ...xy(-14, 11), rumo: 180, larg: 7, comp: 9, cor: 'vinho', rot: '' },
   { id: 'prefeitura', tipo: 'prefeitura', ...xy(45, 15.7), rumo: 180, larg: 18, comp: 14, rot: 'CÂMARA / PREFEITURA\neclética · platibanda' },
-  { id: 'estacao', tipo: 'estacao', ...xy(92, 11), rumo: 180, larg: 24, comp: 9, rot: 'ESTAÇÃO (1910)\nplataforma · cobertura · linha' },
-  // fileira B: construção em etapas e destaque
+  { id: 'estacao', tipo: 'estacao', ...xy(92, 11), rumo: 180, larg: 24, comp: 9, rot: 'ESTAÇêO (1910)\nplataforma · cobertura · linha' },
+  // fileira B: construçêo em etapas e destaque
   { id: 'obra25', tipo: 'sobrado', ...xy(-95, -13), rumo: 0, larg: 12, comp: 13, cor: 'azul', k: .25, rot: 'nasce · 25%' },
   { id: 'obra50', tipo: 'sobrado', ...xy(-78, -13), rumo: 0, larg: 12, comp: 13, cor: 'azul', k: .5, rot: 'nasce · 50%' },
   { id: 'obra75', tipo: 'sobrado', ...xy(-61, -13), rumo: 0, larg: 12, comp: 13, cor: 'azul', k: .75, rot: 'nasce · 75%' },
   { id: 'dest', tipo: 'sobrado', ...xy(-40, -13), rumo: 0, larg: 12, comp: 13, cor: 'verde', destaque: [[0, 9e9]], rot: 'EM DESTAQUE\nmolduras amarelas + halo' },
-  { id: 'casarao', tipo: 'casarao', ...xy(-20, -12.5), rumo: 0, larg: 14, comp: 12, cor: 'vinho', rot: 'CASARÃO\n1 pavimento · 4 águas' },
+  { id: 'casarao', tipo: 'casarao', ...xy(-20, -12.5), rumo: 0, larg: 14, comp: 12, cor: 'vinho', rot: 'CASARêO\n1 pavimento · 4 águas' },
   { id: 'coreto', tipo: 'coreto', ...xy(28, -30), rumo: 0, raio: 3.6, rot: 'CORETO' },
   { id: 'casa3', tipo: 'casa', ...xy(75, -11.5), rumo: 0, larg: 9, comp: 10, cor: 'azul', rot: '' },
   { id: 'casa4', tipo: 'casa', ...xy(104, -32), rumo: 45, larg: 8, comp: 10, cor: 'verde', rot: 'rumo 45°' },
-  // fileira C (pesquisa de 22/10): Matriz com torre à direita e cúpula, claustro colado, estação-castelo, chafariz, Patronato 1968, catedral nova
+  // fileira C (pesquisa de 22/10): Matriz com torre à direita e cúpula, claustro colado, estaçêo-castelo, chafariz, Patronato 1968, catedral nova
   { id: 'matriz', tipo: 'igreja', ...xy(-80, 129.5), rumo: 180, larg: 12, comp: 28, pe: 10, torres: 1, torre_lado: 'direita', coroa: 'cupula', cor: 'ocre', rot: 'MATRIZ (1718–1729)\ntorre à direita · cúpula prateada' },
   { id: 'claustro', tipo: 'claustro', ...xy(-101.5, 130.5), rumo: 180, lado: 30, ala_larg: 8, cor: 'ocre', rot: 'COLÉGIO JESUÍTA (claustro)\ndemolido em 1961' },
-  { id: 'castelo', tipo: 'estacao_castelo', ...xy(-30, 110), rumo: 180, plataforma: true, rot: 'ESTAÇÃO-CASTELO (1910)\nameias · ogivas · óculos' },
+  { id: 'castelo', tipo: 'estacao_castelo', ...xy(-30, 110), rumo: 180, plataforma: true, rot: 'ESTAÇêO-CASTELO (1910)\nameias · ogivas · óculos' },
   { id: 'chafariz', tipo: 'chafariz', ...xy(5, 108), rumo: 180, rot: 'CHAFARIZ (1847)' },
   { id: 'moderno', tipo: 'moderno', ...xy(35, 112.5), rumo: 180, larg: 22, comp: 12, andares: 3, estatua: true, rot: 'PATRONATO (1968)\nmodernista · estátua' },
   { id: 'catedral', tipo: 'catedral_moderna', ...xy(85, 126.5), rumo: 180, rot: 'CATEDRAL NOVA\nvolumes curvos · campanário' },

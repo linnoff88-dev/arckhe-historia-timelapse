@@ -98,7 +98,7 @@
  "feicoes_nomes": [
   "Cristo Redentor",
   "Estádio Jornalista Mário Filho",
-  "Maracanã",
+  "Maracanê",
   "Arcos da Lapa",
   "Paço Imperial",
   "Avenida Rio Branco",
@@ -114,5 +114,5 @@
   1850,
   2020
  ],
- "_nota": "Parte 2 de 'As capitais do Brasil' (Rio 1763–1960). assets/ e dados/chao.npy copiados de cidades/rio (não rodar extrai_*/prep_* aqui). Ver cidades/capitais/."
+ "_nota": "Parte 2 de 'As capitais do Brasil' (Rio 1763–1960). assets/ e dados/chao.npy copiados de cidades/rio (nêo rodar extrai_*/prep_* aqui). Ver cidades/capitais/."
 }

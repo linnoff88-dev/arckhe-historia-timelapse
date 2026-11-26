@@ -1,7 +1,7 @@
-"""CÓPIA da versão centro (moldura só de borda, sem o clarão amarelo na entrada). Fase 3 = fase 1 + avatar do Nei (estúdio HeyGen) pequeno embaixo da bandeira, falando a narração.
+"""CÓPIA da versêo centro (moldura só de borda, sem o clarêo amarelo na entrada). Fase 3 = fase 1 + avatar do Nei (estúdio HeyGen) pequeno embaixo da bandeira, falando a narraçêo.
 Entrada: cidades/<id>/avatar/avatar.mp4 (UM vídeo com todas as falas de narracao.json, na ordem, em um parágrafo).
 Transcreve o avatar, acha onde começa e termina cada fala, corta e põe cada trecho no início do evento do bloco
-(blocos_t). A voz do avatar vira a narração; a música abaixa sob ela. Vídeo-base: config "video_base" (padrão final/video.mp4).
+(blocos_t). A voz do avatar vira a narraçêo; a música abaixa sob ela. Vídeo-base: config "video_base" (padrêo final/video.mp4).
 Saída: cidades/<id>/final/<id>-avatar.mp4.
 Uso: CIDADE=<id> python3 scripts/montar_avatar.py [--saida nome.mp4]"""
 import difflib, json, re, subprocess, sys, unicodedata
@@ -13,7 +13,7 @@ D = Path(DIR); AV = D / "avatar"; SEG = AV / "seg"; SEG.mkdir(parents=True, exis
 C = json.loads(re.sub(r"^window.CENA = |;\s*$", "", (D / "cena/cena.js").read_text()))
 BT = C["blocos_t"]; falas = {k: v for k, v in json.loads((D / "narracao.json").read_text()).items() if not k.startswith("_") and v}
 saida = sys.argv[sys.argv.index("--saida") + 1] if "--saida" in sys.argv else f"{ID}-avatar.mp4"
-LEAD, FOLGA, MAXV = 0.3, 0.8, 1.15          # mesmo início da narrada; acelera no máximo 15% se não couber
+LEAD, FOLGA, MAXV = 0.3, 0.8, 1.15          # mesmo início da narrada; acelera no máximo 15% se nêo couber
 X, Y, LADO = 56, 200, 250                    # moldura embaixo da bandeira
 
 
@@ -51,7 +51,7 @@ for n, k in enumerate(ks):
     a = max(0, ini[k] - 0.12); b = fim[k] + 0.25
     if n + 1 < len(ks): b = min(b, ini[ks[n + 1]] - 0.05)
     dur = b - a; cabe = BT[k][1] - BT[k][0] - LEAD - FOLGA; v = max(1.0, dur / cabe)
-    if v > MAXV: avisos.append(f"{k}: {dur:.1f} s não cabe em {cabe:.1f} s (precisaria {v:.2f}x)"); v = MAXV
+    if v > MAXV: avisos.append(f"{k}: {dur:.1f} s nêo cabe em {cabe:.1f} s (precisaria {v:.2f}x)"); v = MAXV
     out = SEG / f"{k}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{dur:.3f}", "-i", str(AV / "avatar.mp4"),
                     "-vf", f"setpts=PTS/{v:.4f},crop=ih:ih:(iw-ih)/2:0,scale={LADO}:{LADO},fps=30",

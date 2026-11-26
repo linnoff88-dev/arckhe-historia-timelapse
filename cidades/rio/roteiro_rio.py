@@ -1,6 +1,6 @@
-"""Monta cidades/rio/roteiro.json a partir de dados/pesquisa/eventos.json + direção visual de cada evento.
-Vídeo SEM narração: o cartão conta a história (título, número de impacto, legenda, detalhe, fonte).
-Padrão copiado de cidades/floripa/roteiro_floripa.py e cidades/itaguai/roteiro_itaguai.py (aprovados em 22/10/2026).
+"""Monta cidades/rio/roteiro.json a partir de dados/pesquisa/eventos.json + direçêo visual de cada evento.
+Vídeo SEM narraçêo: o cartêo conta a história (título, número de impacto, legenda, detalhe, fonte).
+Padrêo copiado de cidades/floripa/roteiro_floripa.py e cidades/itaguai/roteiro_itaguai.py (aprovados em 22/10/2026).
 Uso: python3 cidades/rio/roteiro_rio.py"""
 import json
 import math
@@ -35,7 +35,7 @@ C0 = cam(-43.43, -22.91, 10.75, 0, 0)            # mapa todo de cima (fim do glo
 CIDADE = cam(-43.42, -22.94, 10.95, 44, -5)      # município inteiro
 BAIA = cam(-43.19, -22.89, 12.0, 44, -20)         # a Baía de Guanabara
 BAIA_S = cam(-43.165, -22.935, 12.6, 56, -10)    # entrada da baía + centro
-ENTRADA = cam(-43.158, -22.958, 13.7, 60, -10)   # Pão de Açúcar
+ENTRADA = cam(-43.158, -22.958, 13.7, 60, -10)   # Pêo de Açúcar
 URCA = cam(-43.157, -22.950, 14.6, 62, -15)
 VILLEG = cam(-43.163, -22.925, 14.4, 60, -20)
 GLORIA = cam(-43.172, -22.935, 14.1, 58, -20)
@@ -90,14 +90,14 @@ blocos = [
                            {"lon": -43.30, "lat": -22.86, "texto": "RIO DE JANEIRO", "de": 30000, "ate": 2e6, "tam": 72, "ponto": True}]}},
     bloco("tupinambas-1500", [1500, 1500], C0, BAIA, 9.5, titulo="A baía dos <b>tupinambás</b>", pulso_r=3000),
     bloco("rio-de-janeiro-1502", [1500, 1502, 1502.1], BAIA, ENTRADA, 9.0, pulo=1.0, titulo="Um rio em <b>janeiro</b>",
-          frota={"de": [-43.14, -23.06], "para": [-43.158, -22.94], "n": 3, "r": 110, "dura": 6, "rotulo": "Expedição portuguesa", "sub": "1º/1/1502"}),
+          frota={"de": [-43.14, -23.06], "para": [-43.158, -22.94], "n": 3, "r": 110, "dura": 6, "rotulo": "Expediçêo portuguesa", "sub": "1º/1/1502"}),
     bloco("feitoria-1504", [1502.1, 1504, 1505], ENTRADA, GLORIA, 8.5, pulo=0.6, destaque=1),
     bloco("franca-antartica-1555", [1505, 1555.86, 1556.2], GLORIA, VILLEG, 9.5, pulo=1.6, destaque=2,
           frota={"de": [-43.14, -23.05], "para": [-43.16, -22.918], "n": 2, "r": 110, "cor": AZUL, "dura": 6, "rotulo": "Naus de Villegagnon", "sub": "1555 · franceses"}),
     bloco("forte-coligny-1560", [1556.2, 1560.2, 1560.4], VILLEG, BAIA_S, 9.5, pulo=0.8, destaque=2, destaca=["forte:coligny"],
           frota={"de": [-43.13, -23.04], "para": [-43.16, -22.93], "n": 26, "r": 90, "espalha_km": 3, "dura": 6.5, "rotulo": "Esquadra de Mem de Sá", "sub": "1560"},
           tom={"cor": "#a15050", "forca": 0.3}),
-    bloco("fundacao-1565", [1560.4, 1565.16, 1565.3], BAIA_S, URCA, 9.5, pulo=0.8, titulo="Nasce São Sebastião <b>do Rio</b>", numero="1º/3/1565",
+    bloco("fundacao-1565", [1560.4, 1565.16, 1565.3], BAIA_S, URCA, 9.5, pulo=0.8, titulo="Nasce Sêo Sebastiêo <b>do Rio</b>", numero="1º/3/1565",
           frota={"de": [-43.14, -23.02], "para": [-43.154, -22.945], "n": 4, "r": 70, "dura": 5.5, "rotulo": "Estácio de Sá", "sub": "1565"}),
     bloco("urucumirim-1567", [1565.3, 1567.05, 1567.15], URCA, GLORIA, 9.0, pulo=0.6, destaque=1, tom={"cor": "#a15050", "forca": 0.3}),
     bloco("castelo-1567", [1567.15, 1567.3, 1568], GLORIA, CENTRO, 8.5, pulo=0.4, destaque=1),
@@ -128,7 +128,7 @@ blocos = [
     bloco("avenida-central-1904", [1894.2, 1904.2, 1904.5], BAIA_S, CENTRO, 8.5, pulo=0.8, destaque=1),
     bloco("vacina-1904", [1904.5, 1904.86, 1905], CENTRO, CAMPO, 8.5, pulo=0.3, destaque=1, tom={"cor": "#8a5a5a", "forca": 0.25}),
     bloco("chibata-1910", [1905, 1910.89, 1911], CAMPO, COBRAS, 8.5, pulo=0.6, destaque=1, numero="1.500 A 2.000 MARUJOS",
-          frota={"de": [-43.16, -22.90], "para": [-43.165, -22.91], "n": 4, "r": 80, "cor": CINZA, "dura": 6, "rotulo": "Navios rebelados", "sub": "1910 · Minas Geraes e São Paulo"}, tom={"cor": "#8a6a6a", "forca": 0.2}),
+          frota={"de": [-43.16, -22.90], "para": [-43.165, -22.91], "n": 4, "r": 80, "cor": CINZA, "dura": 6, "rotulo": "Navios rebelados", "sub": "1910 · Minas Geraes e Sêo Paulo"}, tom={"cor": "#8a6a6a", "forca": 0.2}),
     bloco("forte-copacabana-1922", [1911, 1922.51, 1922.6], COBRAS, COPA, 9.0, pulo=0.8, destaque=2, destaca=["forte:copacabana"], tom={"cor": "#8a5a5a", "forca": 0.2}),
     bloco("castelo-1922", [1922.6, 1922.68, 1923], COPA, CENTRO, 9.0, pulo=0.3, destaque=2),
     bloco("cristo-1931", [1923, 1931.78, 1932], CENTRO, CRISTO, 9.0, pulo=0.8, destaque=1, destaca=["forte:cristo"]),
@@ -139,8 +139,8 @@ blocos = [
     bloco("aterro-1965", [1961, 1965.79, 1966], CIDADE, FLAMENGO, 9.5, pulo=0.8, destaque=2, destaca=["area:flamengo"],
           detalhe="Terra dos morros desmontados vira parque à beira da baía, de 1961 a 1965 (área aproximada no mapa)."),
     bloco("ponte-1974", [1966, 1974.17, 1974.6], FLAMENGO, PONTE, 10.5, pulo=0.8, destaque=2, destaca=["linha:ponte"],
-          detalhe="A ponte tem 26,6 m de largura e um vão central de 300 m para os navios passarem. As obras começaram em 1969."),
-    bloco("fusao-1975", [1974.6, 1975.2, 1975.9], PONTE, CIDADE, 8.5, pulo=0.4, titulo="A <b>fusão</b>",
+          detalhe="A ponte tem 26,6 m de largura e um vêo central de 300 m para os navios passarem. As obras começaram em 1969."),
+    bloco("fusao-1975", [1974.6, 1975.2, 1975.9], PONTE, CIDADE, 8.5, pulo=0.4, titulo="A <b>fusêo</b>",
           detalhe="Niterói deixou de ser a capital fluminense, e o Rio passou a ser um município do novo estado."),
     bloco("eco92-1992", [1976, 1992.43, 1992.9], CIDADE, BARRA, 8.5, pulo=1.0, titulo="A <b>Eco-92</b>",
           detalhe="A Rio-92 ajudou a espalhar a ideia de desenvolvimento sustentável e gerou as convenções do clima e da biodiversidade."),
@@ -168,7 +168,7 @@ EP = json.load(open(fi)) if os.path.exists(fi) else []
 USO = json.load(open(f"{AQUI}/imagens_uso.json")) if os.path.exists(f"{AQUI}/imagens_uso.json") else {}
 
 
-AUTOR = {"Autor não identificado; litografia Thierry Frères": "Litografia Thierry Frères", "Fotógrafo não identificado na página": "Autor desconhecido",
+AUTOR = {"Autor nêo identificado; litografia Thierry Frères": "Litografia Thierry Frères", "Fotógrafo nêo identificado na página": "Autor desconhecido",
          "Jacques de Vau de Claye, cartógrafo": "Jacques de Vau de Claye"}
 
 
@@ -222,7 +222,7 @@ roteiro = {
                {"id": "valongo", "ano": 1811, "alt": 4, "rotulo": "Cais do Valongo", "sub": "1811"},
                {"id": "copacabana", "ano": 1914.7, "alt": 14, "rotulo": "Forte de Copacabana", "sub": "1922 · os 18 do Forte"},
                {"id": "cristo", "ano": 1931.78, "alt": 70, "rotulo": "Cristo Redentor", "sub": "1931 · 38 m"},
-               {"id": "maracana", "ano": 1950.4, "alt": 32, "rotulo": "Maracanã", "sub": "1950"}],
+               {"id": "maracana", "ano": 1950.4, "alt": 32, "rotulo": "Maracanê", "sub": "1950"}],
     "linhas": [{"id": "trem", "ano": 1858.24, "desenha": 0.5, "sobe": 4, "cor": [60, 40, 30], "largura": 5},
                {"id": "ponte", "ano": 1974.17, "desenha": 0.35, "sobe": 40, "cor": [236, 236, 236], "largura": 8}],
     "areas": [{"id": "flamengo", "ano0": 1961, "ano1": 1965.7, "sai": 8}],

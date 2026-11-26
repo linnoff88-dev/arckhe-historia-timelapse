@@ -72,7 +72,7 @@
    21781
   ]
  ],
- "_pop_modelo": "Versão centro: nº de PRÉDIOS do recorte por ano (não é população, não aparece na tela). 1818: 36 casas e 1841: 132 casas (eventos_centro.json, porto-1841, fonte PM/COL); 2024 = total de prédios do recorte (OSM+Microsoft); anos intermediários estimados.",
+ "_pop_modelo": "Versêo centro: nº de PRÉDIOS do recorte por ano (nêo é populaçêo, nêo aparece na tela). 1818: 36 casas e 1841: 132 casas (eventos_centro.json, porto-1841, fonte PM/COL); 2024 = total de prédios do recorte (OSM+Microsoft); anos intermediários estimados.",
  "vizinhos_anos": [
   1900,
   2020
@@ -80,5 +80,5 @@
  "feicoes_nomes": [],
  "feicoes_refs": [],
  "feicoes_ferrovias": true,
- "_nota": "Versão CENTRO de Itaguaí (centro histórico + prédios históricos + cidade futura). Motor copiado em centro/motor/. Não confundir com cidades/itaguai (história do município)."
+ "_nota": "Versêo CENTRO de Itaguaí (centro histórico + prédios históricos + cidade futura). Motor copiado em centro/motor/. Nêo confundir com cidades/itaguai (história do município)."
 }

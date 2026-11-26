@@ -1,6 +1,6 @@
-"""A CONSTRUÇÃO DE BRASÍLIA (1810 → 1960): o que existia no planalto, o planejamento (Cruls, pedra de 1922, Sítio Castanho),
-de onde a obra era comandada (Rio, Catetinho, sede da Novacap, acampamentos) e a obra até a inauguração.
-Motor: versão centro (centro/motor + marcos-capitais.js). Dados do DF copiados de cidades/capitais-bsb.
+"""A CONSTRUÇêO DE BRASÍLIA (1810 → 1960): o que existia no planalto, o planejamento (Cruls, pedra de 1922, Sítio Castanho),
+de onde a obra era comandada (Rio, Catetinho, sede da Novacap, acampamentos) e a obra até a inauguraçêo.
+Motor: versêo centro (centro/motor + marcos-capitais.js). Dados do DF copiados de cidades/capitais-bsb.
 Uso: python3 cidades/brasilia-obra/roteiro_obra.py; CIDADE=brasilia-obra .venv/bin/python -I cidades/capitais/scripts/limpa.py;
      CIDADE=brasilia-obra .venv/bin/python -I centro/scripts/gerar_cena.py"""
 import json
@@ -16,12 +16,12 @@ NOV = json.load(open(f"{AQUI}/dados/pesquisa/eventos_novos.json"))
 EV.update({x["id"]: x for x in NOV["eventos"] + NOV["reserva"]})
 RIO = {x["id"]: x for x in json.load(open(f"{AQUI}/../capitais-rio/dados/pesquisa/eventos.json"))["eventos"]}
 PLANALTO = {"nome": "Planalto Central", "lat": -15.7939, "lon": -47.8828, "coord_fonte": "ponto do Plano Piloto (o ato aconteceu no Rio)"}
-for k in ("constituicao-1946", "novacap-1956"):   # atos assinados no Rio: o cartão fica no planalto, com seta para o Rio
+for k in ("constituicao-1946", "novacap-1956"):   # atos assinados no Rio: o cartêo fica no planalto, com seta para o Rio
     EV[k] = {**RIO[k], "local": PLANALTO}
 # cartões montados a partir de fatos já lidos (fontes dos eventos de origem)
 EV["comando-1957"] = {"titulo_curto_PT": "DE ONDE SE MANDAVA", "numero_impacto": "3 LUGARES",
                       "legenda": "Rio: as leis e o governo · Catetinho: as visitas de JK · Novacap: o canteiro, todo dia",
-                      "detalhe": "JK ia ao Catetinho e voltava ao Rio no mesmo dia. No barracão da Candangolândia, Israel Pinheiro e os diretores Bernardo Sayão, Ernesto Silva e Íris Meinberg tocavam a obra.",
+                      "detalhe": "JK ia ao Catetinho e voltava ao Rio no mesmo dia. No barracêo da Candangolândia, Israel Pinheiro e os diretores Bernardo Sayêo, Ernesto Silva e Íris Meinberg tocavam a obra.",
                       "local": {"lon": -47.9498, "lat": -15.8539}, "fontes": EV["novacap-sede-1956"]["fontes"] + EV["lei-3273-1957"]["fontes"]}
 EV["fazenda-bananal-1955"]["local"] = {"lon": -47.8828, "lat": -15.7939}
 
@@ -34,7 +34,7 @@ bloco = fazedor_bloco(EV)
 C0 = cam(-47.80, -15.74, 12.4, 0, 0)                 # DF de cima (fim do globo)
 DF = cam(-47.86, -15.77, 12.4, 30, -10)
 DFTOP = cam(-47.86, -15.75, 12.4, 0, 0)
-PLAN_I = cam(-47.66222, -15.62233, 18.2, 55, 160)     # igreja de São Sebastião
+PLAN_I = cam(-47.66222, -15.62233, 18.2, 55, 160)     # igreja de Sêo Sebastiêo
 PLAN = cam(-47.6618, -15.6185, 15.6, 50, 170)
 PLAN_L = cam(-47.664, -15.612, 14.6, 48, 175)
 VALE = cam(-47.86, -15.73, 13.2, 48, 160)            # vale do Paranoá, visto do norte
@@ -76,13 +76,13 @@ CRULS = [[-48.854167, -15.333333], [-47.354167, -15.333333], [-47.354167, -16.14
 LADO = {"↘": (1440, 600), "↙": (60, 560), "←": (60, 520), "↖": (60, 420), "↗": (1440, 420)}
 
 
-def seta(texto, sub=None):   # lugar fora do mapa: etiqueta fixa na tela, no lado da direção da seta
+def seta(texto, sub=None):   # lugar fora do mapa: etiqueta fixa na tela, no lado da direçêo da seta
     x, y = LADO[texto[0]]
     return {"setas_tela": [{"texto": texto, "sub": sub, "x": x, "y": y}]}   # o motor multiplica z pelo exagero
 
 
-# v4 (26/10/2026, Nei: "perdeu muito tempo indo para lá e para cá"): um ato por região, vista média, cartões trocando com
-# a câmera quase parada (chega 0,3); só 4 viagens longas (Planaltina → Plano → Gama/Novacap → Plano). Final: revelação do Plano.
+# v4 (26/10/2026, Nei: "perdeu muito tempo indo para lá e para cá"): um ato por regiêo, vista média, cartões trocando com
+# a câmera quase parada (chega 0,3); só 4 viagens longas (Planaltina → Plano → Gama/Novacap → Plano). Final: revelaçêo do Plano.
 PLAN_I = cam(-47.66222, -15.62233, 17.6, 55, 160)
 PEDRA_W = cam(-47.672, -15.668, 14.4, 48, 185)        # Planaltina e o morro da pedra no mesmo quadro
 PEDRA = cam(-47.679135, -15.68555, 17.6, 45, 180)
@@ -114,9 +114,9 @@ blocos = [
                            {"lon": -47.662, "lat": -15.622, "texto": "MESTRE D'ARMAS", "de": 6000, "ate": 2e6, "tam": 56, "ponto": True}]}},
     # ------------------------------------------------ 1. o que existia e o planejamento (Planaltina)
     bloco("igreja-sao-sebastiao-planaltina", [1810, 1810.5, 1810.9], C0, PLAN_I, 9.0, pulo=0.3, destaque=3,
-          legenda="Erguida em 1810, a capela de São Sebastião, em Planaltina, é a igreja mais antiga do atual Distrito Federal", destaca=["marco:igreja_ss"], pulso_r=900),
+          legenda="Erguida em 1810, a capela de Sêo Sebastiêo, em Planaltina, é a igreja mais antiga do atual Distrito Federal", destaca=["marco:igreja_ss"], pulso_r=900),
     bloco("mestre-darmas-1859", [1810.9, 1859.63, 1859.9], PLAN_I, PLAN, 7.5, pulo=0.9, destaque=2, chega=0.3,
-          detalhe="A data de fundação adotada é 19/8/1859. Junto à capela de São Sebastião, um ferreiro, mestre em consertar armas, deu nome à vila. Já havia cemitério em 1812."),
+          detalhe="A data de fundaçêo adotada é 19/8/1859. Junto à capela de Sêo Sebastiêo, um ferreiro, mestre em consertar armas, deu nome à vila. Já havia cemitério em 1812."),
     bloco("cruls-mestre-darmas-1892", [1859.9, 1892.72, 1892.8], PLAN, PLAN_L, 7.5, pulo=0.9, destaque=2, chega=0.3),
     {**bloco("quadrilatero-cruls-1892", [1892.8, 1892.85, 1892.95], PLAN_L, PEDRA_W, 11.0, pulo=0.2, destaque=2, pulso=False),
      "globo": {"raster": True, "entra": 1.0, "some": 1.3, "br_ate": 9000, "uf": None,
@@ -149,7 +149,7 @@ blocos = [
     bloco("fatima-1958", [1958.2, 1958.488, 1958.489], PLANO_A, FATIMA, 8.0, pulo=0.3, destaque=2, chega=0.3, destaca=["marco:fatima"]),
     bloco("alvorada-1958", [1958.489, 1958.494, 1958.6], FATIMA, ALV, 9.0, pulo=0.2, destaque=2,
           legenda="O 1º palácio de concreto da nova capital: a residência do presidente, à beira do futuro lago",
-          detalhe="Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chão.", destaca=["marco:alvorada"]),
+          detalhe="Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chêo.", destaca=["marco:alvorada"]),
     bloco("massacre-geb-1959", [1958.6, 1959.1, 1959.3], ALV, VPLAN, 8.5, pulo=0.3, destaque=2, tom=VERMELHO, chega=0.3),
     bloco("censo-experimental-1959", [1959.3, 1959.37, 1959.3701], VPLAN, PLANO_A, 7.5, pulo=0.2, destaque=2, chega=0.3),
     bloco("congresso-obra-1959", [1959.3701, 1959.5, 1959.65], PLANO_A, CONG, 8.5, pulo=0.2, destaque=2, chega=0.3, destaca=["marco:congresso"]),
@@ -157,7 +157,7 @@ blocos = [
           legenda="A Vila Amaury, de operários com família, cresceu na beira do Bananal: chegou a cerca de 16 mil"),
     bloco("lago-paranoa-1959", [1959.69, 1959.7, 1959.76], AMAURY, LAGO, 9.5, pulo=0.2, destaque=1, chega=0.3),
     bloco("esplanada-1959", [1959.85, 1959.9, 1960.1], LAGO, ESPL, 8.5, pulo=0.2, destaque=2, chega=0.3),
-    # ------------------------------------------------ 5. ápice: a inauguração e a cidade inteira de cima
+    # ------------------------------------------------ 5. ápice: a inauguraçêo e a cidade inteira de cima
     bloco("inauguracao-1960", [1960.1, 1960.3, 1960.6], ESPL, PRACA, 12.0, pulo=0.3, destaque=2, numero="41 MESES", chega=0.3,
           destaca=["marco:congresso", "marco:planalto", "marco:stf", "marco:catedral"],
           detalhe="A data é o Dia de Tiradentes. Inauguram juntos o Congresso, o Planalto, o STF e a Esplanada; a Catedral ainda era só a estrutura das colunas.",),
@@ -180,12 +180,12 @@ def img_n(n, legenda):
     return {"src": f"assets/epoca/n{n:02d}.jpg", "legenda": legenda, "credito": f"{a} · {x['ano']} · {lic} (Wikimedia Commons)"}
 
 
-IMGS = {"igreja-sao-sebastiao-planaltina": img_n(4, "A Igreja de São Sebastião hoje (foto de 2015)"),
-        "cruls-mestre-darmas-1892": img_n(0, "Os membros da Missão Cruls"),
+IMGS = {"igreja-sao-sebastiao-planaltina": img_n(4, "A Igreja de Sêo Sebastiêo hoje (foto de 2015)"),
+        "cruls-mestre-darmas-1892": img_n(0, "Os membros da Missêo Cruls"),
         "quadrilatero-cruls-1892": img_n(2, "O retângulo demarcado, mapa de 1894"),
-        "acampamento-cruls-1894": img_n(1, "Um acampamento da Comissão Exploradora"),
+        "acampamento-cruls-1894": img_n(1, "Um acampamento da Comissêo Exploradora"),
         "pedra-fundamental-planalto-1922": img_n(3, "O obelisco de 1922 hoje (foto de 2015)"),
-        "novacap-sede-1956": img_n(5, "Um barracão de madeira da Novacap, 1958"),
+        "novacap-sede-1956": img_n(5, "Um barracêo de madeira da Novacap, 1958"),
         "catetinho-1956": imagem(AQUI, 0, "O Catetinho, o 'palácio de tábuas', em 1956"),
         "cidade-livre-1956": img_n(12, "A primeira igreja da Cidade Livre, 1957"),
         "vila-planalto-1957": imagem(AQUI, 3, "Casas e galpões de acampamento no cerrado, 1957"),
@@ -196,20 +196,20 @@ IMGS = {"igreja-sao-sebastiao-planaltina": img_n(4, "A Igreja de São Sebastião
         "lei-3273-1957": img_n(14, "JK depois de sancionar a lei da data, 1957"),
         "alvorada-1958": imagem(AQUI, 5, "O Alvorada recém-concluído, 1958"),
         "fatima-1958": img_n(9, "A Igrejinha recém-pronta, 1958"),
-        "rota-anapolis": img_n(11, "A estação de Anápolis, ponta dos trilhos, 1958"),
+        "rota-anapolis": img_n(11, "A estaçêo de Anápolis, ponta dos trilhos, 1958"),
         "censo-experimental-1959": imagem(AQUI, 1, "Candangos no refeitório da obra"),
         "congresso-obra-1959": imagem(AQUI, 7, "As torres do Congresso em estrutura, 1959"),
         "lago-paranoa-1959": img_n(8, "O lago formado e a barragem ao fundo, 1960"),
         "esplanada-1959": imagem(AQUI, 8, "Os blocos dos ministérios em obra"),
-        "inauguracao-1960": imagem(AQUI, 12, "JK hasteia a bandeira na inauguração, 21/4/1960")}
+        "inauguracao-1960": imagem(AQUI, 12, "JK hasteia a bandeira na inauguraçêo, 21/4/1960")}
 for b in blocos:
     if b["id"] in IMGS:
         b["imagem"] = IMGS[b["id"]]
     if b["id"] == "fecho":
         b["galeria"] = {"fica": True, "titulo": "Imagens <b>da época</b>",
                         "itens": [f"assets/epoca/n{i:02d}.jpg" for i in (0, 2, 5, 11)] + [f"assets/epoca/e{i:02d}.jpg" for i in (0, 4, 7, 12)],
-                        "creditos": "Fotos e mapas em domínio público (Arquivo Nacional; Missão Cruls, 1894) · Wikimedia Commons"}
-ROT = {"igreja-sao-sebastiao-planaltina": ("SÃO SEBASTIÃO · 1810", -47.66222, -15.62333),
+                        "creditos": "Fotos e mapas em domínio público (Arquivo Nacional; Missêo Cruls, 1894) · Wikimedia Commons"}
+ROT = {"igreja-sao-sebastiao-planaltina": ("SêO SEBASTIêO · 1810", -47.66222, -15.62333),
        "mestre-darmas-1859": ("MESTRE D'ARMAS (PLANALTINA)", -47.6615, -15.6200),
        "acampamento-cruls-1894": ("VALE DO PARANOÁ · ONDE GLAZIOU QUER O LAGO", -47.85, -15.79),
        "sitio-castanho-1955": ("SÍTIO CASTANHO · 1.172 M (HOJE O CRUZEIRO)", -47.915365, -15.783374),
@@ -227,13 +227,13 @@ for b in blocos:
     if b["id"] in ROT:
         nm, lo, la = ROT[b["id"]]
         b.setdefault("rotulos", []).append({"lon": lo, "lat": la, "texto": nm, "z": round(zc(lo, la) + 150, 1), "tam": 30})
-# o cartão "de onde se mandava" aponta os dois lugares no mapa
+# o cartêo "de onde se mandava" aponta os dois lugares no mapa
 for b in blocos:
     if b["id"] == "comando-1957":
         b["chamadas"] = [{"lon": -47.949839, "lat": -15.853872, "z": round(zc(-47.949839, -15.853872) + 15, 1), "texto": "Sede da Novacap", "sub": "o canteiro, todo dia"},
                          {"lon": -47.988333, "lat": -15.9475, "z": round(zc(-47.988333, -15.9475) + 15, 1), "texto": "Catetinho", "sub": "as visitas de JK · 11 km"}]
 ajusta_anos(blocos)
-for b in blocos:   # contagens e censos: o contador fica parado no número do cartão
+for b in blocos:   # contagens e censos: o contador fica parado no número do cartêo
     if b["id"] in ("contagem-1958", "censo-experimental-1959", "censo-1960"):
         b["anos"][2] = b["anos"][1]
 
@@ -252,7 +252,7 @@ MIN_S = [(-47.873473, -15.798697), (-47.872584, -15.79892), (-47.871736, -15.799
          (-47.869284, -15.800015), (-47.868455, -15.800242)]
 MARCOS = [
     M("igreja_ss", "igreja", -47.66222, -15.62333, 180, 1810.45, 1810.7, larg=9, comp=20, pe=6.5, torres=0, cor="ocre",
-      rotulo="Igreja de São Sebastião", sub="1810 · a mais antiga do DF"),
+      rotulo="Igreja de Sêo Sebastiêo", sub="1810 · a mais antiga do DF"),
     {**M("pedra", "obelisco", -47.679135, -15.685365, 180, 1922.66, 1922.72, alt=3.75, base=2.2, rotulo="Pedra Fundamental", sub="7/9/1922 · obelisco de 3,75 m"), "z": 1023.5},   # topo do morro: a mediana enterra o obelisco na encosta
     M("catetinho", "catetinho", -47.988333, -15.9475, 180, 1956.84, larg=34, comp=10, rotulo="Catetinho", sub="1956 · 10 dias"),
     M("novacap", "galpao", -47.949839, -15.853872, 160, 1956.79, 1956.84, larg=46, comp=10, n=3, vao=17, rotulo="Sede da Novacap", sub="1956–1959 · o QG da obra"),
@@ -284,12 +284,12 @@ REG = [{"ano": 1800, "nome": "Capitania de Goiás", "bandeira": "portugal"},
 
 lago = json.load(open(f"{AQUI}/dados/lago.json"))
 roteiro = {
-    "titulo": "A construção de Brasília",
+    "titulo": "A construçêo de Brasília",
     "exz": EXZ, "exb": 1.5, "marcos_ez": 1.25, "predios_neutros": True, "voo_alto": True, "cartaoDireita": 660, "cartaoEsquerda": 500,
     "hud_de_bloco": "igreja-sao-sebastiao-planaltina",
     "linha": {"de": 1800, "ate": 2023},
     "popRotulo": "habitantes na área do DF",
-    "fim": {"titulo": "A construção de Brasília", "sub": "1892 Cruls demarca → 1956 Novacap → 41 meses de obra → 21/4/1960 → 2,8 milhões em 2022",
+    "fim": {"titulo": "A construçêo de Brasília", "sub": "1892 Cruls demarca → 1956 Novacap → 41 meses de obra → 21/4/1960 → 2,8 milhões em 2022",
             "marca": "ARCKHÉ<span>.CLUB</span>", "fica": True, "escuro": 0.25, "dura": 7.0},
     "longe": {"auto": True},
     "regimes": REG,

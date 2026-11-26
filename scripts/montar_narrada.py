@@ -1,4 +1,4 @@
-"""Versão narrada = camada de áudio sobre o vídeo sem narração (regra do motor, 21/10/2026).
+"""Versêo narrada = camada de áudio sobre o vídeo sem narraçêo (regra do motor, 21/10/2026).
 Cada fala entra no início do evento do bloco (blocos_t da cena); confere que cabe no bloco; música abaixa sob a voz.
 Saída: cidades/<id>/final/audio-narrado.wav (-14 LUFS).  Uso: CIDADE=<id> python3 scripts/montar_narrada.py"""
 import json, os, re, subprocess, sys
@@ -7,7 +7,7 @@ C = json.loads(re.sub(r"^window.CENA = |;\s*$", "", open(f"{DIR}/cena/cena.js").
 BT, tem = C["blocos_t"], json.load(open(f"{DIR}/narracao/tempos.json"))
 LEAD, FOLGA = 0.3, 0.8
 erros = [f"{k}: fala {v['dur']:.1f} s > bloco {BT[k][1]-BT[k][0]-LEAD-FOLGA:.1f} s" for k, v in tem.items() if v["dur"] > BT[k][1] - BT[k][0] - LEAD - FOLGA]
-if erros: sys.exit("NÃO CABE:\n" + "\n".join(erros))
+if erros: sys.exit("NêO CABE:\n" + "\n".join(erros))
 dur = C["duracao"]; ins, fil = [], []
 for i, (k, v) in enumerate(tem.items()):
     ms = int((BT[k][0] + LEAD) * 1000); ins += ["-i", v["wav"]]

@@ -1,5 +1,5 @@
 """Peças comuns dos 3 roteiros de "As capitais do Brasil" (Salvador → Rio → Brasília).
-Cada ato é uma cidade do motor (cidades/capitais-ssa, capitais-rio, capitais-bsb) renderizada com o motor da versão centro
+Cada ato é uma cidade do motor (cidades/capitais-ssa, capitais-rio, capitais-bsb) renderizada com o motor da versêo centro
 (centro/motor + marcos.js + marcos-capitais.js) e emendada em cidades/capitais/montar.py.
 A linha do tempo do topo é a MESMA nos 3 atos (1549 → 2024) para a história parecer contínua."""
 import json
@@ -54,7 +54,7 @@ def titulo(e, ultimas=1):
 
 
 class Chao:
-    """altura do chão (m) da cidade, a partir de dados/chao.npy e do bbox do config"""
+    """altura do chêo (m) da cidade, a partir de dados/chao.npy e do bbox do config"""
     def __init__(self, aqui):
         self.ch = np.load(f"{aqui}/dados/chao.npy"); cfg = json.load(open(f"{aqui}/config.json"))
         self.W, self.S, self.E, self.N = cfg["bbox"]; self.H, self.Wd = self.ch.shape
@@ -82,7 +82,7 @@ def fazedor_bloco(EV):
              "cartao": {"titulo": kw.pop("titulo", titulo(e, kw.pop("destaque", 1))), "numero": kw.pop("numero", e.get("numero_impacto", "")),
                         "legenda": kw.pop("legenda", e["legenda"]), "detalhe": kw.pop("detalhe", e.get("detalhe", "")),
                         "fonte": fonte(e), "local": [e["local"]["lon"], e["local"]["lat"]]}}
-        if "cartao_de" in kw:   # o cartão entra depois que a câmera chega (fração do bloco)
+        if "cartao_de" in kw:   # o cartêo entra depois que a câmera chega (fraçêo do bloco)
             b["cartao"]["de"] = kw.pop("cartao_de")
         b.update(kw)
         return b
@@ -90,7 +90,7 @@ def fazedor_bloco(EV):
 
 
 def ajusta_anos(blocos):
-    """o 3º ano do bloco (fim) não passa do ano do evento + 0,95 (contador mostra o ano certo enquanto o cartão está na tela)"""
+    """o 3º ano do bloco (fim) nêo passa do ano do evento + 0,95 (contador mostra o ano certo enquanto o cartêo está na tela)"""
     for b in blocos:
         a = b["anos"]
         if len(a) == 3 and "cartao" in b:

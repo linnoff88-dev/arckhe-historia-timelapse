@@ -1,6 +1,6 @@
-"""Monta "As capitais do Brasil" (fase 1, sem narração): emenda os 3 atos com uma transição curta, trilha de música contínua (-14 LUFS).
+"""Monta "As capitais do Brasil" (fase 1, sem narraçêo): emenda os 3 atos com uma transiçêo curta, trilha de música contínua (-14 LUFS).
 Entrada: cidades/capitais-{ssa,rio,bsb}/final/video.mp4 (render_trechos do motor centro).
-Saída: cidades/capitais/final/capitais-v<N>.mp4 e a versão 540p.
+Saída: cidades/capitais/final/capitais-v<N>.mp4 e a versêo 540p.
 Uso: .venv/bin/python -I cidades/capitais/montar.py [--versao 1]"""
 import json, os, subprocess, sys
 
@@ -8,8 +8,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
 V = sys.argv[sys.argv.index("--versao") + 1] if "--versao" in sys.argv else "1"
 ATOS = ["capitais-ssa", "capitais-rio", "capitais-bsb"]
-XF = 0.8   # transição entre atos (s)
-CORTE_FIM = 2.4   # o motor escurece os últimos 3,2 s de cada cena; nos atos 1 e 2 corta-se isso para o preto cair na transição
+XF = 0.8   # transiçêo entre atos (s)
+CORTE_FIM = 2.4   # o motor escurece os últimos 3,2 s de cada cena; nos atos 1 e 2 corta-se isso para o preto cair na transiçêo
 FIN = f"{AQUI}/final"; os.makedirs(FIN, exist_ok=True)
 
 

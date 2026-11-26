@@ -1,7 +1,7 @@
 """roteiro.json (+ narracao/tempos.json, se existir) → cidades/<id>/cena/cena.js
 
-Duração do bloco: `dur` fixo (vídeo sem narração) ou fala medida/estimada + respiro (narrado).
-Com 3 anos no bloco, o tempo avança rápido no 'pulo' (s) antes do evento; cartão, efeitos e fala entram depois.
+Duraçêo do bloco: `dur` fixo (vídeo sem narraçêo) ou fala medida/estimada + respiro (narrado).
+Com 3 anos no bloco, o tempo avança rápido no 'pulo' (s) antes do evento; cartêo, efeitos e fala entram depois.
 Uso: CIDADE=<id> .venv/bin/python -I scripts/gerar_cena.py [--saida pasta]
 """
 import json
@@ -59,7 +59,7 @@ def main():
         else:
             C["anos"] += [[round(t0, 3), an[0]], [round(t1 - 0.001, 3), an[1]]]
         if "dur" in b and b["cam"][0] != b["cam"][1]:
-            # sem narração: chega ao alvo cedo e segura com leve avanço enquanto o cartão é lido
+            # sem narraçêo: chega ao alvo cedo e segura com leve avanço enquanto o cartêo é lido
             ch_ = t0 + pre + (dur - pre) * b.get("chega", 0.45)
             fim_ = dict(b["cam"][1]); fim_["zoom"] = fim_["zoom"] + 0.12
             C["cam"] += [[round(t0, 3), b["cam"][0]], [round(ch_, 3), b["cam"][1]], [round(t1 - 0.001, 3), fim_]]
@@ -116,7 +116,7 @@ def main():
         C["linha"]["marcas"] = sorted({round(b["anos"][-2] if len(b["anos"]) == 3 else b["anos"][0]) for b in rot["blocos"] if "cartao" in b})
     os.makedirs(saida, exist_ok=True)
     open(f"{saida}/cena.js", "w").write("window.CENA = " + json.dumps(C, ensure_ascii=False, indent=1) + ";\n")
-    print(f"cena {saida}/cena.js · duração {t:.1f} s · blocos {len(rot['blocos'])} · cartões {len(C['cartoes'])}")
+    print(f"cena {saida}/cena.js · duraçêo {t:.1f} s · blocos {len(rot['blocos'])} · cartões {len(C['cartoes'])}")
 
 
 if __name__ == "__main__":

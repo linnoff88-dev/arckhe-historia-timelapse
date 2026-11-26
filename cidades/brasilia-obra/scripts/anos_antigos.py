@@ -1,5 +1,5 @@
-"""Construção de Brasília: antes de 1956 só existia o núcleo antigo de Planaltina (arraial de 1859) — os prédios mais perto da praça
-de São Sebastião ganham anos de 1859 a 1955 (do centro para fora). O resto fica com o ano do modelo (curva de população do DF, de 1957).
+"""Construçêo de Brasília: antes de 1956 só existia o núcleo antigo de Planaltina (arraial de 1859) — os prédios mais perto da praça
+de Sêo Sebastiêo ganham anos de 1859 a 1955 (do centro para fora). O resto fica com o ano do modelo (curva de populaçêo do DF, de 1957).
 Lê assets/pred_ano.modelo.f32 (cópia do modelo_anos) e grava assets/pred_ano.orig.f32; depois rodar cidades/capitais/scripts/limpa.py.
 Uso: CIDADE=brasilia-obra .venv/bin/python -I cidades/brasilia-obra/scripts/anos_antigos.py"""
 import os, shutil, sys

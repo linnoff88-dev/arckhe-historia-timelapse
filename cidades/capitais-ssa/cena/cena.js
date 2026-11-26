@@ -1345,7 +1345,7 @@ window.CENA = {
   {
    "titulo": "BAÍA DE <b>TODOS OS SANTOS</b>",
    "numero": "1º/11/1501",
-   "legenda": "Uma expedição portuguesa entra na baía no Dia de Todos os Santos e lhe dá o nome",
+   "legenda": "Uma expediçêo portuguesa entra na baía no Dia de Todos os Santos e lhe dá o nome",
    "detalhe": "A frota de Gaspar de Lemos, com o cartógrafo Américo Vespúcio, mapeava a costa achada por Cabral um ano antes. Era costume batizar cada lugar com o santo do dia.",
    "fonte": "Wikipédia",
    "local": [
@@ -1372,7 +1372,7 @@ window.CENA = {
    "titulo": "A VILA DO <b>PEREIRA</b>",
    "numero": "1536",
    "legenda": "O donatário Francisco Pereira Coutinho chega e funda uma vila junto à barra",
-   "detalhe": "D. João III dividiu o Brasil em capitanias hereditárias. Coutinho ergueu uma torre e casas de barro no alto do atual Porto da Barra — a Vila Velha, recebido pelo grupo de Caramuru.",
+   "detalhe": "D. Joêo III dividiu o Brasil em capitanias hereditárias. Coutinho ergueu uma torre e casas de barro no alto do atual Porto da Barra — a Vila Velha, recebido pelo grupo de Caramuru.",
    "fonte": "Wikipédia",
    "local": [
     -38.5333,
@@ -1397,8 +1397,8 @@ window.CENA = {
   {
    "titulo": "O REI CRIA <b>O GOVERNO-GERAL</b>",
    "numero": "17/12/1548",
-   "legenda": "As capitanias fracassam; D. João III compra a da Bahia e manda fundar uma capital",
-   "detalhe": "Só Pernambuco e São Vicente deram certo. O Regimento trazia regras de fazenda, justiça, defesa, catequese e a ordem de erguer uma cidade-fortaleza, sede do governo de todo o Brasil.",
+   "legenda": "As capitanias fracassam; D. Joêo III compra a da Bahia e manda fundar uma capital",
+   "detalhe": "Só Pernambuco e Sêo Vicente deram certo. O Regimento trazia regras de fazenda, justiça, defesa, catequese e a ordem de erguer uma cidade-fortaleza, sede do governo de todo o Brasil.",
    "fonte": "Wikipédia",
    "local": [
     -38.5126,
@@ -1411,7 +1411,7 @@ window.CENA = {
    "titulo": "POR QUE A <b>BAHIA?</b>",
    "numero": "MEIO DA COSTA",
    "legenda": "A capitania mais central da costa, com um grande porto protegido e terra fértil",
-   "detalhe": "A baía era ancoradouro natural e sítio defensivo, com peixe e terra boa. E já havia o povoado de Caramuru para apoiar os recém-chegados. Ficava no meio do caminho entre Pernambuco e São Vicente.",
+   "detalhe": "A baía era ancoradouro natural e sítio defensivo, com peixe e terra boa. E já havia o povoado de Caramuru para apoiar os recém-chegados. Ficava no meio do caminho entre Pernambuco e Sêo Vicente.",
    "fonte": "Wikipédia",
    "local": [
     -38.633,
@@ -1436,7 +1436,7 @@ window.CENA = {
   {
    "titulo": "UMA CIDADE <b>NO ALTO</b>",
    "numero": "85 M DE ESCARPA",
-   "legenda": "Tomé de Sousa sobe a encosta e escolhe um espigão com água e defesa natural",
+   "legenda": "Tomé de Sousa sobe a encosta e escolhe um espigêo com água e defesa natural",
    "detalhe": "A Vila Velha era acidentada e exposta. Pelo risco do mestre Luís Dias, a cidade nasceu planejada em dois níveis: a Alta, do governo e da Igreja, e a Baixa, do porto, separadas por 85 m de escarpa.",
    "fonte": "Wikipédia",
    "local": [
@@ -1447,7 +1447,7 @@ window.CENA = {
    "t1": 98.5
   },
   {
-   "titulo": "TAIPA DE PILÃO <b>E PALHA</b>",
+   "titulo": "TAIPA DE PILêO <b>E PALHA</b>",
    "numero": "1549",
    "legenda": "Sobem os muros de taipa, a Casa do Governador, a Câmara e Cadeia e a igreja de palha",
    "detalhe": "Na praça ficavam o governador (lado sul), a câmara e cadeia (leste) e a fazenda e alfândega (norte), com o pelourinho no meio e o lado do mar aberto, com canhões. Embaixo, os armazéns da Ribeira.",
@@ -1463,7 +1463,7 @@ window.CENA = {
    "titulo": "OS JESUÍTAS DE <b>NÓBREGA</b>",
    "numero": "1º COLÉGIO",
    "legenda": "Os primeiros jesuítas da América erguem a capela da Ajuda e depois o colégio",
-   "detalhe": "Manuel da Nóbrega quis o colégio fora dos muros, no futuro Terreiro de Jesus, apesar da objeção de Tomé de Sousa. A catequese dos tupinambás começa no mesmo ano.",
+   "detalhe": "Manuel da Nóbrega quis o colégio fora dos muros, no futuro Terreiro de Jesus, apesar da objeçêo de Tomé de Sousa. A catequese dos tupinambás começa no mesmo ano.",
    "fonte": "Wikipédia",
    "local": [
     -38.51306,
@@ -1489,7 +1489,7 @@ window.CENA = {
    "titulo": "40 ENGENHOS <b>NO RECÔNCAVO</b>",
    "numero": "40 ENGENHOS",
    "legenda": "O açúcar enriquece a cidade: 40 engenhos ao redor da baía, movidos por escravizados",
-   "detalhe": "Gabriel Soares de Sousa conta 40 engenhos ao redor da baía em 1587. Os pontos no mapa só ilustram a volta da baía: os engenhos não têm local publicado.",
+   "detalhe": "Gabriel Soares de Sousa conta 40 engenhos ao redor da baía em 1587. Os pontos no mapa só ilustram a volta da baía: os engenhos nêo têm local publicado.",
    "fonte": "digital.bbm.usp.br; Wikipédia",
    "local": [
     -38.633,
@@ -1501,7 +1501,7 @@ window.CENA = {
   {
    "titulo": "O 1º TRIBUNAL DO <b>BRASIL</b>",
    "numero": "7/3/1609",
-   "legenda": "Instala-se a Relação da Bahia, a primeira corte de apelação da colônia",
+   "legenda": "Instala-se a Relaçêo da Bahia, a primeira corte de apelaçêo da colônia",
    "detalhe": "Criada pelo rei Filipe II para limitar o poder dos ouvidores, só foi instalada 22 anos depois, por atrasos na viagem dos desembargadores. Fechou em 1626 e voltou em 1652.",
    "fonte": "tjba.jus.br",
    "local": [
@@ -1515,7 +1515,7 @@ window.CENA = {
    "titulo": "OS HOLANDESES TOMAM <b>A CIDADE</b>",
    "numero": "35 NAVIOS",
    "legenda": "A frota da Companhia das Índias Ocidentais toma a capital do Brasil em um dia",
-   "detalhe": "35 navios e 6.500 homens. O Forte do Mar (São Marcelo), pronto em 1623, foi o primeiro a cair e dali saíram balas incendiárias. A milícia fugiu; o governo passou para Olinda.",
+   "detalhe": "35 navios e 6.500 homens. O Forte do Mar (Sêo Marcelo), pronto em 1623, foi o primeiro a cair e dali saíram balas incendiárias. A milícia fugiu; o governo passou para Olinda.",
    "fonte": "Wikipédia",
    "local": [
     -38.51778,
@@ -1528,7 +1528,7 @@ window.CENA = {
    "titulo": "A JORNADA <b>DOS VASSALOS</b>",
    "numero": "52 NAVIOS",
    "legenda": "A maior armada já vista no hemisfério sul cerca o porto e expulsa os holandeses",
-   "detalhe": "Portugueses e espanhóis (União Ibérica) mandaram 52 navios sob D. Fadrique de Toledo. Com fome e doença, a guarnição holandesa se rendeu em 1º de maio de 1625.",
+   "detalhe": "Portugueses e espanhóis (Uniêo Ibérica) mandaram 52 navios sob D. Fadrique de Toledo. Com fome e doença, a guarniçêo holandesa se rendeu em 1º de maio de 1625.",
    "fonte": "Wikipédia",
    "local": [
     -38.51417,
@@ -1554,7 +1554,7 @@ window.CENA = {
    "titulo": "A DISPUTA <b>DO PRATA</b>",
    "numero": "22/1/1680",
    "legenda": "Portugal funda a Colônia do Sacramento no rio da Prata: a fronteira sul vira guerra",
-   "detalhe": "Quem fundou foi o governador do Rio, Manuel Lobo, com apoio dos comerciantes do Rio. A briga com a Espanha pelo sul duraria um século — e o Rio, não Salvador, ficava perto dela.",
+   "detalhe": "Quem fundou foi o governador do Rio, Manuel Lobo, com apoio dos comerciantes do Rio. A briga com a Espanha pelo sul duraria um século — e o Rio, nêo Salvador, ficava perto dela.",
    "fonte": "Wikipédia",
    "local": [
     -38.5126,
@@ -1580,7 +1580,7 @@ window.CENA = {
    "titulo": "A MOEDA VAI PARA <b>O RIO</b>",
    "numero": "1694 → 1699",
    "legenda": "A Casa da Moeda, criada em Salvador para cunhar o ouro, muda-se para o Rio em 1699",
-   "detalhe": "Foi fundada na capital em 1694, mas o ouro descia de Minas pelo porto do Rio. Em 1699 as primeiras moedas foram cunhadas lá. Foi o primeiro órgão do governo a trocar Salvador pelo Rio.",
+   "detalhe": "Foi fundada na capital em 1694, mas o ouro descia de Minas pelo porto do Rio. Em 1699 as primeiras moedas foram cunhadas lá. Foi o primeiro órgêo do governo a trocar Salvador pelo Rio.",
    "fonte": "Wikipédia",
    "local": [
     -38.5126,
@@ -1593,7 +1593,7 @@ window.CENA = {
    "titulo": "O <b>CAMINHO NOVO</b>",
    "numero": "1707",
    "legenda": "Abre-se uma estrada direta do porto do Rio às minas: o ouro passa a sair pelo Rio",
-   "detalhe": "O caminho velho, por Paraty, tinha trecho de mar com piratas. Garcia Rodrigues Paes, filho de Fernão Dias, abriu a nova via, cobrando pedágio. O Rio virou o porto do ouro.",
+   "detalhe": "O caminho velho, por Paraty, tinha trecho de mar com piratas. Garcia Rodrigues Paes, filho de Fernêo Dias, abriu a nova via, cobrando pedágio. O Rio virou o porto do ouro.",
    "fonte": "Wikipédia",
    "local": [
     -38.5126,
@@ -1631,8 +1631,8 @@ window.CENA = {
   {
    "titulo": "POMBAL EXPULSA <b>OS JESUÍTAS</b>",
    "numero": "3/9/1759",
-   "legenda": "Pombal expulsa a Companhia de Jesus: o colégio de Salvador fecha e seus bens são confiscados",
-   "detalhe": "Portugal foi o 1º país a expulsá-los. O chanceler da Relação da Bahia inventariou e vendeu os bens. Salvador perde a maior escola da colônia, criada por Nóbrega em 1549.",
+   "legenda": "Pombal expulsa a Companhia de Jesus: o colégio de Salvador fecha e seus bens sêo confiscados",
+   "detalhe": "Portugal foi o 1º país a expulsá-los. O chanceler da Relaçêo da Bahia inventariou e vendeu os bens. Salvador perde a maior escola da colônia, criada por Nóbrega em 1549.",
    "fonte": "Wikipédia; tjba.jus.br",
    "local": [
     -38.50988,
@@ -1645,7 +1645,7 @@ window.CENA = {
    "titulo": "A ESPANHA TOMA <b>O SACRAMENTO</b>",
    "numero": "30/10/1762",
    "legenda": "Anulado o Tratado de Madri, a Espanha invade a Colônia do Sacramento na Guerra dos Sete Anos",
-   "detalhe": "O Pacto de Família dos Bourbon acirrou a tensão com Portugal. O medo dessa guerra pesou na decisão de Pombal de pôr a capital no Rio, mais perto do Sul e com um só exército para defendê-lo.",
+   "detalhe": "O Pacto de Família dos Bourbon acirrou a tensêo com Portugal. O medo dessa guerra pesou na decisêo de Pombal de pôr a capital no Rio, mais perto do Sul e com um só exército para defendê-lo.",
    "fonte": "Wikipédia; historia.uff.br",
    "local": [
     -38.5126,
@@ -1658,7 +1658,7 @@ window.CENA = {
    "titulo": "A CAPITAL VAI PARA <b>O RIO</b>",
    "numero": "1549–1763",
    "legenda": "Após 214 anos, Pombal muda a sede do Estado do Brasil de Salvador para o Rio de Janeiro",
-   "detalhe": "Motivos: vigiar o ouro de Minas, defender o Sul contra a Espanha e unir o comando militar. O Conde da Cunha foi o 1º vice-rei com sede no Rio. Salvador ficou com o arcebispo e a Relação.",
+   "detalhe": "Motivos: vigiar o ouro de Minas, defender o Sul contra a Espanha e unir o comando militar. O Conde da Cunha foi o 1º vice-rei com sede no Rio. Salvador ficou com o arcebispo e a Relaçêo.",
    "fonte": "Wikipédia; tjba.jus.br; historia.uff.br",
    "local": [
     -38.51167,
@@ -1840,7 +1840,7 @@ window.CENA = {
     70
    ],
    "dura": 6,
-   "rotulo": "Expedição portuguesa",
+   "rotulo": "Expediçêo portuguesa",
    "sub": "1º/11/1501",
    "t0": 24.1,
    "t1": 30.1
@@ -2123,7 +2123,7 @@ window.CENA = {
  "imagens": [
   {
    "src": "assets/epoca/e00.jpg",
-   "legenda": "D. João III, o rei que criou o Governo-Geral",
+   "legenda": "D. Joêo III, o rei que criou o Governo-Geral",
    "credito": "Antonis Mor · 1552 · domínio público (Wikimedia Commons)",
    "t0": 61.7,
    "t1": 69.8
@@ -2137,14 +2137,14 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e01.jpg",
-   "legenda": "Tomé de Sousa (ilustração imaginada, séc. XX)",
+   "legenda": "Tomé de Sousa (ilustraçêo imaginada, séc. XX)",
    "credito": "Margaret Dovaston · 1915 · domínio público (Wikimedia Commons)",
    "t0": 80.1,
    "t1": 88.7
   },
   {
    "src": "assets/epoca/e03.jpg",
-   "legenda": "São Salvador no alto do morro, vista de 1644",
+   "legenda": "Sêo Salvador no alto do morro, vista de 1644",
    "credito": "B. e I. Elsevier · 1644 · domínio público (Wikimedia Commons)",
    "t0": 89.8,
    "t1": 98.4
@@ -2159,27 +2159,27 @@ window.CENA = {
   {
    "src": "assets/epoca/e06.jpg",
    "legenda": "A cidade murada, planta de 1631",
-   "credito": "João Teixeira Albernaz · 1631 · domínio público (Wikimedia Commons)",
+   "credito": "Joêo Teixeira Albernaz · 1631 · domínio público (Wikimedia Commons)",
    "t0": 138.0,
    "t1": 145.6
   },
   {
    "src": "assets/epoca/e04.jpg",
-   "legenda": "O ataque holandês a São Salvador, 1624",
+   "legenda": "O ataque holandês a Sêo Salvador, 1624",
    "credito": "Andries van Eertvelt · 1624 · domínio público (Wikimedia Commons)",
    "t0": 147.3,
    "t1": 156.4
   },
   {
    "src": "assets/epoca/e07.jpg",
-   "legenda": "A recuperação da Bahia, 1625 (Maino)",
+   "legenda": "A recuperaçêo da Bahia, 1625 (Maino)",
    "credito": "Juan Bautista Maíno · 1635 · domínio público (Wikimedia Commons)",
    "t0": 157.6,
    "t1": 166.7
   },
   {
    "src": "assets/epoca/e10.jpg",
-   "legenda": "Vista e planta de São Salvador, 1714",
+   "legenda": "Vista e planta de Sêo Salvador, 1714",
    "credito": "Amédée-François Frézier · 1714 · domínio público (Wikimedia Commons)",
    "t0": 168.8,
    "t1": 176.4
@@ -2517,7 +2517,7 @@ window.CENA = {
    "torres": 2,
    "coroa": "piramide",
    "cor": "ocre",
-   "rotulo": "São Francisco",
+   "rotulo": "Sêo Francisco",
    "sub": "1686–1720",
    "pronto": 1720,
    "destaque": []
@@ -2551,7 +2551,7 @@ window.CENA = {
    "torreao_r": 0.42,
    "larg": 76,
    "comp": 76,
-   "rotulo": "Forte de São Marcelo",
+   "rotulo": "Forte de Sêo Marcelo",
    "sub": "1623 · no mar",
    "pronto": 1623,
    "destaque": []

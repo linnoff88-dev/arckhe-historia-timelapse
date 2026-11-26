@@ -1,5 +1,5 @@
 // marcos-capitais.js — arquétipos novos para "As capitais do Brasil" (Brasília, Rio, Salvador).
-// Carregar DEPOIS de marcos.js: só acrescenta tipos em window.MARCOS.ARQ (os tipos antigos não mudam).
+// Carregar DEPOIS de marcos.js: só acrescenta tipos em window.MARCOS.ARQ (os tipos antigos nêo mudam).
 // Convenções iguais às de marcos.js: metros locais, frente para −y, `rumo` gira a frente para esse azimute.
 (function () {
 'use strict';
@@ -18,7 +18,7 @@ const Q = {
   vitral: hex('#3E7DB0'), vitral2: hex('#7FB4D6'), bronze: hex('#7A6440'),
 };
 
-// superfície de revolução: perfil [[r, z], ...] em torno de (cx, cy); n gomos; normal para fora (ou para o eixo, se dentro)
+// superfície de revoluçêo: perfil [[r, z], ...] em torno de (cx, cy); n gomos; normal para fora (ou para o eixo, se dentro)
 function revol(M, perfil, cx, cy, n, cor, dentro = false, cor2) {
   for (let j = 0; j < perfil.length - 1; j++) { const [r0, z0] = perfil[j], [r1, z1] = perfil[j + 1];
     for (let i = 0; i < n; i++) { const a0 = i / n * TAU, a1 = (i + 1) / n * TAU;
@@ -28,7 +28,7 @@ function revol(M, perfil, cx, cy, n, cor, dentro = false, cor2) {
 }
 // disco (tampa) horizontal
 function disco(M, cx, cy, r, z, n, cor) { const o = []; for (let i = 0; i < n; i++) { const a = i / n * TAU; o.push([cx + r * Math.cos(a), cy + r * Math.sin(a), z]); } M.poli(o, cor, [cx, cy, z - 1]); }
-// placa fina: polígono no plano vertical, extrudado `esp` na direção normal ao plano.
+// placa fina: polígono no plano vertical, extrudado `esp` na direçêo normal ao plano.
 // eixo 'x': o polígono é (y, z) e a placa vai de x−esp/2 a x+esp/2; eixo 'y': polígono (x, z), placa em y.
 function placa(M, pol, eixo, c, esp, cor) {
   const n = pol.length, a = [], b = [];
@@ -63,7 +63,7 @@ const espelho = (M, x0, x1, y0, y1, z = .15) => { M.caixa(x0, x1, y0, y1, 0, z, 
 ARQ.congresso = (m, F, cor) => {
   const M = new Malha(), L = m.larg || 160, C = m.comp || 65, h = m.alt_laje || 11, x0 = -L / 2, x1 = L / 2, y0 = -C / 2, y1 = C / 2;
   const cc = Q.conc, sc = Q.conc2, lc = m.lado_camara ?? 1;
-  // chão: gramado da frente + espelhos d'água
+  // chêo: gramado da frente + espelhos d'água
   if (F.laje > 0) { const k = F.laje;
     espelho(M, x0 - 10, x1 + 10, y1 + 2, y1 + 2 + 70 * k, .12);                  // espelho d'água atrás (em volta das torres)
     M.caixa(x0, x1, y0, y1, 0, .6 * k, { lado: sc, topo: Q.concSombra }); }
@@ -135,7 +135,7 @@ ARQ.palacio_colunas = (m, F, cor) => {
   if (F.coroa > 0) { const k = F.coroa, n = m.col_n || Math.round(L / 12), Hc = H + lajeE;
     for (const [yy, s] of [[y0, -1], [y1, 1]]) {
       if (tipo === 'alvorada') {
-        // arcos invertidos no plano da fachada: cada coluna é larga em cima e afina até tocar o chão num ponto
+        // arcos invertidos no plano da fachada: cada coluna é larga em cima e afina até tocar o chêo num ponto
         const passo = L / n;
         for (let i = 0; i < n; i++) { const xa = x0 + i * passo, xb = xa + passo, xm = (xa + xb) / 2, w = passo * .5, pol = [];
           pol.push([xa + passo * .06, Hc]);
@@ -146,7 +146,7 @@ ARQ.palacio_colunas = (m, F, cor) => {
           const zk = pol.map(([x, z]) => [x, Hc - (Hc - z) * k]);
           placa(M, zk, 'y', yy + s * .2, m.col_esp || 1.5, cc); void w; } }
       else {
-        // Planalto/STF: aleta fina no plano perpendicular à fachada; toca o chão num ponto e "abre" para fora no meio
+        // Planalto/STF: aleta fina no plano perpendicular à fachada; toca o chêo num ponto e "abre" para fora no meio
         const ab = m.col_abre || (tipo === 'stf' ? 4.2 : 8);
         for (let i = 0; i <= n; i++) { const x = x0 + 2 + i * (L - 4) / n, pol = [], N2 = 10;
           for (let j = 0; j <= N2; j++) { const u = j / N2, z = Hc * u; pol.push([yy + s * (ab * Math.sin(Math.PI * u) ** .8 + .3), Hc - (Hc - z) * k]); }
@@ -239,7 +239,7 @@ ARQ.itamaraty = (m, F, cor) => {
   for (let p = 1; p < 4; p++) { const z = p * (H - 1.5) / 4; if (z < hp) M.caixa(x0 + rec - .4, x1 - rec + .4, x0 + rec - .4, x1 - rec + .4, z - .4, z, cc); }
   const passo = L / n, w = 1.1, r = passo / 2 - w / 2;
   for (const face of ['S', 'N', 'E', 'W']) for (let i = 0; i < n; i++) {
-    const u0 = x0 + i * passo, uc = u0 + passo / 2, zA = H - 1.2 - r, pol = [];   // vão do arco: pilar esq + arco + pilar dir (polígono em U invertido, cheio por fora)
+    const u0 = x0 + i * passo, uc = u0 + passo / 2, zA = H - 1.2 - r, pol = [];   // vêo do arco: pilar esq + arco + pilar dir (polígono em U invertido, cheio por fora)
     pol.push([u0, 0], [u0 + w / 2, 0], [u0 + w / 2, zA]);
     for (let j = 1; j < 12; j++) { const a = Math.PI - j / 12 * Math.PI; pol.push([uc + r * Math.cos(a), zA + r * Math.sin(a)]); }
     pol.push([u0 + passo - w / 2, zA], [u0 + passo - w / 2, 0], [u0 + passo, 0], [u0 + passo, H], [u0, H]);
@@ -277,7 +277,7 @@ ARQ.catetinho = (m, F, cor) => {
   return { M, alt: 7.6, sombra: hp };
 };
 
-// GALPÃO de obra (madeira, telhado de zinco em duas águas, cumeeira ao longo de x): escritórios da Novacap, hospital de madeira, alojamentos
+// GALPêO de obra (madeira, telhado de zinco em duas águas, cumeeira ao longo de x): escritórios da Novacap, hospital de madeira, alojamentos
 // m: larg (x), comp (y), pe (altura da parede), n (galpões paralelos), vao (distância entre eles, em y), madeira (cor), zinco (cor)
 ARQ.galpao = (m, F, cor) => {
   const M = new Malha(), L = m.larg || 40, C = m.comp || 9, pe = m.pe || 3.2, n = m.n || 1, vao = m.vao || C + 6;
@@ -411,7 +411,7 @@ ARQ.palacio = (m, F, cor) => {
 };
 const poliRegL = (cx, cy, r, n) => { const o = []; for (let i = 0; i < n; i++) { const a = i / n * TAU; o.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return o; };
 
-// FORTE REDONDO (São Marcelo): cilindro de pedra com parapeito e canhoneiras, torre central
+// FORTE REDONDO (Sêo Marcelo): cilindro de pedra com parapeito e canhoneiras, torre central
 ARQ.forte_redondo = (m, F, cor) => {
   const M = new Malha(), R = m.raio || 23, H = (m.alt || 9) * F.paredes, NL = m.lados || 40;
   const pedra = m.parede ? hex(m.parede) : hex('#A39A88'), pedra2 = esc(pedra, .86);

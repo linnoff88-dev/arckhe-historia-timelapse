@@ -1,8 +1,8 @@
 """Ato 2 de "As capitais do Brasil": o RIO DE JANEIRO como capital (1763 → 1956). Gera cidades/capitais-rio/roteiro.json.
-Foco: os prédios do poder (Paço, Cadeia Velha → Palácio Tiradentes, Senado, São Cristóvão, Itamaraty, Catete, Monroe, Theatro)
+Foco: os prédios do poder (Paço, Cadeia Velha → Palácio Tiradentes, Senado, Sêo Cristóvêo, Itamaraty, Catete, Monroe, Theatro)
 e, dentro deles, a IDEIA de levar a capital para o Planalto (1823 → 1956). O ato termina na lei da Novacap (19/9/1956, no Catete);
-o ato 3 começa na primeira visita de JK ao cerrado (2/10/1956), para a linha do tempo não voltar.
-assets/ e dados/chao.npy foram copiados de cidades/rio (não rodar extrai_*/prep_* aqui).
+o ato 3 começa na primeira visita de JK ao cerrado (2/10/1956), para a linha do tempo nêo voltar.
+assets/ e dados/chao.npy foram copiados de cidades/rio (nêo rodar extrai_*/prep_* aqui).
 Uso: python3 cidades/capitais-rio/roteiro_rio_capital.py"""
 import json
 import os
@@ -13,10 +13,10 @@ sys.path.insert(0, os.path.join(AQUI, "..", "capitais"))
 from comum import *  # noqa
 
 EV = carrega(AQUI)
-# cartão-síntese do porquê de 1960 (fontes lidas na pesquisa: RESUMO.md, "O porquê da mudança para Brasília")
+# cartêo-síntese do porquê de 1960 (fontes lidas na pesquisa: RESUMO.md, "O porquê da mudança para Brasília")
 EV["porque-planalto-1956"] = {"id": "porque-planalto-1956", "titulo_curto_PT": "POR QUE O PLANALTO?", "numero_impacto": "3 MOTIVOS",
     "legenda": "Tirar a sede do litoral exposto, ocupar o interior e unir o país em volta de um centro",
-    "detalhe": "Defesa, coesão do território e ocupação do Centro-Oeste: os argumentos vêm de Hipólito da Costa (1813) e da Missão Cruls (1892). JK somou o '50 anos em 5' e cumpriu a Constituição.",
+    "detalhe": "Defesa, coesêo do território e ocupaçêo do Centro-Oeste: os argumentos vêm de Hipólito da Costa (1813) e da Missêo Cruls (1892). JK somou o '50 anos em 5' e cumpriu a Constituiçêo.",
     "local": {"lon": -43.1762278, "lat": -22.9258639}, "fontes": ["https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Bras%C3%ADlia", "https://pt.wikipedia.org/wiki/Miss%C3%A3o_Cruls"]}
 EXZ = 1.6
 zc = Chao(AQUI)
@@ -84,10 +84,10 @@ blocos = [
     bloco("novacap-1956", [1956.3, 1956.72, 1956.74], CIDADE, FIM, 11.0, pulo=0.5, destaque=2, chega=0.6, destaca=["marco:catete"]),
 ]
 
-IMGS = {"capital-1763": (0, "A baía e a cidade de São Sebastião, mapa de 1775"), "corte-1808": (1, "Desembarque de D. Leopoldina diante do Paço, 1817"),
-        "imperio-1822": (2, "Coroação de D. Pedro I, 1822 (Debret)"), "brasilia-nome-1823": (3, "José Bonifácio de Andrada e Silva"),
-        "fico-1822": (4, "O Largo do Paço e o Paço Imperial"), "constituicao-1891": (5, "O Palácio de São Cristóvão, c. 1862"),
-        "republica-1889": (6, "A Proclamação da República, 1889 (Benedito Calixto)"), "cruls-1892": (7, "A Comissão Cruls no Planalto Central, 1894"),
+IMGS = {"capital-1763": (0, "A baía e a cidade de Sêo Sebastiêo, mapa de 1775"), "corte-1808": (1, "Desembarque de D. Leopoldina diante do Paço, 1817"),
+        "imperio-1822": (2, "Coroaçêo de D. Pedro I, 1822 (Debret)"), "brasilia-nome-1823": (3, "José Bonifácio de Andrada e Silva"),
+        "fico-1822": (4, "O Largo do Paço e o Paço Imperial"), "constituicao-1891": (5, "O Palácio de Sêo Cristóvêo, c. 1862"),
+        "republica-1889": (6, "A Proclamaçêo da República, 1889 (Benedito Calixto)"), "cruls-1892": (7, "A Comissêo Cruls no Planalto Central, 1894"),
         "catete-1897": (8, "O Palácio do Catete com as águias, 1895"), "avenida-central-1904": (9, "A Avenida Central recém-aberta, 1906"),
         "monroe-1925": (10, "O Palácio Monroe no fim da Avenida Central"), "tiradentes-1926": (11, "O Palácio Tiradentes recém-construído"),
         "novacap-1956": (12, "O Congresso em obra em Brasília, 1959")}
@@ -129,7 +129,7 @@ MARCOS = [
       parede="#EDE6D6", cor="#8F8477", rotulo="Senado do Império", sub="Palácio Conde dos Arcos · 1826", sempre=True),
     M("scristovao", "palacio", -43.22611, -22.90583, 168, 1700, larg=105, comp=74, andares=3, pe=6, platibanda=1.6, avanco=30,
       parede="#E9D9B8", cor="#F4F0E8", torres_canto={"larg": 12, "alt": 6}, estatuas_canto=True,
-      rotulo="Palácio de São Cristóvão", sub="Constituinte de 1891", sempre=True),
+      rotulo="Palácio de Sêo Cristóvêo", sub="Constituinte de 1891", sempre=True),
     M("itamaraty", "palacio", -43.18806, -22.903056, 340, 1851, 1855, larg=56, comp=43, andares=2, pe=6.5, platibanda=1.4, avanco=18,
       parede="#E6B8B4", cor="#F1EEE8", rotulo="Palácio Itamaraty", sub="governo · 1889–1897"),
     M("catete", "palacio", -43.1762278, -22.9258639, 265, 1858, 1866, larg=33, comp=26, andares=3, pe=6, platibanda=1.4, avanco=0,

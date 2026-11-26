@@ -1,5 +1,5 @@
-"""Monta cidades/floripa/roteiro.json a partir de dados/pesquisa/eventos.json + direção visual de cada evento.
-Vídeo SEM narração: o cartão conta a história (título, número de impacto, legenda, detalhe, fonte).
+"""Monta cidades/floripa/roteiro.json a partir de dados/pesquisa/eventos.json + direçêo visual de cada evento.
+Vídeo SEM narraçêo: o cartêo conta a história (título, número de impacto, legenda, detalhe, fonte).
 Uso: python3 cidades/floripa/roteiro_floripa.py"""
 import json
 import os
@@ -75,7 +75,7 @@ I = {k: ev_id(*v) for k, v in {
     "nasce": (1673, "desterro"), "capela": (1678, "capela"), "cors": (1687, "corsários"), "147": (1712, "147"),
     "vila": (1726, "vila"), "silva": (1739, "silva"), "anha": (1739, "anhatomirim"), "tri": (1740, "triângulo"),
     "acor": (1748, "açorianos"), "lagoa": (1750, "lagoa"), "santo": (1751, "santo"), "4820": (1753, "4.820"),
-    "baleia": (1772, "baleias"), "espanha": (1777, "espanha"), "volta": (1778, "volta"), "ribeirao": (1809, "ribeirão"),
+    "baleia": (1772, "baleias"), "espanha": (1777, "espanha"), "volta": (1778, "volta"), "ribeirao": (1809, "ribeirêo"),
     "cidade": (1823, "cidade"), "imperador": (1845, "imperador"), "censo": (1872, "censo"), "rebeldes": (1893, "rebeldes"),
     "fuzil": (1894, "fuzilados"), "nome": (1894, "florianópolis"), "hercilio": (1926, "hercílio"), "estreito": (1944, "estreito"),
     "ufsc": (1960, "ufsc"), "beiramar": (1963, "beira-mar"), "baiasul": (1972, "baía sul"), "colombo": (1975, "colombo"),
@@ -93,9 +93,9 @@ blocos = [
     bloco(I["samb"], [1500, 1500], cam(-48.50, -27.62, 11.21, 0, 0), ILHA, 9.5, numero="~4800 a.C.", hud=False, pulso_r=1800),
     bloco(I["cari"], [1500, 1500], ILHA, cam(-48.50, -27.63, 10.4, 50, -8), 9.0, numero="MEIEMBIPE", titulo="A terra dos <b>carijós</b>", hud=False, pulso_r=1800),
     bloco(I["cab"], [1500, 1526, 1527], ILHA, ILHA, 8.5, pulo=1.2, hud=True,
-          frota={"de": [-48.30, -27.45], "para": [-48.40, -27.62], "n": 1, "r": 120, "dura": 6, "rotulo": "Navio de Sebastião Caboto", "sub": "1526"}),
+          frota={"de": [-48.30, -27.45], "para": [-48.40, -27.62], "n": 1, "r": 120, "dura": 6, "rotulo": "Navio de Sebastiêo Caboto", "sub": "1526"}),
     bloco(I["esp1541"], [1527, 1541, 1542], ILHA, cam(-48.50, -27.62, 10.5, 50, -12), 8.5, pulo=1.2, numero="1541",
-          frota={"de": [-48.32, -27.70], "para": [-48.45, -27.55], "n": 3, "r": 110, "cor": [220, 40, 40], "dura": 6, "rotulo": "Expedição de Cabeza de Vaca", "sub": "1541 · rumo a Assunção"}),
+          frota={"de": [-48.32, -27.70], "para": [-48.45, -27.55], "n": 3, "r": 110, "cor": [220, 40, 40], "dura": 6, "rotulo": "Expediçêo de Cabeza de Vaca", "sub": "1541 · rumo a Assunçêo"}),
     bloco(I["nasce"], [1542, 1673, 1675], cam(-48.50, -27.62, 10.5, 50, -12), CENTRO, 9.5, pulo=2.2, destaque=2,
           frota={"de": [-48.56, -27.52], "para": [-48.552, -27.594], "n": 4, "r": 40, "dura": 5, "icone": "canoa", "rotulo": "Chegada de Dias Velho", "sub": "1673"}),
     bloco(I["capela"], [1675, 1678, 1680], CENTRO, CENTRO, 8.0, pulo=0.8),
@@ -128,7 +128,7 @@ blocos = [
           frota={"de": [-48.50, -27.45], "para": [-48.555, -27.585], "n": 5, "r": 60, "cor": [60, 60, 60], "dura": 6, "rotulo": "Navios rebeldes", "sub": "1893"},
           tom={"cor": "#8a6a6a", "forca": 0.25}),
     bloco(I["fuzil"], [1894.0, 1894.3, 1894.5], CENTRO_L, ANHA, 9.0, pulo=0.5, numero="DEZENAS DE FUZILADOS",
-          legenda="Floriano manda o coronel Moreira César; presos são fuzilados na fortaleza de Anhatomirim",
+          legenda="Floriano manda o coronel Moreira César; presos sêo fuzilados na fortaleza de Anhatomirim",
           destaca=["forte:anhatomirim"], tom={"cor": "#6a2a2a", "forca": 0.35}),
     bloco(I["nome"], [1894.5, 1894.75, 1895], ANHA, CENTRO, 9.0, pulo=0.4, destaque=1, numero="1º/10/1894"),
     bloco(I["hercilio"], [1895, 1926.36, 1927], CENTRO, PONTE_N, 11.5, pulo=2.0, destaca=["linha:hercilio"], destaque=2),
@@ -145,9 +145,9 @@ blocos = [
     {"id": "fecho", "anos": [2024, 2024], "cam": [ILHA, cam(-48.50, -27.63, 10.0, 45, -5)], "dur": 6.0},
 ]
 ROT = {I["nasce"]: ("DESTERRO", -48.549, -27.596), I["capela"]: ("CAPELA DO DESTERRO", -48.549, -27.596),
-       I["lagoa"]: ("LAGOA DA CONCEIÇÃO", -48.463, -27.602),
-       I["santo"]: ("SANTO ANTÔNIO DE LISBOA", -48.5196, -27.507), I["baleia"]: ("ARMAÇÃO", -48.5077, -27.7368),
-       I["espanha"]: ("CANASVIEIRAS", -48.465, -27.44), I["ribeirao"]: ("RIBEIRÃO DA ILHA", -48.5322, -27.6993),
+       I["lagoa"]: ("LAGOA DA CONCEIÇêO", -48.463, -27.602),
+       I["santo"]: ("SANTO ANTÔNIO DE LISBOA", -48.5196, -27.507), I["baleia"]: ("ARMAÇêO", -48.5077, -27.7368),
+       I["espanha"]: ("CANASVIEIRAS", -48.465, -27.44), I["ribeirao"]: ("RIBEIRêO DA ILHA", -48.5322, -27.6993),
        I["hercilio"]: ("PONTE HERCÍLIO LUZ", -48.5640, -27.5925), I["estreito"]: ("ESTREITO", -48.583, -27.592),
        I["ufsc"]: ("UFSC", -48.520, -27.601)}
 EP = json.load(open(f"{AQUI}/assets/epoca/indice.json"))
@@ -166,7 +166,7 @@ for b in blocos:
     if b["id"] == "fecho":
         b["dur"] = 14.0
         b["galeria"] = {"fica": True, "titulo": "Imagens <b>da época</b>", "itens": [f"assets/epoca/e{i:02d}.jpg" for i in (0, 2, 5, 6, 8, 9, 11, 15)],
-                        "creditos": "Victor Meirelles, Joseph Brüggemann, Vicente Pietro, Manuel Cristóbal del Canto, S. W. Schley, Correio da Manhã (Arquivo Nacional) · domínio público, via Wikimedia Commons"}
+                        "creditos": "Victor Meirelles, Joseph Brüggemann, Vicente Pietro, Manuel Cristóbal del Canto, S. W. Schley, Correio da Manhê (Arquivo Nacional) · domínio público, via Wikimedia Commons"}
     if b["id"] in ROT:
         nm, lo, la = ROT[b["id"]]
         b["rotulos"] = [{"lon": lo, "lat": la, "texto": nm, "z": 70, "tam": 32}]
@@ -184,7 +184,7 @@ roteiro = {
     "regimes": [
         {"ano": 1500, "nome": "Terra dos carijós", "bandeira": "portugal"},
         {"ano": 1500.01, "nome": "Brasil Colônia", "bandeira": "portugal"},
-        {"ano": 1777.15, "nome": "Ocupação espanhola", "bandeira": "espanha"},
+        {"ano": 1777.15, "nome": "Ocupaçêo espanhola", "bandeira": "espanha"},
         {"ano": 1778.55, "nome": "Brasil Colônia", "bandeira": "portugal"},
         {"ano": 1815.95, "nome": "Reino Unido de Portugal e Brasil", "bandeira": "reino"},
         {"ano": 1822.7, "nome": "Império do Brasil", "bandeira": "imperio"},
