@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --amb:#FACC15; --ink:#0c0c10; }
+  :root { --amb:#6C67BD; --ink:#0a0a14; }
   html,body { margin:0; width:1920px; height:1080px; overflow:hidden; background:#9fc3dc; }
   #ceu { position:absolute; inset:0; background:linear-gradient(#7fb0d6 0%, #b9d4e6 38%, #dfe8e2 60%, #dfe8e2 100%); }
   #mapa { position:absolute; inset:0; }
@@ -16,7 +17,7 @@
   #tempo { position:absolute; right:60px; top:62px; text-align:right; color:#fff; }
   #ano { font:800 118px/0.95 Sora; letter-spacing:-.02em; color:var(--amb); }
   #ano small { font:700 34px Sora; color:#fff; margin-right:12px; letter-spacing:0; }
-  #pop { font:800 56px Sora; margin-top:6px; font-variant-numeric:tabular-nums; color:#fff; -webkit-text-stroke:5px #0c0c10; paint-order:stroke fill; }
+  #pop { font:800 56px Sora; margin-top:6px; font-variant-numeric:tabular-nums; color:#fff; -webkit-text-stroke:5px #0a0a14; paint-order:stroke fill; }
   #reg, #tempo, #linha { z-index:2; }
   #pop span { font:700 26px Inter; opacity:.9; margin-left:10px; }
   #popf { font:600 22px Inter; opacity:.92; margin-top:6px; }
@@ -118,7 +119,7 @@
 <canvas id="globo" width="1920" height="1080"></canvas>
 <div id="capa"><div class="k"></div><div class="t"></div><div class="s"></div></div>
 <div id="galeria"><div class="gt"></div><div class="gg"></div><div class="gc"></div></div>
-<div id="fim" style="position:absolute;inset:0;background:#0c0c10;opacity:0"></div>
+<div id="fim" style="position:absolute;inset:0;background:#0a0a14;opacity:0"></div>
 <div id="fimt" class="sombra"><div class="t"></div><div class="s"></div><div class="m"></div></div>
 <div id="marca" class="sombra">ARCKHÉ<i>.</i>CLUB</div>
 <div id="visao"><b>VISêO DE FUTURO</b><small>imaginaçêo, nêo é projeto aprovado</small></div>
@@ -137,7 +138,7 @@ function globoPoligonos(ctx, path, v, G) {
     let g = { type: 'Polygon', coordinates: [anel] }; if (d3.geoArea(g) > 2 * Math.PI) g = { type: 'Polygon', coordinates: [anel.slice().reverse()] };
     ctx.save(); ctx.globalAlpha = a; ctx.beginPath(); path(g);
     if (pg.preench) { ctx.fillStyle = pg.preench; ctx.fill(); }
-    ctx.setLineDash(pg.tracejado || []); ctx.strokeStyle = pg.cor || '#FACC15'; ctx.lineWidth = pg.largura || 4; ctx.shadowColor = 'rgba(0,0,0,.8)'; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
+    ctx.setLineDash(pg.tracejado || []); ctx.strokeStyle = pg.cor || '#6C67BD'; ctx.lineWidth = pg.largura || 4; ctx.shadowColor = 'rgba(0,0,0,.8)'; ctx.shadowBlur = 6; ctx.stroke(); ctx.restore();
   }
 }
 const $ = id => document.getElementById(id);
@@ -441,7 +442,7 @@ function globo(t) {
     const a = clamp01((v.ls - Math.log(r.de)) / 0.4) * clamp01((Math.log(r.ate) - v.ls) / 0.4); if (a <= 0) continue;
     const p = pr([r.lon, r.lat]); if (!p) continue;
     ctx.globalAlpha = a; ctx.font = `800 ${r.tam || 64}px Sora`; ctx.fillStyle = r.cor || '#fff'; ctx.fillText(r.texto, p[0], p[1]);
-    if (r.ponto) { ctx.beginPath(); ctx.arc(p[0], p[1] + 30, 12, 0, 7); ctx.fillStyle = '#FACC15'; ctx.fill(); }
+    if (r.ponto) { ctx.beginPath(); ctx.arc(p[0], p[1] + 30, 12, 0, 7); ctx.fillStyle = '#6C67BD'; ctx.fill(); }
   }
   ctx.globalAlpha = 1; ctx.shadowBlur = 0;
 }
@@ -476,7 +477,7 @@ function globoVetor(t) {
     const a = clamp01((v.ls - Math.log(r.de)) / 0.4) * clamp01((Math.log(r.ate) - v.ls) / 0.4); if (a <= 0) continue;
     const p = pr([r.lon, r.lat]); if (!p) continue;
     ctx.globalAlpha = a; ctx.font = `800 ${r.tam || 64}px Sora`; ctx.fillStyle = r.cor || '#fff'; ctx.fillText(r.texto, p[0], p[1]);
-    if (r.ponto) { ctx.beginPath(); ctx.arc(p[0], p[1] + 30, 12, 0, 7); ctx.fillStyle = '#FACC15'; ctx.fill(); }
+    if (r.ponto) { ctx.beginPath(); ctx.arc(p[0], p[1] + 30, 12, 0, 7); ctx.fillStyle = '#6C67BD'; ctx.fill(); }
   }
   ctx.globalAlpha = 1; ctx.shadowBlur = 0;
 }
@@ -539,7 +540,7 @@ function html(t) {
     const ey = y < 470 ? Math.min(y + 90, 880) : Math.max(c ? 300 : (esq ? 360 : 280), y - 150);   // objeto alto na tela: etiqueta embaixo
     let ey2 = ey; for (let k = 0; k < 6 && postas.some(([px, py]) => Math.abs(px - ex) < 380 && Math.abs(py - ey2) < 64); k++) ey2 += 70;
     postas.push([ex, ey2]);
-    svg += `<line x1="${x}" y1="${y}" x2="${ex}" y2="${ey2 + 24}" stroke="#FACC15" stroke-width="3" opacity="${a.o}"/><circle cx="${x}" cy="${y}" r="7" fill="#FACC15" opacity="${a.o}"/>`;
+    svg += `<line x1="${x}" y1="${y}" x2="${ex}" y2="${ey2 + 24}" stroke="#6C67BD" stroke-width="3" opacity="${a.o}"/><circle cx="${x}" cy="${y}" r="7" fill="#6C67BD" opacity="${a.o}"/>`;
     htm += `<div class="et" style="left:${ex}px;top:${ey2}px;opacity:${a.o}">${a.txt}${a.sub ? `<small>${a.sub}</small>` : ''}</div>`;
   }
   // SETAS NA TELA (opcional): direçêo de um lugar fora do mapa (Rio, Anápolis...), em posiçêo fixa da tela

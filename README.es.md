@@ -1,6 +1,6 @@
 # historia-timelapse
 
-[![historia-timelapse](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![historia-timelapse](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-historia-timelapse/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ historia-timelapse es un conjunto de scripts que convierte la historia de una ci
 
 ## 📖 Guía
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-historia-timelapse/
 
 ## 🎬 Videos
 

@@ -7420,7 +7420,7 @@ window.CENA = {
      ],
      "de": 9000,
      "ate": 52000,
-     "cor": "#FACC15",
+     "cor": "#6C67BD",
      "preench": "rgba(250,204,21,.12)",
      "largura": 5
     }
@@ -7433,7 +7433,7 @@ window.CENA = {
      "de": 14000,
      "ate": 52000,
      "tam": 44,
-     "cor": "#FACC15"
+     "cor": "#6C67BD"
     },
     {
      "lon": -47.662,

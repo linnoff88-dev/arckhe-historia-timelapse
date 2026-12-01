@@ -1,6 +1,6 @@
 # historia-timelapse
 
-[![historia-timelapse](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![historia-timelapse](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-historia-timelapse/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ historia-timelapse is a set of scripts that turns the history of a city into a 3
 
 ## 📖 Guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-historia-timelapse/
 
 ## 🎬 Videos
 

@@ -48,7 +48,7 @@ const P = {
   ocreParede: hex('#CFA34B'), // parede amarelo-ocre (estaçêo-castelo, corpo central da catedral)
   prata: hex('#CDD1D6'), prata2: hex('#A9AFB6'),   // cúpula "meia-laranja" de zinco
   verdeEscuro: hex('#4F6358'), vitral: hex('#3C7FA6'), bronze: hex('#6B5A3A'), claro: hex('#E8E4DA'),
-  amb: hex('#FACC15'),
+  amb: hex('#6C67BD'),
 };
 const AMB = [250, 204, 21];
 
