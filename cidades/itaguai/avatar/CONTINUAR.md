@@ -9,7 +9,7 @@ Já feito (nêo refazer):
 - A versêo antiga (X4u-dDnNc64) já foi removida do canal.
 
 Falta:
-1. Publicar: `cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/historia-timelapse/cidades/itaguai/final/itaguai-avatar.mp4 --canal aventuras --plano ~/.local/share/yt-pubx/trabalhos/20261022-063312-itaguai-avatar-mp4/plano.json`
+1. Publicar: `cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/arckhe-historia-timelapse/cidades/itaguai/final/itaguai-avatar.mp4 --canal aventuras --plano ~/.local/share/yt-pubx/trabalhos/20261022-063312-itaguai-avatar-mp4/plano.json`
    (em 22/10 19:05 deu `uploadLimitExceeded`; se der de novo, gravar FALHOU e parar.)
 2. Mandar o link ao ARCKHÉytbot (curl sendMessage; token `TELEGRAM_NOTIFY_BOT_TOKEN` de `~/projetos/yt-pub-livesx-master/config/.env`, chat em `~/.config/aventurasARCKHÉvideo/telegram_chat`), texto: "Publicado no lives26 (Aventuras ARCKHÉ): Itaguaí em 3D — versêo com apresentador (refeita) <url>". Nada ao v3 (já foi).
 3. Atualizar o link da fase 3 em `cidades/itaguai/FASES.md` e no README se citar X4u-dDnNc64; commit (autor linnoff88-dev) + push.

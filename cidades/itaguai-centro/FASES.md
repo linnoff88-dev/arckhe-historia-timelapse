@@ -24,7 +24,7 @@ Motor desta versêo: cópia em `centro/motor/` (o `motor/` original nêo foi mex
 - A Matriz tem coordenada aproximada (±50 m) e os marcos nêo têm medidas oficiais (estimadas de fotos).
 
 ## Publicar quando o limite do canal liberar
-`cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/historia-timelapse/cidades/itaguai-centro/final/itaguai-centro-v1.mp4 --plano <plano da fase 1>` e o mesmo para `itaguai-centro-narrado.mp4`.
+`cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/final/itaguai-centro-v1.mp4 --plano <plano da fase 1>` e o mesmo para `itaguai-centro-narrado.mp4`.
 
 ## Revisêo independente
 Notas 5 → 6 → 6 (reprovado). Pendente da 3ª rodada: período colonial com campo vazio, etiqueta "tombada pelo INEPAC" antes de 2006, legenda "1823" no bloco de 1818, contador de habitantes cai de 1841 a 1873 sem explicaçêo na hora, VLT pouco visível no futuro, sobrado de Quintino sem prédio (local nêo achado).
