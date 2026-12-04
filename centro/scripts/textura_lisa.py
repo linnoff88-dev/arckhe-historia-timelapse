@@ -1,5 +1,5 @@
-"""Versêo centro: chêo limpo para ver de perto (zoom 18–20) — campo verde com relevo sombreado e variaçêo suave,
-sem as manchas de mata borradas da textura padrêo (que de perto parecem erro de carregamento). Água dos canais em azul.
+"""Versão centro: chão limpo para ver de perto (zoom 18–20) — campo verde com relevo sombreado e variação suave,
+sem as manchas de mata borradas da textura padrão (que de perto parecem erro de carregamento). Água dos canais em azul.
 Saída: assets/textura.jpg (a lisa original fica em textura_lisa.jpg). Uso: CIDADE=itaguai-centro .venv/bin/python -I centro/scripts/textura_lisa.py"""
 import json, os, sys
 import numpy as np

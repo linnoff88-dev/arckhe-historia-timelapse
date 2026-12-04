@@ -1890,7 +1890,7 @@ window.CENA = {
    "titulo": "Um rio em <b>janeiro</b>",
    "numero": "1º/1/1502",
    "legenda": "Navegadores portugueses entram na baía, acham que é a foz de um rio e o chamam Rio de Janeiro",
-   "detalhe": "A expediçêo de reconhecimento da costa, com Américo Vespúcio a bordo, chegou em 1º de janeiro de 1502. Quem comandava é controverso: Gaspar de Lemos ou Gonçalo Coelho.",
+   "detalhe": "A expedição de reconhecimento da costa, com Américo Vespúcio a bordo, chegou em 1º de janeiro de 1502. Quem comandava é controverso: Gaspar de Lemos ou Gonçalo Coelho.",
    "fonte": "Wikipédia",
    "local": [
     -43.1567,
@@ -1928,8 +1928,8 @@ window.CENA = {
   {
    "titulo": "MEM DE SÁ ATACA <b>O FORTE</b>",
    "numero": "26 NAVIOS",
-   "legenda": "O governador-geral bombardeia e toma o Forte Coligny em três dias, mas nêo expulsa os franceses",
-   "detalhe": "Com reforços de Sêo Vicente, Mem de Sá desembarcou tropas e artilharia na ilha. Os franceses e tamoios fugiram para o continente e continuaram na baía por mais sete anos.",
+   "legenda": "O governador-geral bombardeia e toma o Forte Coligny em três dias, mas não expulsa os franceses",
+   "detalhe": "Com reforços de São Vicente, Mem de Sá desembarcou tropas e artilharia na ilha. Os franceses e tamoios fugiram para o continente e continuaram na baía por mais sete anos.",
    "fonte": "Wikipédia",
    "local": [
     -43.15972,
@@ -1939,10 +1939,10 @@ window.CENA = {
    "t1": 64.3
   },
   {
-   "titulo": "Nasce Sêo Sebastiêo <b>do Rio</b>",
+   "titulo": "Nasce São Sebastião <b>do Rio</b>",
    "numero": "1º/3/1565",
-   "legenda": "Estácio de Sá funda a cidade na várzea entre o Morro Cara de Cêo e o Pêo de Açúcar",
-   "detalhe": "Ergueu uma paliçada e uma igreja de pau a pique. Foi a 2ª cidade do Brasil, depois de Salvador. O nome homenageia o rei D. Sebastiêo e o santo. Era uma base de guerra contra os franceses.",
+   "legenda": "Estácio de Sá funda a cidade na várzea entre o Morro Cara de Cão e o Pão de Açúcar",
+   "detalhe": "Ergueu uma paliçada e uma igreja de pau a pique. Foi a 2ª cidade do Brasil, depois de Salvador. O nome homenageia o rei D. Sebastião e o santo. Era uma base de guerra contra os franceses.",
    "fonte": "Wikipédia",
    "local": [
     -43.153681,
@@ -1980,8 +1980,8 @@ window.CENA = {
   {
    "titulo": "ARARIBOIA FUNDA <b>NITERÓI</b>",
    "numero": "22/11/1573",
-   "legenda": "Do outro lado da baía, o chefe temiminó recebe terras e funda a aldeia de Sêo Lourenço",
-   "detalhe": "Arariboia, batizado Martim Afonso de Sousa, lutou ao lado dos portugueses em 1567. A igreja de Sêo Lourenço é o marco do 1º aldeamento jesuíta da capitania; ali Anchieta encenou um auto em 1587.",
+   "legenda": "Do outro lado da baía, o chefe temiminó recebe terras e funda a aldeia de São Lourenço",
+   "detalhe": "Arariboia, batizado Martim Afonso de Sousa, lutou ao lado dos portugueses em 1567. A igreja de São Lourenço é o marco do 1º aldeamento jesuíta da capitania; ali Anchieta encenou um auto em 1587.",
    "fonte": "Wikipédia",
    "local": [
     -43.110131,
@@ -2033,7 +2033,7 @@ window.CENA = {
    "titulo": "DUGUAY-TROUIN TOMA O <b>RIO</b>",
    "numero": "16 A 18 NAVIOS",
    "legenda": "Uma frota francesa força a barra, ocupa a cidade e só sai depois de receber um resgate",
-   "detalhe": "O governador pagou para evitar a destruiçêo; parte do resgate saiu do bolso dos moradores. Quatro navios portugueses foram perdidos. O saque foi estimado em 4 milhões de libras.",
+   "detalhe": "O governador pagou para evitar a destruição; parte do resgate saiu do bolso dos moradores. Quatro navios portugueses foram perdidos. O saque foi estimado em 4 milhões de libras.",
    "fonte": "Wikipédia",
    "local": [
     -43.1763,
@@ -2046,7 +2046,7 @@ window.CENA = {
    "titulo": "OS ARCOS <b>DA CARIOCA</b>",
    "numero": "42 ARCOS",
    "legenda": "Um aqueduto de pedra leva a água do rio Carioca do morro de Santa Teresa até o centro",
-   "detalhe": "Sêo 42 arcos duplos e 270 metros de comprimento, feitos por trabalho escravizado indígena e africano. A água saía em 16 bicas de bronze, no chafariz junto ao Convento de Santo Antônio.",
+   "detalhe": "São 42 arcos duplos e 270 metros de comprimento, feitos por trabalho escravizado indígena e africano. A água saía em 16 bicas de bronze, no chafariz junto ao Convento de Santo Antônio.",
    "fonte": "Wikipédia",
    "local": [
     -43.17985,
@@ -2071,7 +2071,7 @@ window.CENA = {
   {
    "titulo": "A CORTE CHEGA <b>AO RIO</b>",
    "numero": "17 NAVIOS DE GUERRA",
-   "legenda": "Fugindo de Napoleêo, a família real portuguesa desembarca no cais do Largo do Paço",
+   "legenda": "Fugindo de Napoleão, a família real portuguesa desembarca no cais do Largo do Paço",
    "detalhe": "A frota saiu de Lisboa em 29/11/1807, passou por Salvador e chegou ao Rio. Quantos vieram é discutido: de 4 a 7 mil (estudo recente) até cerca de 10 mil pessoas (relatos da época).",
    "fonte": "Wikipédia",
    "local": [
@@ -2084,7 +2084,7 @@ window.CENA = {
   {
    "titulo": "NASCE O <b>JARDIM BOTÂNICO</b>",
    "numero": "13/6/1808",
-   "legenda": "D. Joêo toma o antigo engenho da Lagoa e cria ali o Real Horto e uma fábrica de pólvora",
+   "legenda": "D. João toma o antigo engenho da Lagoa e cria ali o Real Horto e uma fábrica de pólvora",
    "detalhe": "O Horto aclimatava plantas de outras partes do mundo. Hoje o Jardim Botânico tem cerca de 6.500 espécies em 54 hectares.",
    "fonte": "Wikipédia",
    "local": [
@@ -2098,7 +2098,7 @@ window.CENA = {
    "titulo": "O CAIS DO <b>VALONGO</b>",
    "numero": "500 MIL A 1 MILHêO",
    "legenda": "Abre o maior porto de chegada de africanos escravizados das Américas",
-   "detalhe": "Em 20 anos, desembarcaram ali entre 500 mil e 1 milhêo de africanos. Enterrado por aterros, o cais foi achado em 2011 e virou Patrimônio Mundial da UNESCO em 2017.",
+   "detalhe": "Em 20 anos, desembarcaram ali entre 500 mil e 1 milhão de africanos. Enterrado por aterros, o cais foi achado em 2011 e virou Patrimônio Mundial da UNESCO em 2017.",
    "fonte": "Wikipédia",
    "local": [
     -43.187394,
@@ -2111,7 +2111,7 @@ window.CENA = {
    "titulo": "CAPITAL DE <b>UM REINO</b>",
    "numero": "16/12/1815",
    "legenda": "O Brasil é elevado a Reino Unido com Portugal e Algarves; o Rio vira a sede da monarquia",
-   "detalhe": "Com a corte instalada desde 1808, o Rio vira a sede do Reino Unido. A bandeira muda: o brasêo real passa a ficar sobre a esfera armilar dourada em fundo azul.",
+   "detalhe": "Com a corte instalada desde 1808, o Rio vira a sede do Reino Unido. A bandeira muda: o brasão real passa a ficar sobre a esfera armilar dourada em fundo azul.",
    "fonte": "Wikipédia",
    "local": [
     -43.174233,
@@ -2137,7 +2137,7 @@ window.CENA = {
    "titulo": "CAPITAL DO <b>IMPÉRIO</b>",
    "numero": "12/10/1822",
    "legenda": "Um mês após o grito do Ipiranga, Pedro I é aclamado imperador no Campo de Santana",
-   "detalhe": "A Independência foi proclamada em Sêo Paulo em 7/9/1822, mas o Império nasceu no Rio: aclamaçêo no Campo de Santana e coroaçêo em 1º de dezembro. A cidade segue capital.",
+   "detalhe": "A Independência foi proclamada em São Paulo em 7/9/1822, mas o Império nasceu no Rio: aclamação no Campo de Santana e coroação em 1º de dezembro. A cidade segue capital.",
    "fonte": "Wikipédia",
    "local": [
     -43.188563,
@@ -2150,7 +2150,7 @@ window.CENA = {
    "titulo": "O <b>MUNICÍPIO NEUTRO</b>",
    "numero": "12/8/1834",
    "legenda": "A capital é separada da província do Rio, que ganha Niterói como capital",
-   "detalhe": "Para que o governo do Império nêo ficasse dentro de uma província, a cidade virou o Município Neutro (a 'Corte'). Os limites do atual município do Rio vêm daí.",
+   "detalhe": "Para que o governo do Império não ficasse dentro de uma província, a cidade virou o Município Neutro (a 'Corte'). Os limites do atual município do Rio vêm daí.",
    "fonte": "Wikipédia",
    "local": [
     -43.183333,
@@ -2162,8 +2162,8 @@ window.CENA = {
   {
    "titulo": "O TREM SAI DA <b>CORTE</b>",
    "numero": "29/3/1858",
-   "legenda": "A Estrada de Ferro D. Pedro II parte da estaçêo do Campo rumo ao interior",
-   "detalhe": "A ferrovia ligava a capital às fazendas de café do Vale do Paraíba. A estaçêo do Campo virou a Central do Brasil; o prédio atual, com o relógio, é de 1943.",
+   "legenda": "A Estrada de Ferro D. Pedro II parte da estação do Campo rumo ao interior",
+   "detalhe": "A ferrovia ligava a capital às fazendas de café do Vale do Paraíba. A estação do Campo virou a Central do Brasil; o prédio atual, com o relógio, é de 1943.",
    "fonte": "Wikipédia",
    "local": [
     -43.192711,
@@ -2175,8 +2175,8 @@ window.CENA = {
   {
    "titulo": "A LEI <b>ÁUREA</b>",
    "numero": "13/5/1888",
-   "legenda": "No Paço da cidade, a princesa Isabel assina a lei que acaba com a escravidêo no Brasil",
-   "detalhe": "A lei tinha dois artigos: 'É declarada extinta a escravidêo no Brasil' e 'Revogam-se as disposições em contrário'. O povo lotou o largo em frente ao Paço.",
+   "legenda": "No Paço da cidade, a princesa Isabel assina a lei que acaba com a escravidão no Brasil",
+   "detalhe": "A lei tinha dois artigos: 'É declarada extinta a escravidão no Brasil' e 'Revogam-se as disposições em contrário'. O povo lotou o largo em frente ao Paço.",
    "fonte": "Wikipédia",
    "local": [
     -43.174233,
@@ -2228,7 +2228,7 @@ window.CENA = {
    "titulo": "A REVOLTA DA <b>VACINA</b>",
    "numero": "30 MORTOS",
    "legenda": "Contra a vacina obrigatória e a reforma, o povo vira bondes e ergue barricadas",
-   "detalhe": "Houve 945 presos e 461 deportados para o Acre. Uma tentativa de golpe militar foi derrotada e a vacinaçêo obrigatória acabou suspensa.",
+   "detalhe": "Houve 945 presos e 461 deportados para o Acre. Uma tentativa de golpe militar foi derrotada e a vacinação obrigatória acabou suspensa.",
    "fonte": "Wikipédia",
    "local": [
     -43.188563,
@@ -2241,7 +2241,7 @@ window.CENA = {
    "titulo": "A REVOLTA DA <b>CHIBATA</b>",
    "numero": "1.500 A 2.000 MARUJOS",
    "legenda": "Marinheiros tomam os navios de guerra na baía contra os castigos com chicote",
-   "detalhe": "Começou depois de 250 chibatadas dadas a um marinheiro. Liderados por Joêo Cândido, os rebeldes apontaram os canhões para a capital e conseguiram a anistia — depois traída.",
+   "detalhe": "Começou depois de 250 chibatadas dadas a um marinheiro. Liderados por João Cândido, os rebeldes apontaram os canhões para a capital e conseguiram a anistia — depois traída.",
    "fonte": "Wikipédia",
    "local": [
     -43.172222,
@@ -2254,7 +2254,7 @@ window.CENA = {
    "titulo": "OS 18 <b>DO FORTE</b>",
    "numero": "18 (LENDA)",
    "legenda": "Tenentes rebeldes saem do Forte de Copacabana e enfrentam as tropas do governo na praia",
-   "detalhe": "Bombardeados, poucos nêo se renderam e caminharam pela Avenida Atlântica. Só Siqueira Campos e Eduardo Gomes sobreviveram entre os tenentes. O número 18 virou lenda; os reais eram menos.",
+   "detalhe": "Bombardeados, poucos não se renderam e caminharam pela Avenida Atlântica. Só Siqueira Campos e Eduardo Gomes sobreviveram entre os tenentes. O número 18 virou lenda; os reais eram menos.",
    "fonte": "Wikipédia",
    "local": [
     -43.187674,
@@ -2266,8 +2266,8 @@ window.CENA = {
   {
    "titulo": "O MORRO DO <b>CASTELO SOME</b>",
    "numero": "1922",
-   "legenda": "O berço da cidade é arrasado para abrir espaço à Exposiçêo do Centenário da Independência",
-   "detalhe": "O prefeito Carlos Sampaio derrubou casarões, cortiços e a velha igreja de Sêo Sebastiêo. A terra aterrou partes da Urca, da Lagoa e do Jardim Botânico. A Exposiçêo teve 14 países.",
+   "legenda": "O berço da cidade é arrasado para abrir espaço à Exposição do Centenário da Independência",
+   "detalhe": "O prefeito Carlos Sampaio derrubou casarões, cortiços e a velha igreja de São Sebastião. A terra aterrou partes da Urca, da Lagoa e do Jardim Botânico. A Exposição teve 14 países.",
    "fonte": "Wikipédia",
    "local": [
     -43.174532,
@@ -2279,7 +2279,7 @@ window.CENA = {
   {
    "titulo": "O CRISTO NO <b>CORCOVADO</b>",
    "numero": "38 METROS",
-   "legenda": "É inaugurada no alto do Corcovado a estátua do Cristo Redentor, de concreto e pedra-sabêo",
+   "legenda": "É inaugurada no alto do Corcovado a estátua do Cristo Redentor, de concreto e pedra-sabão",
    "detalhe": "A estátua tem 30 metros, 38 com o pedestal. Obra de Heitor da Silva Costa, Paul Landowski e Carlos Oswald, com o rosto de Gheorghe Leonida.",
    "fonte": "Wikipédia",
    "local": [
@@ -2332,7 +2332,7 @@ window.CENA = {
    "titulo": "A <b>PONTE RIO–NITERÓI</b>",
    "numero": "13,29 KM",
    "legenda": "Uma ponte atravessa a Baía de Guanabara e liga as duas cidades por terra",
-   "detalhe": "A ponte tem 26,6 m de largura e um vêo central de 300 m para os navios passarem. As obras começaram em 1969.",
+   "detalhe": "A ponte tem 26,6 m de largura e um vão central de 300 m para os navios passarem. As obras começaram em 1969.",
    "fonte": "Wikipédia",
    "local": [
     -43.153406,
@@ -2342,7 +2342,7 @@ window.CENA = {
    "t1": 364.5
   },
   {
-   "titulo": "A <b>fusêo</b>",
+   "titulo": "A <b>fusão</b>",
    "numero": "15/3/1975",
    "legenda": "A Guanabara se funde com o antigo estado do Rio; a cidade vira a capital do novo estado",
    "detalhe": "Niterói deixou de ser a capital fluminense, e o Rio passou a ser um município do novo estado.",
@@ -2384,7 +2384,7 @@ window.CENA = {
    "titulo": "<b>6,2 milhões</b> de cariocas",
    "numero": "6.211.223",
    "legenda": "O Censo de 2022 conta 6.211.223 moradores: a 2ª maior cidade do Brasil",
-   "detalhe": "Pela primeira vez a populaçêo encolheu: eram 6.320.446 em 2010 (−1,7%). Em 1872 eram 274.972.",
+   "detalhe": "Pela primeira vez a população encolheu: eram 6.320.446 em 2010 (−1,7%). Em 1872 eram 274.972.",
    "fonte": "Wikipédia",
    "local": [
     -43.20778,
@@ -2622,7 +2622,7 @@ window.CENA = {
    "n": 3,
    "r": 110,
    "dura": 6,
-   "rotulo": "Expediçêo portuguesa",
+   "rotulo": "Expedição portuguesa",
    "sub": "1º/1/1502",
    "t0": 25.0,
    "t1": 31.0
@@ -2770,7 +2770,7 @@ window.CENA = {
    ],
    "dura": 6,
    "rotulo": "Navios rebelados",
-   "sub": "1910 · Minas Geraes e Sêo Paulo",
+   "sub": "1910 · Minas Geraes e São Paulo",
    "t0": 286.4,
    "t1": 292.4
   }
@@ -3095,7 +3095,7 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e03.jpg",
-   "legenda": "Botafogo e o Pêo de Açúcar (Taunay)",
+   "legenda": "Botafogo e o Pão de Açúcar (Taunay)",
    "credito": "Nicolas-Antoine Taunay · 1816 · domínio público (Wikimedia Commons)",
    "t0": 193.4,
    "t1": 201.0
@@ -3151,7 +3151,7 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e13.jpg",
-   "legenda": "O Cristo em construçêo, c. 1930",
+   "legenda": "O Cristo em construção, c. 1930",
    "credito": "Autor desconhecido · 1930 · domínio público (Wikimedia Commons)",
    "t0": 315.4,
    "t1": 323.5

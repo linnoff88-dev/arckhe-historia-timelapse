@@ -1,11 +1,11 @@
 {
  "_meta": {
   "gerado_em": "2026-10-22",
-  "coordenadas": "lat/lon de páginas HTML da Wikipédia (wgCoordinates, infobox ou link geohack) — local.coord_fonte diz qual. Nenhuma coordenada inventada. Lugar sem coordenada publicada → ponto publicado mais próximo, marcado 'aproximaçêo'. Todos dentro do bbox do config (lon -48.12 a -47.60, lat -15.95 a -15.55).",
+  "coordenadas": "lat/lon de páginas HTML da Wikipédia (wgCoordinates, infobox ou link geohack) — local.coord_fonte diz qual. Nenhuma coordenada inventada. Lugar sem coordenada publicada → ponto publicado mais próximo, marcado 'aproximação'. Todos dentro do bbox do config (lon -48.12 a -47.60, lat -15.95 a -15.55).",
   "nota": "28 eventos de 1956 a 2022 + 10 de reserva (2023 só na reserva). Títulos ≤ 30 caracteres (MAIÚSCULAS), legenda ≤ 95, detalhe ≤ 220 — validados por script local. Fontes lidas como página HTML (pt/en.wikipedia.org/wiki/…, vitruvius.com.br, camara.leg.br, PDFs de artigos); nenhuma API.",
-  "anos_fracionados": "ano com fraçêo = mês/dia (ex.: 1960.3 = 21 de abril, a mesma convençêo do Rio), só para ordenar eventos do mesmo ano. Na tela mostrar só o ano inteiro.",
+  "anos_fracionados": "ano com fração = mês/dia (ex.: 1960.3 = 21 de abril, a mesma convenção do Rio), só para ordenar eventos do mesmo ano. Na tela mostrar só o ano inteiro.",
   "antes_de_1956": "Cruls (1892–1894, Quadrilátero de 14.400 km²) e a pedra fundamental de 1922 ficam no ato do Rio; aqui só como referência no detalhe do 1º evento.",
-  "fora_do_bbox": "Gama (lat -16.02) e Santa Maria/Brazlândia ficam fora — o Gama entra só no detalhe do evento das cidades-satélites de 1960. A Fazenda do Gama (pouso de JK em 2/10/1956) nêo tem coordenada publicada: usado o Catetinho como aproximaçêo.",
+  "fora_do_bbox": "Gama (lat -16.02) e Santa Maria/Brazlândia ficam fora — o Gama entra só no detalhe do evento das cidades-satélites de 1960. A Fazenda do Gama (pouso de JK em 2/10/1956) não tem coordenada publicada: usado o Catetinho como aproximação.",
   "imagens": "eNN = cidades/capitais-bsb/assets/epoca/eNN.jpg (ver imagens.json)."
  },
  "eventos": [
@@ -15,35 +15,35 @@
    "data_exata": "19/09/1956 (Lei nº 2.874)",
    "titulo_curto_PT": "NASCE A NOVACAP",
    "legenda": "JK sanciona a lei que cria a Novacap: Israel Pinheiro preside, Niemeyer é o arquiteto",
-   "detalhe": "No cerrado vazio do Planalto Central, a companhia vai erguer a capital que a Constituiçêo mandava mudar desde 1891. A Missêo Cruls já tinha demarcado o quadrilátero em 1892–94.",
+   "detalhe": "No cerrado vazio do Planalto Central, a companhia vai erguer a capital que a Constituição mandava mudar desde 1891. A Missão Cruls já tinha demarcado o quadrilátero em 1892–94.",
    "local": {
     "nome": "Candangolândia (galpões e alojamentos da Novacap)",
     "lat": -15.854444,
     "lon": -47.95,
-    "coord_fonte": "enwiki Candangolândia (wgCoordinates) — aproximaçêo: a ptwiki Candango diz que a Novacap 'se instalou na regiêo da atual Candangolândia'"
+    "coord_fonte": "enwiki Candangolândia (wgCoordinates) — aproximação: a ptwiki Candango diz que a Novacap 'se instalou na região da atual Candangolândia'"
    },
    "recurso_visual": "mapa só de relevo e cerrado, sem nenhuma rua; rótulo 'NOVACAP' no ponto dos galpões",
    "numero_impacto": "LEI 2.874",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Companhia_Urbanizadora_da_Nova_Capital",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília",
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília",
     "https://pt.wikipedia.org/wiki/Candango"
    ],
    "confianca": "alta",
-   "obs": "Data e lei na infobox e no texto da ptwiki Novacap; Construçêo de Brasília: 'A Novacap foi regulamentada em lei de 19 de setembro'."
+   "obs": "Data e lei na infobox e no texto da ptwiki Novacap; Construção de Brasília: 'A Novacap foi regulamentada em lei de 19 de setembro'."
   },
   {
    "id": "jk-primeira-visita-1956",
    "ano": 1956.75,
    "data_exata": "02/10/1956",
    "titulo_curto_PT": "JK PISA NO CERRADO",
-   "legenda": "Na 1ª visita ao sítio da capital, o presidente dorme na Fazenda do Gama: nêo há onde ficar",
+   "legenda": "Na 1ª visita ao sítio da capital, o presidente dorme na Fazenda do Gama: não há onde ficar",
    "detalhe": "Quinze dias depois surge a ideia de uma casa provisória de madeira para o presidente e a Novacap — o futuro Catetinho.",
    "local": {
-    "nome": "Fazenda do Gama (aproximaçêo: Catetinho, na mesma regiêo)",
+    "nome": "Fazenda do Gama (aproximação: Catetinho, na mesma região)",
     "lat": -15.9475,
     "lon": -47.988333,
-    "coord_fonte": "ptwiki Catetinho (geohack) — aproximaçêo"
+    "coord_fonte": "ptwiki Catetinho (geohack) — aproximação"
    },
    "recurso_visual": "câmera desce sobre o cerrado; um ponto de luz no sul do mapa",
    "numero_impacto": "2/10/1956",
@@ -52,7 +52,7 @@
     "https://pt.wikipedia.org/wiki/Gama_(Distrito_Federal)"
    ],
    "confianca": "alta",
-   "obs": "ptwiki Catetinho: 'JK teve que se abrigar provisoriamente na Fazenda do Gama em 2 de outubro de 1956'; ptwiki Gama: '02 de outubro de 1956, na ocasiêo de sua primeira visita à regiêo'."
+   "obs": "ptwiki Catetinho: 'JK teve que se abrigar provisoriamente na Fazenda do Gama em 2 de outubro de 1956'; ptwiki Gama: '02 de outubro de 1956, na ocasião de sua primeira visita à região'."
   },
   {
    "id": "catetinho-1956",
@@ -92,7 +92,7 @@
    "numero_impacto": "1956",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Núcleo_Bandeirante",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília",
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília",
     "https://pt.wikipedia.org/wiki/Candango"
    ],
    "confianca": "alta",
@@ -115,11 +115,11 @@
    "numero_impacto": "26 PROJETOS",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Concurso_para_o_Plano_Piloto_de_Brasília",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília",
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília",
     "https://pt.wikipedia.org/wiki/Marco_zero_de_Brasília"
    ],
    "confianca": "alta",
-   "obs": "Construçêo de Brasília: 'No dia 16 foi apresentado oficialmente como vencedor o plano de Lúcio Costa, em votaçêo unânime.' Concurso: '26 propostas foram apresentadas e validadas' (62 inscritos)."
+   "obs": "Construção de Brasília: 'No dia 16 foi apresentado oficialmente como vencedor o plano de Lúcio Costa, em votação unânime.' Concurso: '26 propostas foram apresentadas e validadas' (62 inscritos)."
   },
   {
    "id": "primeira-missa-1957",
@@ -169,7 +169,7 @@
    "data_exata": "05/06/1958",
    "titulo_curto_PT": "A 1ª CIDADE-SATÉLITE",
    "legenda": "Taguatinga nasce para tirar do Plano Piloto os acampamentos de operários",
-   "detalhe": "A Novacap prometeu a cidade aos moradores da Vila Sarah Kubitschek, uma invasêo. O plano previa remover os acampamentos depois da obra; o DF cresceu nas satélites.",
+   "detalhe": "A Novacap prometeu a cidade aos moradores da Vila Sarah Kubitschek, uma invasão. O plano previa remover os acampamentos depois da obra; o DF cresceu nas satélites.",
    "local": {
     "nome": "Taguatinga",
     "lat": -15.833333,
@@ -180,10 +180,10 @@
    "numero_impacto": "1958",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Taguatinga_(Distrito_Federal)",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília"
    ],
    "confianca": "alta",
-   "obs": "A data de 5/6/1958 foi adotada em 1967 'em alusêo ao dia ao qual a Novacap prometeu aos moradores da Vila Sarah Kubitschek a criaçêo de Taguatinga' (ptwiki)."
+   "obs": "A data de 5/6/1958 foi adotada em 1967 'em alusão ao dia ao qual a Novacap prometeu aos moradores da Vila Sarah Kubitschek a criação de Taguatinga' (ptwiki)."
   },
   {
    "id": "alvorada-1958",
@@ -191,7 +191,7 @@
    "data_exata": "30/06/1958 (obra desde 03/04/1957)",
    "titulo_curto_PT": "PALÁCIO DA ALVORADA",
    "legenda": "O 1º palácio inaugurado na nova capital: a residência do presidente, à beira do futuro lago",
-   "detalhe": "Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chêo. No mesmo dia abre o Brasília Palace Hotel, ao lado.",
+   "detalhe": "Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chão. No mesmo dia abre o Brasília Palace Hotel, ao lado.",
    "local": {
     "nome": "Palácio da Alvorada",
     "lat": -15.792772,
@@ -216,19 +216,19 @@
    "legenda": "A Guarda Especial de Brasília ataca operários da Pacheco Fernandes Dantas na Vila Planalto",
    "detalhe": "Com o pagamento adiado para o carnaval, operários quebram o refeitório por causa da comida estragada; a guarda abre fogo. No acampamento viviam cerca de 1.300 candangos.",
    "local": {
-    "nome": "Vila Planalto (aproximaçêo: Palácio do Planalto)",
+    "nome": "Vila Planalto (aproximação: Palácio do Planalto)",
     "lat": -15.799167,
     "lon": -47.860833,
-    "coord_fonte": "enwiki Planalto Palace — aproximaçêo: a Vila Planalto fica 'entre o Palácio do Planalto e o Palácio da Alvorada' (ptwiki) e nêo tem coordenada publicada"
+    "coord_fonte": "enwiki Planalto Palace — aproximação: a Vila Planalto fica 'entre o Palácio do Planalto e o Palácio da Alvorada' (ptwiki) e não tem coordenada publicada"
    },
-   "recurso_visual": "cartêo sóbrio sobre o acampamento; sem efeito de tiro",
+   "recurso_visual": "cartão sóbrio sobre o acampamento; sem efeito de tiro",
    "numero_impacto": "CARNAVAL DE 1959",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Massacre_da_Pacheco_Fernandes",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília"
    ],
    "confianca": "media",
-   "obs": "Número de mortos NêO usado (nêo lido de forma clara). Construçêo de Brasília: 'No carnaval de 1959 dezenas de operários foram metralhados'."
+   "obs": "Número de mortos NêO usado (não lido de forma clara). Construção de Brasília: 'No carnaval de 1959 dezenas de operários foram metralhados'."
   },
   {
    "id": "censo-experimental-1959",
@@ -246,11 +246,11 @@
    "recurso_visual": "contador sobe de 12.283 para 64.314",
    "numero_impacto": "64.314",
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília",
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília",
     "https://ipe.df.gov.br/documents/d/ipedf/trajetoria-das-mulheres-no-distrito-federal-50-anos-de-conquistas-pdf"
    ],
    "confianca": "alta",
-   "obs": "ptwiki Construçêo: '12.283 pessoas em julho de 1957, passando para 64.314 em julho de 1959'; IPEDF (via populacao.json): Censo Experimental de 17/05/1959. Mês diverge (julho × maio) — ver RESUMO."
+   "obs": "ptwiki Construção: '12.283 pessoas em julho de 1957, passando para 64.314 em julho de 1959'; IPEDF (via populacao.json): Censo Experimental de 17/05/1959. Mês diverge (julho × maio) — ver RESUMO."
   },
   {
    "id": "congresso-obra-1959",
@@ -272,7 +272,7 @@
     "https://vitruvius.com.br/revistas/read/arquitextos/11.131/3829"
    ],
    "confianca": "media",
-   "obs": "Ano do evento = data das fotos (ptwiki: 'Cúpula em construçêo, 1959. Arquivo Nacional'); início exato da obra nêo lido."
+   "obs": "Ano do evento = data das fotos (ptwiki: 'Cúpula em construção, 1959. Arquivo Nacional'); início exato da obra não lido."
   },
   {
    "id": "lago-paranoa-1959",
@@ -312,17 +312,17 @@
    "numero_impacto": "17 MINISTÉRIOS",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Esplanada_dos_Ministérios",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília"
    ],
    "confianca": "media",
-   "obs": "ptwiki Eixo Monumental: 'dezessete blocos idênticos… a N1 tem dez prédios, a S1 tem sete'. Ano = fotos de 1959 ('Construçêo da Esplanada dos Ministérios em 1959')."
+   "obs": "ptwiki Eixo Monumental: 'dezessete blocos idênticos… a N1 tem dez prédios, a S1 tem sete'. Ano = fotos de 1959 ('Construção da Esplanada dos Ministérios em 1959')."
   },
   {
    "id": "catedral-estrutura-1960",
    "ano": 1960.29,
    "data_exata": "21/04/1960 (estrutura considerada terminada)",
    "titulo_curto_PT": "16 COLUNAS NO CÉU",
-   "legenda": "A estrutura da Catedral fica pronta no dia da inauguraçêo: só as colunas, sem vidro nem teto",
+   "legenda": "A estrutura da Catedral fica pronta no dia da inauguração: só as colunas, sem vidro nem teto",
    "detalhe": "Dezesseis colunas de 90 toneladas cada, num círculo de 60 m. A obra parou e a catedral só foi inaugurada dez anos depois.",
    "local": {
     "nome": "Catedral Metropolitana",
@@ -355,10 +355,10 @@
    "recurso_visual": "todos os palácios acendem juntos; bandeira troca para brasil.svg; HUD 'CAPITAL DA REPÚBLICA'; fotos e10, e11, e12",
    "numero_impacto": "30 MIL CANDANGOS",
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília",
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília",
     "https://pt.wikipedia.org/wiki/Distrito_Federal_(Brasil)",
     "https://pt.wikipedia.org/wiki/Juscelino_Kubitschek",
-    "https://pt.wikipedia.org/wiki/Inauguraçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Inauguração_de_Brasília"
    ],
    "confianca": "alta",
    "obs": "ptwiki DF: 'Trinta mil operários construíram Brasília em 41 meses'; ptwiki JK: 'Mais de duzentas máquinas e trinta mil operários'; enwiki Brasília: 'built in 41 months'."
@@ -368,7 +368,7 @@
    "ano": 1960.36,
    "data_exata": "13/05/1960 (Sobradinho); 12/10/1960 (Gama)",
    "titulo_curto_PT": "SOBRADINHO E GAMA",
-   "legenda": "Novas cidades-satélites recebem os candangos que nêo cabem no Plano Piloto",
+   "legenda": "Novas cidades-satélites recebem os candangos que não cabem no Plano Piloto",
    "detalhe": "Sobradinho, ao norte, foi construída entre 1959 e 1960 pela Novacap. O Gama, ao sul, foi planejado em forma de colmeia por Paulo Hungria (fora deste mapa).",
    "local": {
     "nome": "Sobradinho",
@@ -383,7 +383,7 @@
     "https://pt.wikipedia.org/wiki/Gama_(Distrito_Federal)"
    ],
    "confianca": "alta",
-   "obs": "Datas 'de fundaçêo' adotadas em 1967 (ptwiki). Gama: lat -16.02, fora do bbox."
+   "obs": "Datas 'de fundação' adotadas em 1967 (ptwiki). Gama: lat -16.02, fora do bbox."
   },
   {
    "id": "censo-1960",
@@ -403,10 +403,10 @@
    "fontes": [
     "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/",
     "https://en.wikipedia.org/wiki/Brasília",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília"
    ],
    "confianca": "alta",
-   "obs": "Número de populacao.json (IBGE); enwiki: 'almost 140,000 residents'. Sinopse preliminar dá 141.742 (RESUMO-POP). 500 mil em 2000: ptwiki Construçêo. 90 mil/130 mil: ptwiki Construçêo ('Na metade da década, quando o Plano Piloto contava com quase noventa mil habitantes, e mais cerca de 130 mil nas cidades-satélites'). Ano 1960.67 só para ordenar (data de referência do censo nêo lida)."
+   "obs": "Número de populacao.json (IBGE); enwiki: 'almost 140,000 residents'. Sinopse preliminar dá 141.742 (RESUMO-POP). 500 mil em 2000: ptwiki Construção. 90 mil/130 mil: ptwiki Construção ('Na metade da década, quando o Plano Piloto contava com quase noventa mil habitantes, e mais cerca de 130 mil nas cidades-satélites'). Ano 1960.67 só para ordenar (data de referência do censo não lida)."
   },
   {
    "id": "unb-1962",
@@ -414,7 +414,7 @@
    "data_exata": "21/04/1962",
    "titulo_curto_PT": "NASCE A UNB",
    "legenda": "A Universidade de Brasília é inaugurada na Asa Norte, com Darcy Ribeiro",
-   "detalhe": "O campus fica à beira do lago, a leste das superquadras. O Instituto Central de Ciências, o 'Minhocêo' de cerca de 720 m, só ficou pronto em 1975.",
+   "detalhe": "O campus fica à beira do lago, a leste das superquadras. O Instituto Central de Ciências, o 'Minhocão' de cerca de 720 m, só ficou pronto em 1975.",
    "local": {
     "nome": "Universidade de Brasília (Campus Darcy Ribeiro)",
     "lat": -15.761389,
@@ -428,7 +428,7 @@
     "https://cimec.org.ar/ojs/index.php/mc/article/viewFile/3712/3623"
    ],
    "confianca": "alta",
-   "obs": "ICC 1962–1975 'cerca de 720 metros de extensêo' (Inojosa & Buzar 2010)."
+   "obs": "ICC 1962–1975 'cerca de 720 metros de extensão' (Inojosa & Buzar 2010)."
   },
   {
    "id": "golpe-1964",
@@ -436,7 +436,7 @@
    "data_exata": "02/04/1964 (madrugada)",
    "titulo_curto_PT": "O CONGRESSO DECLARA VAGO",
    "legenda": "Com Jango ainda no país, o Congresso declara vaga a Presidência: começa o regime militar",
-   "detalhe": "O golpe de 31 de março–1º de abril abre 21 anos de ditadura. JK, entêo senador por Goiás, teve o mandato cassado em 1964.",
+   "detalhe": "O golpe de 31 de março–1º de abril abre 21 anos de ditadura. JK, então senador por Goiás, teve o mandato cassado em 1964.",
    "local": {
     "nome": "Congresso Nacional",
     "lat": -15.799722,
@@ -450,7 +450,7 @@
     "https://pt.wikipedia.org/wiki/Juscelino_Kubitschek"
    ],
    "confianca": "alta",
-   "obs": "ptwiki Golpe: 'declaraçêo de vacância da Presidência da República pelo Congresso Nacional, em 2 de abril'. JK senador '4/10/1961 até 8/08/1964' na infobox — texto: 'com o golpe militar de 1964… teve seu mandato' cassado."
+   "obs": "ptwiki Golpe: 'declaração de vacância da Presidência da República pelo Congresso Nacional, em 2 de abril'. JK senador '4/10/1961 até 8/08/1964' na infobox — texto: 'com o golpe militar de 1964… teve seu mandato' cassado."
   },
   {
    "id": "torre-tv-1967",
@@ -502,8 +502,8 @@
    "ano": 1971.24,
    "data_exata": "27/03/1971",
    "titulo_curto_PT": "CEI: NASCE A CEILÂNDIA",
-   "legenda": "A Campanha de Erradicaçêo de Invasões leva para longe do centro as famílias das vilas",
-   "detalhe": "As 20 primeiras famílias vieram da invasêo do IAPI, nas terras da antiga Fazenda Guariroba. O nome junta a sigla CEI ao '-lândia'.",
+   "legenda": "A Campanha de Erradicação de Invasões leva para longe do centro as famílias das vilas",
+   "detalhe": "As 20 primeiras famílias vieram da invasão do IAPI, nas terras da antiga Fazenda Guariroba. O nome junta a sigla CEI ao '-lândia'.",
    "local": {
     "nome": "Ceilândia",
     "lat": -15.819167,
@@ -516,14 +516,14 @@
     "https://pt.wikipedia.org/wiki/Ceilândia"
    ],
    "confianca": "media",
-   "obs": "ptwiki: fundada em 27/03/1971; 'assentamento das vinte primeiras famílias da invasêo do IAPI'; prefixo 'cei-' = Campanha de Erradicaçêo das Invasões. Lotes 'ao norte de Taguatinga, nas antigas terras da Fazenda Guariroba'."
+   "obs": "ptwiki: fundada em 27/03/1971; 'assentamento das vinte primeiras famílias da invasão do IAPI'; prefixo 'cei-' = Campanha de Erradicação das Invasões. Lotes 'ao norte de Taguatinga, nas antigas terras da Fazenda Guariroba'."
   },
   {
    "id": "diretas-1984",
    "ano": 1984.32,
    "data_exata": "25/04/1984",
    "titulo_curto_PT": "DIRETAS JÁ: 298 VOTOS",
-   "legenda": "A emenda das eleições diretas tem 298 votos a favor, mas nêo alcança os dois terços",
+   "legenda": "A emenda das eleições diretas tem 298 votos a favor, mas não alcança os dois terços",
    "detalhe": "Foram 65 contra, 3 abstenções e 113 ausentes. O governo cercou o prédio e cortou os telefones dos parlamentares durante o debate.",
    "local": {
     "nome": "Congresso Nacional",
@@ -535,10 +535,10 @@
    "numero_impacto": "298 A FAVOR",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Emenda_Dante_de_Oliveira",
-    "https://pt.wikipedia.org/wiki/Construçêo_de_Brasília"
+    "https://pt.wikipedia.org/wiki/Construção_de_Brasília"
    ],
    "confianca": "alta",
-   "obs": "Votos da infobox da ptwiki Emenda Dante de Oliveira. Cerco/telefones: ptwiki Construçêo ('o governo cortou o telefone dos parlamentares por várias horas, cercou o prédio')."
+   "obs": "Votos da infobox da ptwiki Emenda Dante de Oliveira. Cerco/telefones: ptwiki Construção ('o governo cortou o telefone dos parlamentares por várias horas, cercou o prédio')."
   },
   {
    "id": "unesco-1987",
@@ -553,22 +553,22 @@
     "lon": -47.882778,
     "coord_fonte": "ptwiki Conjunto Urbanístico de Brasília (infobox UNESCO, 15°47′38″S 47°52′58″O)"
    },
-   "recurso_visual": "contorno do 'aviêo' (Plano Piloto) brilha",
+   "recurso_visual": "contorno do 'avião' (Plano Piloto) brilha",
    "numero_impacto": "112,5 KM²",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Conjunto_Urbanístico_de_Brasília",
     "https://pt.wikipedia.org/wiki/Brasília"
    ],
    "confianca": "alta",
-   "obs": "ptwiki Conjunto Urbanístico: 'Em 7 de dezembro de 1987 acontece em Paris a 11ª Reuniêo Ordinária do Comitê do Patrimônio Mundial'; ptwiki Brasília: 'maior área tombada do mundo, com 112,5 quilômetros quadrados'."
+   "obs": "ptwiki Conjunto Urbanístico: 'Em 7 de dezembro de 1987 acontece em Paris a 11ª Reunião Ordinária do Comitê do Patrimônio Mundial'; ptwiki Brasília: 'maior área tombada do mundo, com 112,5 quilômetros quadrados'."
   },
   {
    "id": "constituicao-1988",
    "ano": 1988.76,
    "data_exata": "05/10/1988",
    "titulo_curto_PT": "A CONSTITUIÇêO CIDADê",
-   "legenda": "Promulgada no Congresso a Constituiçêo que devolve ao DF eleições próprias",
-   "detalhe": "Até entêo o governador do DF era nomeado pelo presidente e as leis locais passavam pelo Senado. A 1ª eleiçêo para governador e Câmara Legislativa foi em 1990.",
+   "legenda": "Promulgada no Congresso a Constituição que devolve ao DF eleições próprias",
+   "detalhe": "Até então o governador do DF era nomeado pelo presidente e as leis locais passavam pelo Senado. A 1ª eleição para governador e Câmara Legislativa foi em 1990.",
    "local": {
     "nome": "Congresso Nacional",
     "lat": -15.799722,
@@ -578,12 +578,12 @@
    "recurso_visual": "luz quente volta ao Congresso; HUD sai da faixa do regime militar (já em 1985)",
    "numero_impacto": "5/10/1988",
    "fontes": [
-    "https://pt.wikipedia.org/wiki/Constituiçêo_brasileira_de_1988",
+    "https://pt.wikipedia.org/wiki/Constituição_brasileira_de_1988",
     "https://pt.wikipedia.org/wiki/Câmara_Legislativa_do_Distrito_Federal",
     "https://pt.wikipedia.org/wiki/Lista_de_governadores_do_Distrito_Federal_(Brasil)"
    ],
    "confianca": "alta",
-   "obs": "ptwiki Constituiçêo: 'promulgada em 5 de outubro de 1988'. CLDF: 'primeiras eleições ocorreram em outubro de 1990'; Comissêo do DF no Senado legislou de 1961 a 1991; governadores 'nomeados pelo poder executivo da Uniêo até 1990'."
+   "obs": "ptwiki Constituição: 'promulgada em 5 de outubro de 1988'. CLDF: 'primeiras eleições ocorreram em outubro de 1990'; Comissão do DF no Senado legislou de 1961 a 1991; governadores 'nomeados pelo poder executivo da União até 1990'."
   },
   {
    "id": "ponte-jk-2002",
@@ -591,7 +591,7 @@
    "data_exata": "15/12/2002",
    "titulo_curto_PT": "TRÊS ARCOS SOBRE O LAGO",
    "legenda": "A Ponte JK liga o Lago Sul ao centro com três arcos de aço que cruzam o tabuleiro",
-   "detalhe": "Sêo 1.200 m de travessia e três vêos de 240 m. O desenho lembra uma pedra quicando na água.",
+   "detalhe": "São 1.200 m de travessia e três vãos de 240 m. O desenho lembra uma pedra quicando na água.",
    "local": {
     "nome": "Ponte JK",
     "lat": -15.823611,
@@ -637,7 +637,7 @@
    "data_exata": "03/05/1957",
    "titulo_curto_PT": "A PISTA NO CERRADO",
    "legenda": "Inaugurado o aeroporto de Brasília: o canteiro passa a receber aviões direto",
-   "detalhe": "Substituiu o Aeroporto de Vera Cruz, de 1955. Tudo o que nêo vinha pelas novas rodovias chegava pelo ar.",
+   "detalhe": "Substituiu o Aeroporto de Vera Cruz, de 1955. Tudo o que não vinha pelas novas rodovias chegava pelo ar.",
    "local": {
     "nome": "Aeroporto de Brasília",
     "lat": -15.871111,
@@ -650,7 +650,7 @@
     "https://pt.wikipedia.org/wiki/Aeroporto_Internacional_de_Brasília"
    ],
    "confianca": "alta",
-   "obs": "Infobox: 'Inauguraçêo 3 de maio de 1957, substituindo o Aeroporto de Vera Cruz'."
+   "obs": "Infobox: 'Inauguração 3 de maio de 1957, substituindo o Aeroporto de Vera Cruz'."
   },
   {
    "id": "ai5-1968",
@@ -692,7 +692,7 @@
     "https://pt.wikipedia.org/wiki/Brasília_Palace_Hotel"
    ],
    "confianca": "media",
-   "obs": "Protótipo de aço: resumo de busca citando a revista Thesis (PDF nêo abriu) — confiança média."
+   "obs": "Protótipo de aço: resumo de busca citando a revista Thesis (PDF não abriu) — confiança média."
   },
   {
    "id": "rodoviaria-1960",
@@ -700,7 +700,7 @@
    "data_exata": "12/09/1960",
    "titulo_curto_PT": "A RODOVIÁRIA",
    "legenda": "Inaugurada a Rodoviária do Plano Piloto, sobre o Marco Zero",
-   "detalhe": "Projeto de Lúcio Costa: o coraçêo do plano, onde o Eixo Rodoviário passa sob o Monumental.",
+   "detalhe": "Projeto de Lúcio Costa: o coração do plano, onde o Eixo Rodoviário passa sob o Monumental.",
    "local": {
     "nome": "Rodoviária do Plano Piloto",
     "lat": -15.793389,
@@ -721,7 +721,7 @@
    "data_exata": "1976",
    "titulo_curto_PT": "A PONTE DE NIEMEYER",
    "legenda": "Ponte Costa e Silva (hoje Honestino Guimarêes) liga o Setor de Clubes Sul ao Lago Sul",
-   "detalhe": "452 m, com vêo central de 220 m entre dois de 110 m. Niemeyer a chamou de Ponte Monumental.",
+   "detalhe": "452 m, com vão central de 220 m entre dois de 110 m. Niemeyer a chamou de Ponte Monumental.",
    "local": {
     "nome": "Ponte Honestino Guimarêes",
     "lat": null,
@@ -785,7 +785,7 @@
    "data_exata": "outubro de 1990",
    "titulo_curto_PT": "O DF VOTA",
    "legenda": "Pela primeira vez o Distrito Federal elege governador e deputados distritais",
-   "detalhe": "Antes de 1990 os governadores eram nomeados; a Comissêo do DF no Senado legislava pelo DF desde 1961.",
+   "detalhe": "Antes de 1990 os governadores eram nomeados; a Comissão do DF no Senado legislava pelo DF desde 1961.",
    "local": {
     "nome": "Palácio do Buriti",
     "lat": -15.784444,
@@ -828,14 +828,14 @@
    "data_exata": "08/01/2023",
    "titulo_curto_PT": "8 DE JANEIRO",
    "legenda": "Cerca de 4 mil golpistas invadem e depredam o Congresso, o Planalto e o STF",
-   "detalhe": "Por volta das 13 h a multidêo rompeu a barreira, ocupou a rampa e a laje do Congresso e vandalizou os três palácios.",
+   "detalhe": "Por volta das 13 h a multidão rompeu a barreira, ocupou a rampa e a laje do Congresso e vandalizou os três palácios.",
    "local": {
     "nome": "Praça dos Três Poderes",
     "lat": -15.800833,
     "lon": -47.861389,
     "coord_fonte": "ptwiki Praça dos Três Poderes (infobox)"
    },
-   "recurso_visual": "cartêo sóbrio sobre a Praça",
+   "recurso_visual": "cartão sóbrio sobre a Praça",
    "numero_impacto": "4 MIL",
    "fontes": [
     "https://pt.wikipedia.org/wiki/Palácio_do_Planalto"

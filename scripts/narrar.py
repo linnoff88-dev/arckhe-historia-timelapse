@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grava a narraçêo por bloco com a voz do Nei (cardshorts: chatterbox nei, confere por transcriçêo e corta o fim).
+"""Grava a narração por bloco com a voz do Nei (cardshorts: chatterbox nei, confere por transcrição e corta o fim).
 Fonte do texto: cidades/<id>/narracao.json {bloco: texto} (vídeo narrado como camada) ou roteiro.json[tts] (legado POA).
 Saída: cidades/<id>/narracao/tempos.json {bloco: {dur, wav, texto, ouvido}}.  Uso: CIDADE=<id> python3 scripts/narrar.py [--so a,b]"""
 import json, subprocess, sys

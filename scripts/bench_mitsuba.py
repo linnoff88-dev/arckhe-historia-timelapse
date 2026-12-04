@@ -63,7 +63,7 @@ cena = mi.load_dict({
     "terreno": terreno, "predios": predios,
 })
 mi.render(cena, spp=4); dr.sync_thread()  # aquece (compila kernel)
-# timelapse: a cada quadro os prédios mudam de altura -> atualizar vértices e refazer a aceleraçêo
+# timelapse: a cada quadro os prédios mudam de altura -> atualizar vértices e refazer a aceleração
 pc = mi.traverse(cena); k = [x for x in pc.keys() if x.endswith("vertex_positions") and "predios" in x][0]
 BV2 = BV.copy(); BV2[:, 1] *= 0.999
 t = time.time(); pc[k] = BV2.astype(np.float32).ravel(); pc.update(); dr.sync_thread(); t_atualiza = time.time() - t

@@ -1,10 +1,10 @@
 {
   "_meta": {
     "gerado_em": "2026-10-22",
-    "coordenadas": "lat/lon de páginas HTML da Wikipédia (link Especial:Map/infobox ou texto de Geografia) ou da página HTML do item no Wikidata — local.coord_fonte diz qual. Nenhuma coordenada inventada. Quando o lugar exato nêo tem coordenada publicada (aldeia de Itinga, estaçêo, matriz, emancipaçêo de Paracambi), usa-se o centro do município (ptwiki Itaguaí, 22°51'07\"S 43°46'30\"O = centro_antigo do config) e isso está marcado como 'genérico'. Todos os pontos estêo dentro do bbox do config (Paracambi fica fora, por isso o evento dele usa o centro).",
+    "coordenadas": "lat/lon de páginas HTML da Wikipédia (link Especial:Map/infobox ou texto de Geografia) ou da página HTML do item no Wikidata — local.coord_fonte diz qual. Nenhuma coordenada inventada. Quando o lugar exato não tem coordenada publicada (aldeia de Itinga, estação, matriz, emancipação de Paracambi), usa-se o centro do município (ptwiki Itaguaí, 22°51'07\"S 43°46'30\"O = centro_antigo do config) e isso está marcado como 'genérico'. Todos os pontos estão dentro do bbox do config (Paracambi fica fora, por isso o evento dele usa o centro).",
     "nota": "35 eventos (18 antes de 1850) + 8 de reserva. Títulos ≤ 30 caracteres (MAIÚSCULAS), legenda ≤ 95, detalhe ≤ 220 — validados por script local. Fontes lidas como página HTML/PDF; nenhuma API usada.",
     "santa_cruz": "Eventos da Fazenda de Santa Cruz (1556–1833) acontecem no atual bairro carioca de Santa Cruz, dentro do bbox; até 30/12/1833 o curato de Santa Cruz chegou a pertencer ao termo de Itaguaí. Na tela, deixar claro que hoje é município do Rio.",
-    "anos_aproximados": "ano 1500 (tupinambás) e 1520 (nome tupi) sêo só posiçêo na linha do tempo — nêo mostrar o número na tela."
+    "anos_aproximados": "ano 1500 (tupinambás) e 1520 (nome tupi) são só posição na linha do tempo — não mostrar o número na tela."
   },
   "eventos": [
     {
@@ -12,7 +12,7 @@
       "ano": 1500,
       "data_exata": "séc. XVI (aproximado; povos já presentes na chegada dos portugueses)",
       "titulo_curto_PT": "A TERRA DOS TUPINAMBÁS",
-      "legenda": "Antes dos portugueses, aldeias tupis ocupavam toda a costa entre Sêo Sebastiêo e Cabo Frio",
+      "legenda": "Antes dos portugueses, aldeias tupis ocupavam toda a costa entre São Sebastião e Cabo Frio",
       "detalhe": "Os tupinambás (chamados de tamoios pelos portugueses) dominavam o litoral do Rio. A Baía de Sepetiba guarda sambaquis, sinais de povos ainda mais antigos.",
       "local": {"nome": "Baía de Sepetiba (centro — genérico)", "lat": -22.970833, "lon": -43.8775, "coord_fonte": "Wikidata Q16496144 (página HTML)"},
       "recurso_visual": "mapa escuro; pontinhos de fogueira nas margens da baía e nas ilhas",
@@ -22,7 +22,7 @@
         "https://pt.wikipedia.org/wiki/Ba%C3%ADa_de_Sepetiba"
       ],
       "confianca": "media",
-      "obs": "ptwiki Tupinambás: território do rio Juqueriquerê (SP) ao cabo de Sêo Tomé (RJ). Sambaquis em Sepetiba sem dataçêo na fonte — nêo pôr ano dos sambaquis."
+      "obs": "ptwiki Tupinambás: território do rio Juqueriquerê (SP) ao cabo de São Tomé (RJ). Sambaquis em Sepetiba sem datação na fonte — não pôr ano dos sambaquis."
     },
     {
       "id": "nome-tupi",
@@ -30,7 +30,7 @@
       "data_exata": "sem data — topônimo de origem tupi",
       "titulo_curto_PT": "ITAGUAÍ, NOME TUPI",
       "legenda": "Itá (pedra) + kûá (enseada) + 'y (rio): o \"rio da enseada da pedra\"",
-      "detalhe": "O nome vem do tupi antigo, segundo o dicionário de Eduardo Navarro. Outros nomes da regiêo também sêo tupis: Sepetiba, Marambaia, Mazomba, Itacuruçá.",
+      "detalhe": "O nome vem do tupi antigo, segundo o dicionário de Eduardo Navarro. Outros nomes da região também são tupis: Sepetiba, Marambaia, Mazomba, Itacuruçá.",
       "local": {"nome": "Itaguaí (centro do município — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "palavra ITAGUAÍ se decompõe em ITÁ + KÛÁ + 'Y sobre o rio e a enseada",
       "numero_impacto": "ITÁ · KÛÁ · 'Y",
@@ -39,15 +39,15 @@
         "https://en.wikipedia.org/wiki/Itagua%C3%AD"
       ],
       "confianca": "alta",
-      "obs": "Etimologia: Navarro, Método moderno de tupi antigo (2005), via ptwiki/enwiki. O ano 1520 é só posiçêo no vídeo. Marambaia: ptwiki dá duas etimologias — nêo traduzir na tela."
+      "obs": "Etimologia: Navarro, Método moderno de tupi antigo (2005), via ptwiki/enwiki. O ano 1520 é só posição no vídeo. Marambaia: ptwiki dá duas etimologias — não traduzir na tela."
     },
     {
       "id": "sesmaria-1556",
       "ano": 1556,
-      "data_exata": "30/12/1556 (doaçêo da sesmaria)",
+      "data_exata": "30/12/1556 (doação da sesmaria)",
       "titulo_curto_PT": "A SESMARIA DE SEPETIBA",
-      "legenda": "Cristóvêo Monteiro ganha terras da orla de Sepetiba até perto de Itacuruçá",
-      "detalhe": "Prêmio por lutar contra os franceses na Guanabara: cerca de 4 léguas de largura por 10 de extensêo, para fazer açúcar. A sede começou a ser erguida em 1570.",
+      "legenda": "Cristóvão Monteiro ganha terras da orla de Sepetiba até perto de Itacuruçá",
+      "detalhe": "Prêmio por lutar contra os franceses na Guanabara: cerca de 4 léguas de largura por 10 de extensão, para fazer açúcar. A sede começou a ser erguida em 1570.",
       "local": {"nome": "Fazenda de Santa Cruz (sede; hoje bairro de Santa Cruz, Rio)", "lat": -22.91667, "lon": -43.68333, "coord_fonte": "ptwiki Fazenda Imperial de Santa Cruz (Especial:Map)"},
       "recurso_visual": "retângulo de terra se desenha da orla de Sepetiba até Itacuruçá",
       "numero_impacto": "10 léguas",
@@ -60,7 +60,7 @@
       "ano": 1589,
       "data_exata": "1589 (terras passam ao Colégio dos Jesuítas do Rio)",
       "titulo_curto_PT": "OS JESUÍTAS EM SANTA CRUZ",
-      "legenda": "A viúva de Cristóvêo Monteiro doa as terras aos padres da Companhia de Jesus",
+      "legenda": "A viúva de Cristóvão Monteiro doa as terras aos padres da Companhia de Jesus",
       "detalhe": "Os jesuítas juntam sesmarias e marcam o latifúndio com uma grande cruz de madeira: a Santa Cruz. Vira o maior complexo agropastoril do Brasil no séc. XVIII.",
       "local": {"nome": "Fazenda de Santa Cruz (sede)", "lat": -22.91667, "lon": -43.68333, "coord_fonte": "ptwiki Fazenda Imperial de Santa Cruz (Especial:Map)"},
       "recurso_visual": "uma cruz de madeira se ergue; a mancha da fazenda cresce de Guaratiba até Mangaratiba",
@@ -70,7 +70,7 @@
         "https://www.ifch.unicamp.br/ihb/marciaamantino.pdf"
       ],
       "confianca": "media",
-      "obs": "Ano 1589 vem de Amantino (Unicamp), que lista 'Santa Cruz (1589)'. A ptwiki nêo dá o ano da doaçêo de Marquesa Ferreira."
+      "obs": "Ano 1589 vem de Amantino (Unicamp), que lista 'Santa Cruz (1589)'. A ptwiki não dá o ano da doação de Marquesa Ferreira."
     },
     {
       "id": "jaguaramenom",
@@ -88,7 +88,7 @@
         "https://pt.wikipedia.org/wiki/Martim_de_S%C3%A1"
       ],
       "confianca": "baixa",
-      "obs": "IBGE só diz 'meados do séc. XVII'. 1620 é posiçêo aproximada. Localizaçêo da ilha de Jaguaramenom nêo encontrada — nêo desenhar."
+      "obs": "IBGE só diz 'meados do séc. XVII'. 1620 é posição aproximada. Localização da ilha de Jaguaramenom não encontrada — não desenhar."
     },
     {
       "id": "aldeia-itinga",
@@ -96,7 +96,7 @@
       "data_exata": "1627 (data da lista de Amantino); igreja da aldeia concluída antes de 1688 (IBGE)",
       "titulo_curto_PT": "A ALDEIA DE ITINGA",
       "legenda": "No continente, os índios chamam a terra de Y-tinga; os jesuítas erguem ali uma igreja",
-      "detalhe": "Nasce a aldeia de Sêo Francisco Xavier de Itinga, dos padres da Fazenda de Santa Cruz. A primeira igreja ficou pronta antes de 1688. É a semente da cidade.",
+      "detalhe": "Nasce a aldeia de São Francisco Xavier de Itinga, dos padres da Fazenda de Santa Cruz. A primeira igreja ficou pronta antes de 1688. É a semente da cidade.",
       "local": {"nome": "entre os rios Tiguaçu e Itaguaí (centro do município — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "uma aldeia acende perto do rio; capela pequena; nome Y-TINGA",
       "numero_impacto": "Y-TINGA",
@@ -111,7 +111,7 @@
     {
       "id": "aldeia-desce-1718",
       "ano": 1718,
-      "data_exata": "antes de 1718 (IBGE nêo precisa a data)",
+      "data_exata": "antes de 1718 (IBGE não precisa a data)",
       "titulo_curto_PT": "A ALDEIA VAI PARA PERTO DO MAR",
       "legenda": "Os jesuítas levam todos os moradores da aldeia para terras da fazenda mais perto do oceano",
       "detalhe": "As terras da Fazenda de Santa Cruz, junto ao mar, serviam melhor de núcleo do aldeamento. O arraial antigo foi esvaziado e um novo começou onde hoje é o centro.",
@@ -120,14 +120,14 @@
       "numero_impacto": "antes de 1718",
       "fontes": ["https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n509_itaguai_2ed.pdf"],
       "confianca": "baixa",
-      "obs": "A monografia IBGE nº 509 diz apenas 'em época anterior a 1718'. Mostrar 'antes de 1718', nêo '1718'."
+      "obs": "A monografia IBGE nº 509 diz apenas 'em época anterior a 1718'. Mostrar 'antes de 1718', não '1718'."
     },
     {
       "id": "caminho-1725",
       "ano": 1725,
-      "data_exata": "por volta de 1725 (início da construçêo)",
+      "data_exata": "por volta de 1725 (início da construção)",
       "titulo_curto_PT": "O CAMINHO PARA SêO PAULO",
-      "legenda": "Abre-se por terra o caminho Rio–Sêo Paulo, fugindo dos piratas da Ilha Grande",
+      "legenda": "Abre-se por terra o caminho Rio–São Paulo, fugindo dos piratas da Ilha Grande",
       "detalhe": "A viagem por mar de Paraty ao Rio era perigosa por causa dos corsários. O novo caminho passava por Itaguaí: terreno firme, poucos alagadiços e muita água para os animais.",
       "local": {"nome": "Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "linha de trilha se desenha do Rio até a serra passando pela aldeia; tropas de mulas",
@@ -137,16 +137,16 @@
         "https://pt.wikipedia.org/wiki/Fazenda_Imperial_de_Santa_Cruz"
       ],
       "confianca": "media",
-      "obs": "ptwiki Itaguaí: 'Por volta de 1725, iniciou-se a construçêo deste caminho'. A ptwiki Fazenda chama a trilha de Caminho dos Jesuítas → Caminho das Minas → Estrada Real de Santa Cruz, até o porto de Sepetiba."
+      "obs": "ptwiki Itaguaí: 'Por volta de 1725, iniciou-se a construção deste caminho'. A ptwiki Fazenda chama a trilha de Caminho dos Jesuítas → Caminho das Minas → Estrada Real de Santa Cruz, até o porto de Sepetiba."
     },
     {
       "id": "igreja-1729",
       "ano": 1729,
       "data_exata": "1729 (igreja concluída)",
       "titulo_curto_PT": "IGREJA DE S. FRANCISCO XAVIER",
-      "legenda": "Índios e jesuítas terminam a igreja de Sêo Francisco Xavier, no alto da colina",
-      "detalhe": "De lá se vê a baixada de Santa Cruz. A igreja deu nome à povoaçêo e hoje é a matriz (catedral desde 1980) no centro de Itaguaí.",
-      "local": {"nome": "Igreja Matriz de Sêo Francisco Xavier (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map) — a matriz nêo tem coordenada própria publicada"},
+      "legenda": "Índios e jesuítas terminam a igreja de São Francisco Xavier, no alto da colina",
+      "detalhe": "De lá se vê a baixada de Santa Cruz. A igreja deu nome à povoação e hoje é a matriz (catedral desde 1980) no centro de Itaguaí.",
+      "local": {"nome": "Igreja Matriz de São Francisco Xavier (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map) — a matriz não tem coordenada própria publicada"},
       "recurso_visual": "igreja branca nasce no morro do centro; luz no topo",
       "numero_impacto": "1729",
       "fontes": [
@@ -176,12 +176,12 @@
     {
       "id": "expulsao-1759",
       "ano": 1759,
-      "data_exata": "1759 (lei de expulsêo de Pombal)",
+      "data_exata": "1759 (lei de expulsão de Pombal)",
       "titulo_curto_PT": "JESUÍTAS EXPULSOS",
       "legenda": "Pombal expulsa a Companhia de Jesus; a fazenda e a aldeia passam para a Coroa",
-      "detalhe": "Os padres perdem o controle da povoaçêo e sêo forçados a sair. A Fazenda de Santa Cruz vira Fazenda Real, subordinada aos vice-reis.",
+      "detalhe": "Os padres perdem o controle da povoação e são forçados a sair. A Fazenda de Santa Cruz vira Fazenda Real, subordinada aos vice-reis.",
       "local": {"nome": "Fazenda de Santa Cruz (sede)", "lat": -22.91667, "lon": -43.68333, "coord_fonte": "ptwiki Fazenda Imperial de Santa Cruz (Especial:Map)"},
-      "recurso_visual": "a cruz dos jesuítas escurece; brasêo real português aparece sobre a fazenda",
+      "recurso_visual": "a cruz dos jesuítas escurece; brasão real português aparece sobre a fazenda",
       "numero_impacto": "1759",
       "fontes": [
         "https://pt.wikipedia.org/wiki/Fazenda_Imperial_de_Santa_Cruz",
@@ -195,8 +195,8 @@
       "ano": 1795,
       "data_exata": "Ordem Régia de 22/12/1795",
       "titulo_curto_PT": "NASCE A FREGUESIA",
-      "legenda": "A aldeia vira freguesia de Sêo Francisco Xavier de Itaguaí, ligada ao Rio e a Angra",
-      "detalhe": "Primeiro degrau oficial da futura cidade: a paróquia de Sêo Francisco Xavier de Itaguaí, subordinada ao Rio de Janeiro e a Angra dos Reis (Ilha Grande).",
+      "legenda": "A aldeia vira freguesia de São Francisco Xavier de Itaguaí, ligada ao Rio e a Angra",
+      "detalhe": "Primeiro degrau oficial da futura cidade: a paróquia de São Francisco Xavier de Itaguaí, subordinada ao Rio de Janeiro e a Angra dos Reis (Ilha Grande).",
       "local": {"nome": "Centro de Itaguaí (genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "nome S. FRANCISCO XAVIER DE ITAGUAÍ escrito sobre a vila",
       "numero_impacto": "22/12/1795",
@@ -212,22 +212,22 @@
       "ano": 1808,
       "data_exata": "a partir de 1808/1809 (corte no Brasil; Santa Cruz vira veraneio)",
       "titulo_curto_PT": "O REI VEM PASSAR O VERêO",
-      "legenda": "D. Joêo transforma o antigo convento de Santa Cruz em palácio de veraneio",
-      "detalhe": "A fazenda tinha 23 mil hectares. D. Joêo ficava meses ali, despachando e dando audiências. Em 1812, chineses vieram plantar chá no Morro do Chá.",
+      "legenda": "D. João transforma o antigo convento de Santa Cruz em palácio de veraneio",
+      "detalhe": "A fazenda tinha 23 mil hectares. D. João ficava meses ali, despachando e dando audiências. Em 1812, chineses vieram plantar chá no Morro do Chá.",
       "local": {"nome": "Palácio Real de Santa Cruz (sede da fazenda)", "lat": -22.91667, "lon": -43.68333, "coord_fonte": "ptwiki Fazenda Imperial de Santa Cruz (Especial:Map)"},
       "recurso_visual": "carruagem chega; o palácio acende; bandeira do Reino",
       "numero_impacto": "23 mil ha",
       "fontes": ["https://pt.wikipedia.org/wiki/Fazenda_Imperial_de_Santa_Cruz"],
       "confianca": "alta",
-      "obs": "ptwiki: 'A partir de 1809, passou a ser o refúgio de verêo' e, em outro trecho, chegada da família real em 1808. 400 chineses autorizados em 1812 (parte foi ao chá)."
+      "obs": "ptwiki: 'A partir de 1809, passou a ser o refúgio de verão' e, em outro trecho, chegada da família real em 1808. 400 chineses autorizados em 1812 (parte foi ao chá)."
     },
     {
       "id": "vila-1818",
       "ano": 1818,
       "data_exata": "Alvará de 05/07/1818 (DTB também cita 05/06/1818); suprimida em 13/11/1818, restaurada em 13/11/1819, instalada em 11/02/1820",
       "titulo_curto_PT": "NASCE A VILA DE ITAGUAÍ",
-      "legenda": "A aldeia vira Vila de Sêo Francisco Xavier de Itaguaí, separada do Rio e de Angra",
-      "detalhe": "Abrangia as freguesias de Itaguaí, Marapicu e Mangaratiba e o Ribeirêo das Lajes. Foi extinta meses depois e refeita em 1819; instalada de vez em 1820.",
+      "legenda": "A aldeia vira Vila de São Francisco Xavier de Itaguaí, separada do Rio e de Angra",
+      "detalhe": "Abrangia as freguesias de Itaguaí, Marapicu e Mangaratiba e o Ribeirão das Lajes. Foi extinta meses depois e refeita em 1819; instalada de vez em 1820.",
       "local": {"nome": "Centro de Itaguaí (genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "limite do novo município se desenha (grande, até Mangaratiba e Lajes); bandeira do Reino Unido",
       "numero_impacto": "05/07/1818",
@@ -237,14 +237,14 @@
         "https://pt.wikipedia.org/wiki/Itagua%C3%AD"
       ],
       "confianca": "alta",
-      "obs": "5 de julho é a data da ptwiki, do histórico do DTB e da festa municipal (Praça Cinco de Julho, Expo na semana de 5/7); o mesmo DTB, na formaçêo administrativa, escreve 05-06-1818."
+      "obs": "5 de julho é a data da ptwiki, do histórico do DTB e da festa municipal (Praça Cinco de Julho, Expo na semana de 5/7); o mesmo DTB, na formação administrativa, escreve 05-06-1818."
     },
     {
       "id": "dom-pedro-1822",
       "ano": 1822,
-      "data_exata": "15/08/1822 (reuniêo em Santa Cruz, início da viagem a Sêo Paulo)",
+      "data_exata": "15/08/1822 (reunião em Santa Cruz, início da viagem a São Paulo)",
       "titulo_curto_PT": "D. PEDRO PASSA POR AQUI",
-      "legenda": "A caminho de Sêo Paulo, onde proclamaria a Independência, D. Pedro pernoita em Itaguaí",
+      "legenda": "A caminho de São Paulo, onde proclamaria a Independência, D. Pedro pernoita em Itaguaí",
       "detalhe": "Antes, reuniu-se com José Bonifácio em Santa Cruz (15/08/1822). Na vila, parou para descansar e dar água aos cavalos, perto da Igreja Matriz.",
       "local": {"nome": "Centro de Itaguaí, perto da matriz (genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "comitiva a cavalo atravessa a vila rumo à serra; bandeira troca para Império logo depois",
@@ -255,7 +255,7 @@
         "https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/itaguai.pdf"
       ],
       "confianca": "media",
-      "obs": "A data 15/08 é da reuniêo em Santa Cruz (ptwiki Fazenda). A data exata do pernoite em Itaguaí nêo foi achada."
+      "obs": "A data 15/08 é da reunião em Santa Cruz (ptwiki Fazenda). A data exata do pernoite em Itaguaí não foi achada."
     },
     {
       "id": "mangaratiba-1831",
@@ -263,8 +263,8 @@
       "data_exata": "decreto de 31/10 ou 11/11/1831 (complementado em 26/03/1832; instalada 24/05/1833)",
       "titulo_curto_PT": "MANGARATIBA SE SEPARA",
       "legenda": "A freguesia de Mangaratiba vira vila e leva parte do território de Itaguaí",
-      "detalhe": "Mangaratiba foi formada com terras de Sêo Joêo Marcos, Angra dos Reis e Itaguaí. Na República foi extinta e recriada (1892), de novo com terras de Itaguaí.",
-      "local": {"nome": "Mangaratiba (sede)", "lat": -22.959722, "lon": -44.040556, "coord_fonte": "ptwiki Mangaratiba (seçêo Geografia: 22º57'35\" S, 44º02'26\" O)"},
+      "detalhe": "Mangaratiba foi formada com terras de São João Marcos, Angra dos Reis e Itaguaí. Na República foi extinta e recriada (1892), de novo com terras de Itaguaí.",
+      "local": {"nome": "Mangaratiba (sede)", "lat": -22.959722, "lon": -44.040556, "coord_fonte": "ptwiki Mangaratiba (seção Geografia: 22º57'35\" S, 44º02'26\" O)"},
       "recurso_visual": "o limite municipal recua do oeste; Mangaratiba ganha cor própria",
       "numero_impacto": "1831",
       "fontes": [
@@ -272,7 +272,7 @@
         "https://pt.wikipedia.org/wiki/Mangaratiba"
       ],
       "confianca": "alta",
-      "obs": "ptwiki Mangaratiba dá fundaçêo 11/11/1831. O ponto fica na borda oeste do bbox."
+      "obs": "ptwiki Mangaratiba dá fundação 11/11/1831. O ponto fica na borda oeste do bbox."
     },
     {
       "id": "fim-aldeia-1834",
@@ -280,22 +280,22 @@
       "data_exata": "1834 (aldeia declarada extinta)",
       "titulo_curto_PT": "O FIM DA ALDEIA DE ITINGA",
       "legenda": "Depois de anos de conflito por terra, a aldeia indígena é declarada extinta",
-      "detalhe": "Fazendeiros disputavam as terras da aldeia. Pesquisas recentes mostram que os indígenas continuaram na regiêo mesmo depois do fim oficial da aldeia.",
+      "detalhe": "Fazendeiros disputavam as terras da aldeia. Pesquisas recentes mostram que os indígenas continuaram na região mesmo depois do fim oficial da aldeia.",
       "local": {"nome": "Centro de Itaguaí (genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "pontos da aldeia se apagam, mas alguns continuam acesos nas matas em volta",
       "numero_impacto": "1834",
       "fontes": ["https://anpuh.org.br/uploads/anais-simposios/pdf/2024-05/1716454800_b1d22ce0d211035982fd291c9b620910.pdf"],
       "confianca": "media",
-      "obs": "Fonte: artigo ANPUH (2024) citando Ferreira (UFRRJ, 2016). O 'massacre dos Itingas' e José Pires Tavares (ptwiki) aparecem lá como a LENDA de Quiva e Laiá — nêo usar como fato."
+      "obs": "Fonte: artigo ANPUH (2024) citando Ferreira (UFRRJ, 2016). O 'massacre dos Itingas' e José Pires Tavares (ptwiki) aparecem lá como a LENDA de Quiva e Laiá — não usar como fato."
     },
     {
       "id": "quintino-1836",
       "ano": 1836,
       "data_exata": "04/12/1836",
       "titulo_curto_PT": "NASCE QUINTINO BOCAIÚVA",
-      "legenda": "Na vila nasce o jornalista que seria um dos líderes da Proclamaçêo da República",
+      "legenda": "Na vila nasce o jornalista que seria um dos líderes da Proclamação da República",
       "detalhe": "Quintino Bocaiúva foi o primeiro ministro das Relações Exteriores da República e depois senador. A casa onde nasceu aparece na monografia do IBGE.",
-      "local": {"nome": "Vila de Sêo Francisco Xavier de Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
+      "local": {"nome": "Vila de São Francisco Xavier de Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "retrato em domínio público + ponto na vila",
       "numero_impacto": "04/12/1836",
       "fontes": [
@@ -310,8 +310,8 @@
       "ano": 1850,
       "data_exata": "séc. XIX, até 1880 (auge agrícola)",
       "titulo_curto_PT": "CAFÉ, AÇÚCAR E FARINHA",
-      "legenda": "Com mêo de obra escravizada, Itaguaí exporta cereais, café, farinha, açúcar e aguardente",
-      "detalhe": "Ponto de passagem para Minas e Sêo Paulo, a vila viveu de agricultura e comércio até 1880. Em 1851 nasce a freguesia do Bananal, hoje Seropédica.",
+      "legenda": "Com mão de obra escravizada, Itaguaí exporta cereais, café, farinha, açúcar e aguardente",
+      "detalhe": "Ponto de passagem para Minas e São Paulo, a vila viveu de agricultura e comércio até 1880. Em 1851 nasce a freguesia do Bananal, hoje Seropédica.",
       "local": {"nome": "Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "campos verdes se espalham pela baixada; carros de boi indo à vila",
       "numero_impacto": "até 1880",
@@ -320,14 +320,14 @@
         "https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n509_itaguai_2ed.pdf"
       ],
       "confianca": "media",
-      "obs": "Ano 1850 é posiçêo (fonte: 'no século passado, até 1880'). Bananal: lei provincial nº 549 de 30/08/1851 (DTB)."
+      "obs": "Ano 1850 é posição (fonte: 'no século passado, até 1880'). Bananal: lei provincial nº 549 de 30/08/1851 (DTB)."
     },
     {
       "id": "abolicao-1888",
       "ano": 1888,
       "data_exata": "13/05/1888 (Lei Áurea)",
       "titulo_curto_PT": "ABOLIÇêO E DECADÊNCIA",
-      "legenda": "Com o fim da escravidêo, os libertos deixam as fazendas e as grandes lavouras somem",
+      "legenda": "Com o fim da escravidão, os libertos deixam as fazendas e as grandes lavouras somem",
       "detalhe": "Sem transporte e com a baixada insalubre (malária), a economia desabou. Itaguaí ganharia o apelido de 'Município Abandonado' até os anos 1950.",
       "local": {"nome": "Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "campos da baixada escurecem; vila para de crescer",
@@ -344,8 +344,8 @@
       "ano": 1892,
       "data_exata": "Decreto estadual nº 1-A, de 03/06/1892",
       "titulo_curto_PT": "A VILA VIRA CIDADE",
-      "legenda": "Já na República, Sêo Francisco Xavier de Itaguaí vira a cidade de Itaguaí",
-      "detalhe": "O mesmo decreto encurta o nome para só Itaguaí e cria o distrito de Ribeirêo das Lajes (depois Macacos e, em 1901, Paracambi).",
+      "legenda": "Já na República, São Francisco Xavier de Itaguaí vira a cidade de Itaguaí",
+      "detalhe": "O mesmo decreto encurta o nome para só Itaguaí e cria o distrito de Ribeirão das Lajes (depois Macacos e, em 1901, Paracambi).",
       "local": {"nome": "Centro de Itaguaí (genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "nome no HUD troca de S. F. XAVIER DE ITAGUAÍ para ITAGUAÍ",
       "numero_impacto": "03/06/1892",
@@ -356,11 +356,11 @@
     {
       "id": "trem-1910",
       "ano": 1910,
-      "data_exata": "14/11/1910 (inauguraçêo da estaçêo Itaguaí)",
+      "data_exata": "14/11/1910 (inauguração da estação Itaguaí)",
       "titulo_curto_PT": "CHEGA O TREM",
-      "legenda": "O Ramal de Mangaratiba da Central do Brasil chega a Itaguaí; Coroa Grande ganha estaçêo em 1911",
-      "detalhe": "A estaçêo de Itaguaí, no km 65,7, abriu em 14/11/1910; a de Coroa Grande em 17/11/1911. Hoje o ramal leva minério ao porto e a Mangaratiba.",
-      "local": {"nome": "Estaçêo Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map) — a estaçêo nêo tem coordenada em página wiki"},
+      "legenda": "O Ramal de Mangaratiba da Central do Brasil chega a Itaguaí; Coroa Grande ganha estação em 1911",
+      "detalhe": "A estação de Itaguaí, no km 65,7, abriu em 14/11/1910; a de Coroa Grande em 17/11/1911. Hoje o ramal leva minério ao porto e a Mangaratiba.",
+      "local": {"nome": "Estação Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map) — a estação não tem coordenada em página wiki"},
       "recurso_visual": "linha férrea se desenha de Santa Cruz pela costa até Coroa Grande; trem a vapor",
       "numero_impacto": "14/11/1910",
       "fontes": [
@@ -369,16 +369,16 @@
         "https://pt.wikipedia.org/wiki/Mangaratiba"
       ],
       "confianca": "media",
-      "obs": "Datas do site Estações Ferroviárias do Brasil (Ralph Giesbrecht) — fonte secundária, nêo oficial."
+      "obs": "Datas do site Estações Ferroviárias do Brasil (Ralph Giesbrecht) — fonte secundária, não oficial."
     },
     {
       "id": "rio-sp-1928",
       "ano": 1928,
-      "data_exata": "05/05/1928 (inauguraçêo da antiga Rio–Sêo Paulo, hoje BR-465)",
+      "data_exata": "05/05/1928 (inauguração da antiga Rio–São Paulo, hoje BR-465)",
       "titulo_curto_PT": "A ESTRADA RIO–SêO PAULO",
-      "legenda": "A rodovia Rio–Sêo Paulo corta o município e traz indústria e loteamentos",
-      "detalhe": "Passava pelo distrito de Seropédica, entêo parte de Itaguaí. Junto com o saneamento da baixada, ajudou o município a sair da decadência.",
-      "local": {"nome": "antiga Rio–Sêo Paulo, km 47 (campus da UFRRJ, Seropédica)", "lat": -22.7635417, "lon": -43.6886139, "coord_fonte": "ptwiki Universidade Federal Rural do Rio de Janeiro (Especial:Map)"},
+      "legenda": "A rodovia Rio–São Paulo corta o município e traz indústria e loteamentos",
+      "detalhe": "Passava pelo distrito de Seropédica, então parte de Itaguaí. Junto com o saneamento da baixada, ajudou o município a sair da decadência.",
+      "local": {"nome": "antiga Rio–São Paulo, km 47 (campus da UFRRJ, Seropédica)", "lat": -22.7635417, "lon": -43.6886139, "coord_fonte": "ptwiki Universidade Federal Rural do Rio de Janeiro (Especial:Map)"},
       "recurso_visual": "linha de estrada atravessa a baixada no norte do mapa",
       "numero_impacto": "05/05/1928",
       "fontes": [
@@ -386,7 +386,7 @@
         "https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n509_itaguai_2ed.pdf"
       ],
       "confianca": "media",
-      "obs": "Divergência: ptwiki BR-465 dá inauguraçêo 05/05/1928; ptwiki Seropédica diz 'Em 1938, foi aberta a estrada Rio-Sêo Paulo'. Usado 1928."
+      "obs": "Divergência: ptwiki BR-465 dá inauguração 05/05/1928; ptwiki Seropédica diz 'Em 1938, foi aberta a estrada Rio-São Paulo'. Usado 1928."
     },
     {
       "id": "japoneses-1938",
@@ -404,7 +404,7 @@
         "https://pt.wikipedia.org/wiki/Serop%C3%A9dica"
       ],
       "confianca": "media",
-      "obs": "ptwiki Itaguaí: japoneses 'em 1938'. A colônia de 1938 é a do Núcleo Colonial de Santa Cruz (36 famílias, segundo trabalho acadêmico citado em busca — nêo conferido). Ponto exato das hortas nêo achado."
+      "obs": "ptwiki Itaguaí: japoneses 'em 1938'. A colônia de 1938 é a do Núcleo Colonial de Santa Cruz (36 famílias, segundo trabalho acadêmico citado em busca — não conferido). Ponto exato das hortas não achado."
     },
     {
       "id": "paracambi-1960",
@@ -412,7 +412,7 @@
       "data_exata": "Lei estadual nº 4.426, de 08/08/1960 (instalado em 13/11/1960)",
       "titulo_curto_PT": "PARACAMBI SE EMANCIPA",
       "legenda": "O distrito de Paracambi deixa Itaguaí e vira município com terras de Vassouras",
-      "detalhe": "Era o antigo Ribeirêo das Lajes, no norte. Mesmo assim, entre 1960 e 1970 a populaçêo de Itaguaí cresceu 29,6%.",
+      "detalhe": "Era o antigo Ribeirão das Lajes, no norte. Mesmo assim, entre 1960 e 1970 a população de Itaguaí cresceu 29,6%.",
       "local": {"nome": "Itaguaí (centro — genérico; Paracambi fica fora do recorte do mapa)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "seta para o norte com o nome PARACAMBI saindo do quadro",
       "numero_impacto": "+29,6% (1960–70)",
@@ -431,7 +431,7 @@
       "titulo_curto_PT": "A FÁBRICA DE ZINCO DA INGÁ",
       "legenda": "Na Ilha da Madeira, a Ingá vira a primeira usina do Brasil de zinco eletrolítico",
       "detalhe": "Empregava a maioria dos trabalhadores locais. Em 1996 chegou a ter cerca de 30% do mercado brasileiro de zinco — e deixou montanhas de resíduos com cádmio.",
-      "local": {"nome": "Ilha da Madeira (aprox.: coordenada do Complexo Naval, na mesma ilha)", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map) — usada como aproximaçêo da Ilha da Madeira"},
+      "local": {"nome": "Ilha da Madeira (aprox.: coordenada do Complexo Naval, na mesma ilha)", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map) — usada como aproximação da Ilha da Madeira"},
       "recurso_visual": "chaminé na ilha; mancha cinza de resíduos cresce ao lado",
       "numero_impacto": "~30% do zinco",
       "fontes": [
@@ -447,7 +447,7 @@
       "data_exata": "1974 (Rodovia Rio–Santos, trecho da BR-101)",
       "titulo_curto_PT": "ABRE A RIO–SANTOS",
       "legenda": "A BR-101 liga Itaguaí ao litoral sul e vira o acesso principal do futuro porto",
-      "detalhe": "A estrada facilitou a ligaçêo com Mangaratiba, Angra e Paraty e, depois, com o porto de Sepetiba, que tem na BR-101 seu acesso principal.",
+      "detalhe": "A estrada facilitou a ligação com Mangaratiba, Angra e Paraty e, depois, com o porto de Sepetiba, que tem na BR-101 seu acesso principal.",
       "local": {"nome": "Itaguaí (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "linha da rodovia se desenha pela costa de Santa Cruz a Mangaratiba",
       "numero_impacto": "BR-101",
@@ -481,7 +481,7 @@
       "ano": 1982,
       "data_exata": "07/05/1982 (obras desde 1976)",
       "titulo_curto_PT": "O PORTO DE SEPETIBA",
-      "legenda": "Inaugurado o porto, para descarregar carvêo da CSN e alumina da Valesul",
+      "legenda": "Inaugurado o porto, para descarregar carvão da CSN e alumina da Valesul",
       "detalhe": "Dragagem e aterro hidráulico desde 1977. Em 2005 virou oficialmente Porto de Itaguaí. Em 2021 movimentou 51,7 milhões de toneladas, com 8 berços.",
       "local": {"nome": "Porto de Itaguaí", "lat": -22.93111, "lon": -43.83556, "coord_fonte": "ptwiki Porto de Itaguaí (Especial:Map)"},
       "recurso_visual": "cais e pátios aterrados avançam sobre a baía; navios graneleiros",
@@ -509,7 +509,7 @@
         "https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n509_itaguai_2ed.pdf"
       ],
       "confianca": "alta",
-      "obs": "Populaçêo 1970 por distrito: monografia IBGE nº 509. ptwiki Itaguaí diz 'em 1844 foi fundado o distrito de Seropédica' — nêo confere com o DTB (Bananal 1851 → Patioba 1924 → Seropédica 1926)."
+      "obs": "População 1970 por distrito: monografia IBGE nº 509. ptwiki Itaguaí diz 'em 1844 foi fundado o distrito de Seropédica' — não confere com o DTB (Bananal 1851 → Patioba 1924 → Seropédica 1926)."
     },
     {
       "id": "dique-inga-1996",
@@ -518,7 +518,7 @@
       "titulo_curto_PT": "VENENO NA BAÍA",
       "legenda": "Chuvas rompem o dique da Ingá e metais pesados vazam na Baía de Sepetiba",
       "detalhe": "Mariscos tinham zinco e cádmio até 60 vezes acima do limite. A Ingá faliu em 1998 e deixou um passivo ambiental de R$ 20 milhões na Ilha da Madeira.",
-      "local": {"nome": "Ilha da Madeira (aprox.: coordenada do Complexo Naval)", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map) — aproximaçêo"},
+      "local": {"nome": "Ilha da Madeira (aprox.: coordenada do Complexo Naval)", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map) — aproximação"},
       "recurso_visual": "mancha escura se espalha na água a partir da ilha",
       "numero_impacto": "60× o limite",
       "fontes": [
@@ -601,8 +601,8 @@
       "ano": 1812,
       "data_exata": "1812",
       "titulo_curto_PT": "CHINESES PLANTAM CHÁ",
-      "legenda": "D. Joêo autoriza 400 chineses; parte vai plantar chá no Morro do Chá, em Santa Cruz",
-      "detalhe": "A plantaçêo experimental durou quase um século, mas o chá brasileiro saiu amargo e de pouco valor, ao contrário do café.",
+      "legenda": "D. João autoriza 400 chineses; parte vai plantar chá no Morro do Chá, em Santa Cruz",
+      "detalhe": "A plantação experimental durou quase um século, mas o chá brasileiro saiu amargo e de pouco valor, ao contrário do café.",
       "local": {"nome": "Fazenda de Santa Cruz (sede)", "lat": -22.91667, "lon": -43.68333, "coord_fonte": "ptwiki Fazenda Imperial de Santa Cruz (Especial:Map)"},
       "recurso_visual": "fileiras de chá no morro",
       "numero_impacto": "400 chineses",
@@ -636,15 +636,15 @@
       "numero_impacto": "1877",
       "fontes": ["https://biblioteca.ibge.gov.br/visualizacao/periodicos/113/col_mono_n509_itaguai_2ed.pdf"],
       "confianca": "alta",
-      "obs": "Monografia de 1971; situaçêo atual nêo conferida."
+      "obs": "Monografia de 1971; situação atual não conferida."
     },
     {
       "id": "rural-1948",
       "ano": 1948,
       "data_exata": "1948 (Escola Nacional de Agronomia ocupa o campus definitivo)",
       "titulo_curto_PT": "A RURAL EM SEROPÉDICA",
-      "legenda": "A futura UFRRJ muda para o km 47 da Rio–Sêo Paulo, entêo município de Itaguaí",
-      "detalhe": "As terras eram da antiga Fazenda Imperial de Santa Cruz. A obra começou em 1938 e puxou a ocupaçêo urbana de Seropédica.",
+      "legenda": "A futura UFRRJ muda para o km 47 da Rio–São Paulo, então município de Itaguaí",
+      "detalhe": "As terras eram da antiga Fazenda Imperial de Santa Cruz. A obra começou em 1938 e puxou a ocupação urbana de Seropédica.",
       "local": {"nome": "UFRRJ, Seropédica", "lat": -22.7635417, "lon": -43.6886139, "coord_fonte": "ptwiki Universidade Federal Rural do Rio de Janeiro (Especial:Map)"},
       "recurso_visual": "prédios em estilo colonial no meio do campo",
       "numero_impacto": "1948",
@@ -660,9 +660,9 @@
       "ano": 1980,
       "data_exata": "criada em 14/03/1980; instalada em 22/06/1980",
       "titulo_curto_PT": "A DIOCESE DE ITAGUAÍ",
-      "legenda": "A matriz de Sêo Francisco Xavier vira catedral de uma nova diocese",
+      "legenda": "A matriz de São Francisco Xavier vira catedral de uma nova diocese",
       "detalhe": "Desmembrada das dioceses de Barra do Piraí–Volta Redonda e Nova Iguaçu. Primeiro bispo: Vital Wilderink.",
-      "local": {"nome": "Catedral de Sêo Francisco Xavier (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
+      "local": {"nome": "Catedral de São Francisco Xavier (centro — genérico)", "lat": -22.85194, "lon": -43.775, "coord_fonte": "ptwiki Itaguaí (Especial:Map)"},
       "recurso_visual": "igreja do centro brilha",
       "numero_impacto": "1980",
       "fontes": ["https://pt.wikipedia.org/wiki/Diocese_de_Itagua%C3%AD"],
@@ -675,9 +675,9 @@
       "data_exata": "01/03/2013",
       "titulo_curto_PT": "A FÁBRICA DOS CASCOS",
       "legenda": "Inaugurada a UFEM, onde se montam as seções dos submarinos",
-      "detalhe": "As seções sêo forjadas na Nuclep, preenchidas na UFEM e unidas no estaleiro (prédio principal inaugurado em 12/12/2014).",
+      "detalhe": "As seções são forjadas na Nuclep, preenchidas na UFEM e unidas no estaleiro (prédio principal inaugurado em 12/12/2014).",
       "local": {"nome": "Complexo Naval de Itaguaí", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map)"},
-      "recurso_visual": "galpêo",
+      "recurso_visual": "galpão",
       "numero_impacto": "01/03/2013",
       "fontes": ["https://pt.wikipedia.org/wiki/Complexo_Naval_de_Itagua%C3%AD"],
       "confianca": "alta",
@@ -703,7 +703,7 @@
       "data_exata": "17/07/2020 (base); 12/07/2021 (Comando da Força de Submarinos transferido)",
       "titulo_curto_PT": "BASE DE SUBMARINOS",
       "legenda": "Inaugurada a Base de Submarinos da Ilha da Madeira; o comando da força vem para cá em 2021",
-      "detalhe": "Em abril de 2024 o estaleiro e base estavam com 77% da obra; a conclusêo foi adiada para 2031.",
+      "detalhe": "Em abril de 2024 o estaleiro e base estavam com 77% da obra; a conclusão foi adiada para 2031.",
       "local": {"nome": "Complexo Naval de Itaguaí", "lat": -22.929454, "lon": -43.846863, "coord_fonte": "ptwiki Complexo Naval de Itaguaí (Especial:Map)"},
       "recurso_visual": "submarinos atracados",
       "numero_impacto": "17/07/2020",

@@ -61,7 +61,7 @@ p = mi.traverse(terreno)
 p["vertex_positions"] = V.ravel(); p["faces"] = F.ravel(); p["vertex_texcoords"] = UV.ravel(); p.update()
 terreno.recompute_vertex_normals()
 
-# ---------- prédios: contornos reais (pred_pos/pred_ini), teto = chêo; paredes + telhado (earcut) ----------
+# ---------- prédios: contornos reais (pred_pos/pred_ini), teto = chão; paredes + telhado (earcut) ----------
 POS = np.fromfile(ASSETS / "pred_pos.f32", np.float32).reshape(-1, 3).astype(np.float64)
 INI = np.fromfile(ASSETS / "pred_ini.u32", np.uint32).astype(np.int64)
 ALT = np.fromfile(ASSETS / "pred_alt.f32", np.float32)
@@ -83,7 +83,7 @@ dono = np.repeat(np.arange(n), np.diff(INI))                    # prédio de cad
 prox = np.arange(nv) + 1; prox[INI[1:] - 1] = INI[:-1]          # vértice seguinte no mesmo anel
 base = np.arange(nv); topo = base + nv                           # anéis: 0..nv-1 base, nv..2nv-1 topo
 PAR = np.concatenate([np.stack([base, prox, prox + nv], 1), np.stack([base, prox + nv, topo], 1)])
-# telhado com a orientaçêo para cima (earcut devolve a ordem do anel; corrigir pela normal)
+# telhado com a orientação para cima (earcut devolve a ordem do anel; corrigir pela normal)
 q = M(POS[:, 0], POS[:, 1], 0)
 nrm = np.cross(q[TRI[:, 1]] - q[TRI[:, 0]], q[TRI[:, 2]] - q[TRI[:, 0]])[:, 1]
 TRI = np.where((nrm < 0)[:, None], TRI[:, [0, 2, 1]], TRI)
@@ -91,7 +91,7 @@ TRI = np.where((nrm < 0)[:, None], TRI[:, [0, 2, 1]], TRI)
 ar = np.zeros(n); np.add.at(ar, dono, P2[:, 0] * P2[prox, 1] - P2[prox, 0] * P2[:, 1])
 inv = (ar[dono] < 0)
 PAR[:nv][inv] = PAR[:nv][inv][:, [0, 2, 1]]; PAR[nv:][inv] = PAR[nv:][inv][:, [0, 2, 1]]
-# sem triângulos degenerados (vértices repetidos no contorno): eles dêo NaN no render (pontos pretos)
+# sem triângulos degenerados (vértices repetidos no contorno): eles dão NaN no render (pontos pretos)
 lado = np.hypot(*(P2[prox] - P2).T) > 0.05
 u_, v_ = P2[TRI[:, 1]] - P2[TRI[:, 0]], P2[TRI[:, 2]] - P2[TRI[:, 0]]
 area = np.abs(u_[:, 0] * v_[:, 1] - u_[:, 1] * v_[:, 0]) > 0.01
@@ -119,7 +119,7 @@ def alturas(ano, teto):
     vivo = (ANO <= ano)[dono]
     pos = np.empty((2 * nv, 3), np.float32)
     pos[:nv] = XY; pos[nv:] = XY
-    pos[:nv, 1] = np.where(vivo, ZB - 3, -5000)                  # base um pouco enterrada; quem nêo nasceu fica no fundo
+    pos[:nv, 1] = np.where(vivo, ZB - 3, -5000)                  # base um pouco enterrada; quem não nasceu fica no fundo
     pos[nv:, 1] = np.where(vivo, ZB + np.maximum(h[dono], 0.3), -5000)
     return pos
 

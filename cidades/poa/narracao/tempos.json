@@ -14,20 +14,20 @@
  "cerco": {
   "dur": 10.393,
   "wav": "/home/nmaldaner/projetos/output/historia-poa/narracao/build/cerco.wav",
-  "texto": "Na Revoluçêo Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até mil oitocentos e quarenta, e ganha o título de Leal e Valerosa.",
-  "ouvido": "Na Revoluçêo Farroupilha, Porto Alegre fica com o Império, resiste a três cercos até 1840 e ganha o título de Leal e Valerosa."
+  "texto": "Na Revolução Farroupilha, Porto Alegre fica com o Império. Resiste a três cercos, até mil oitocentos e quarenta, e ganha o título de Leal e Valerosa.",
+  "ouvido": "Na Revolução Farroupilha, Porto Alegre fica com o Império, resiste a três cercos até 1840 e ganha o título de Leal e Valerosa."
  },
  "cresce": {
   "dur": 6.642,
   "wav": "/home/nmaldaner/projetos/output/historia-poa/narracao/build/cresce.wav",
-  "texto": "Chegam o trem, o bonde, as fábricas. Em mil novecentos e quarenta, já sêo duzentos e setenta e dois mil moradores.",
-  "ouvido": "Chegam o trem, o bonde, as fábricas. Em 1940, já sêo 272 mil moradores."
+  "texto": "Chegam o trem, o bonde, as fábricas. Em mil novecentos e quarenta, já são duzentos e setenta e dois mil moradores.",
+  "ouvido": "Chegam o trem, o bonde, as fábricas. Em 1940, já são 272 mil moradores."
  },
  "cheia1941": {
   "dur": 8.847,
   "wav": "/home/nmaldaner/projetos/output/historia-poa/narracao/build/cheia1941.wav",
-  "texto": "Entêo, em maio de mil novecentos e quarenta e um, o Guaíba sobe até quatro metros e setenta e seis. Setenta mil pessoas perdem a casa.",
-  "ouvido": "Entêo, em maio de 1941, o Guaíba sobe até 4 ,76 metros. 70 mil pessoas perdem a casa."
+  "texto": "Então, em maio de mil novecentos e quarenta e um, o Guaíba sobe até quatro metros e setenta e seis. Setenta mil pessoas perdem a casa.",
+  "ouvido": "Então, em maio de 1941, o Guaíba sobe até 4 ,76 metros. 70 mil pessoas perdem a casa."
  },
  "muro": {
   "dur": 7.179,
@@ -38,8 +38,8 @@
  "pico": {
   "dur": 4.49,
   "wav": "/home/nmaldaner/projetos/output/historia-poa/narracao/build/pico.wav",
-  "texto": "Em dois mil e dez, Porto Alegre passa de um milhêo e quatrocentos mil moradores.",
-  "ouvido": "Em 2010, Porto Alegre passa de 1 milhêo e 400 mil moradores."
+  "texto": "Em dois mil e dez, Porto Alegre passa de um milhão e quatrocentos mil moradores.",
+  "ouvido": "Em 2010, Porto Alegre passa de 1 milhão e 400 mil moradores."
  },
  "cheia2024": {
   "dur": 12.913,
@@ -50,7 +50,7 @@
  "fecho": {
   "dur": 6.237,
   "wav": "/home/nmaldaner/projetos/output/historia-poa/narracao/build/fecho.wav",
-  "texto": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que nêo desiste.",
-  "ouvido": "Essa é Porto Alegre. 250 anos, duas cheias e uma cidade que nêo desiste."
+  "texto": "Essa é Porto Alegre. Duzentos e cinquenta anos, duas cheias, e uma cidade que não desiste.",
+  "ouvido": "Essa é Porto Alegre. 250 anos, duas cheias e uma cidade que não desiste."
  }
 }

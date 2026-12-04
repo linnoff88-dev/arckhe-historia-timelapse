@@ -1,8 +1,8 @@
 """Ano de "nascimento" de cada prédio → motor/assets/pred_ano.f32
 
-Ordem espacial: ano de ocupaçêo do bairro (pesquisa) + distância dentro do bairro ao ponto mais antigo.
-Depois a ordem é remapeada na curva de populaçêo, para que a mancha cresça no mesmo ritmo do contador.
-Sem dados/pesquisa/bairros_epocas.json usa só a distância ao centro antigo (versêo provisória).
+Ordem espacial: ano de ocupação do bairro (pesquisa) + distância dentro do bairro ao ponto mais antigo.
+Depois a ordem é remapeada na curva de população, para que a mancha cresça no mesmo ritmo do contador.
+Sem dados/pesquisa/bairros_epocas.json usa só a distância ao centro antigo (versão provisória).
 Uso: .venv/bin/python -I scripts/modelo_anos.py
 """
 import json
@@ -53,7 +53,7 @@ def main():
         for lei, nomes_lei in bj.get("bairros_so_com_lei", {}).items():
             if lei.startswith("_"):
                 continue
-            for nm in nomes_lei:  # lei = limite superior; ocupaçêo ~15 anos antes
+            for nm in nomes_lei:  # lei = limite superior; ocupação ~15 anos antes
                 tab.setdefault(norm(nm), float(lei[:4]) - 15)
         base = np.array([tab.get(norm(nomes[b]), np.nan) if b >= 0 else np.nan for b in bairro])
         sem = sorted({str(nomes[b]) for b in bairro[muni & np.isnan(base)] if b >= 0})
@@ -76,12 +76,12 @@ def main():
         fonte = "distancia"
     anos, pop = curva_pop()
     ano = np.full(len(d), 2030.0, np.float32)
-    # município: rank → fraçêo da populaçêo final → ano
+    # município: rank → fração da população final → ano
     idx = np.where(muni)[0]
     ordem = idx[np.argsort(score[idx])]
     frac = (np.arange(len(ordem)) + 1) / len(ordem)
     ano[ordem] = np.interp(frac * pop[-1], pop, anos)
-    # vizinhos (fora do município): crescem entre config "vizinhos_anos" (padrêo 1930–2020) pela distância ao centro antigo
+    # vizinhos (fora do município): crescem entre config "vizinhos_anos" (padrão 1930–2020) pela distância ao centro antigo
     fora = np.where(~muni)[0]
     ordf = fora[np.argsort(d[fora] + rng.normal(0, 1.5, len(fora)))]
     V0, V1 = CFG.get("vizinhos_anos", [1930, 2020])

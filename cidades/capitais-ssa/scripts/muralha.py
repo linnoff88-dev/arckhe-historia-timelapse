@@ -1,5 +1,5 @@
-"""Salvador: a linha da muralha de taipa de 1549 (Portas de Sêo Bento → Praça Tomé de Sousa → Portas do Carmo), traçado APROXIMADO
-de dados/pesquisa/predios.json (muralha-1549.tracado_aproximado) → linha 'muralha' em assets/efeitos.json, com z do chêo.
+"""Salvador: a linha da muralha de taipa de 1549 (Portas de São Bento → Praça Tomé de Sousa → Portas do Carmo), traçado APROXIMADO
+de dados/pesquisa/predios.json (muralha-1549.tracado_aproximado) → linha 'muralha' em assets/efeitos.json, com z do chão.
 Uso: CIDADE=capitais-ssa .venv/bin/python -I cidades/capitais-ssa/scripts/muralha.py (depois do prep_efeitos.py)"""
 import json, os, sys
 import numpy as np
@@ -12,7 +12,7 @@ def z(lon, lat):
 P = json.load(open(f"{PESQ}/predios.json")); P = P["predios"] if isinstance(P, dict) else P
 mur = [p for p in P if p["id"] == "muralha-1549"][0]["tracado_aproximado"]["pontos"]   # [lat, lon]
 pts = []
-for (la0, lo0), (la1, lo1) in zip(mur, mur[1:]):           # densifica para o traço acompanhar o chêo
+for (la0, lo0), (la1, lo1) in zip(mur, mur[1:]):           # densifica para o traço acompanhar o chão
     for k in range(12):
         la, lo = la0 + (la1 - la0) * k / 12, lo0 + (lo1 - lo0) * k / 12; pts.append([lo, la, z(lo, la)])
 pts.append([mur[-1][1], mur[-1][0], z(mur[-1][1], mur[-1][0])])

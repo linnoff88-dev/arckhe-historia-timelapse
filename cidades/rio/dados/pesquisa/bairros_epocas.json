@@ -1,26 +1,26 @@
 {
  "_meta": {
   "gerado_em": "2026-10-22",
-  "o_que_e": "Ano aproximado em que cada bairro do município do Rio passa a ter OCUPAÇêO URBANA (para acender a mancha no timelapse). 139 dos 165 bairros têm data com fonte; os 26 restantes estêo em 'bairros_sem_dado' e o motor (scripts/modelo_anos.py) preenche pela distância ao centro antigo — nêo inventar datas.",
-  "regra_de_escolha": "O motor ordena os prédios pelo ano do bairro e depois reparte a curva de populaçêo por essa ordem — quem tem ano antigo 'gasta' a populaçêo dos primeiros séculos. Por isso o ano é o da ocupaçêo URBANA (estaçêo de trem, bonde, túnel, loteamento, conjunto), e nêo a sesmaria/engenho colonial de um bairro que era rural: a data colonial vai em 'ano_colonial' (o motor ignora). Exceções deliberadas: Centro (1567), Saúde/Lapa/Catumbi/Cidade Nova (núcleo colonial e joanino), Sêo Cristóvêo (1810, Quinta), Santa Cruz (1808, fazenda real), Paquetá, Pedra de Guaratiba, Freguesia (Ilha) e Freguesia/Jacarepaguá (núcleos de freguesia).",
-  "nomes_osm": "O campo 'bairro' usa exatamente o nome dos polígonos de cidades/rio/dados/brutos/bairros.geojson (campo 'nome') que caem >50% dentro de municipio.geojson — 165 polígonos, conferido em 22/10/2026 (o geojson também traz bairros de Niterói, Nova Iguaçu, Itaguaí etc., e repete nomes como 'Centro'). Lugares que NêO sêo polígono entram só como texto na evidência do bairro que os contém: Morro da Providência (Gamboa), Morro do Castelo (Centro), 'Leopoldina' (regiêo, nêo bairro), Engenho Velho (Tijuca).",
-  "coordenadas": "lat/lon = representative_point do polígono OSM (shapely). O motor nêo usa lat/lon deste arquivo (casa só pelo nome).",
-  "ajuste_linear": "Para o Rio a regressêo ano × distância do motor é fraca: Santa Cruz (~56 km) e Campo Grande (~40 km) sêo longe mas antigos (fazenda real 1808; estaçêo 1878) e a Barra (~23 km) é perto mas de 1969. Por isso as datas explícitas desses bairros importam.",
+  "o_que_e": "Ano aproximado em que cada bairro do município do Rio passa a ter OCUPAÇêO URBANA (para acender a mancha no timelapse). 139 dos 165 bairros têm data com fonte; os 26 restantes estão em 'bairros_sem_dado' e o motor (scripts/modelo_anos.py) preenche pela distância ao centro antigo — não inventar datas.",
+  "regra_de_escolha": "O motor ordena os prédios pelo ano do bairro e depois reparte a curva de população por essa ordem — quem tem ano antigo 'gasta' a população dos primeiros séculos. Por isso o ano é o da ocupação URBANA (estação de trem, bonde, túnel, loteamento, conjunto), e não a sesmaria/engenho colonial de um bairro que era rural: a data colonial vai em 'ano_colonial' (o motor ignora). Exceções deliberadas: Centro (1567), Saúde/Lapa/Catumbi/Cidade Nova (núcleo colonial e joanino), São Cristóvão (1810, Quinta), Santa Cruz (1808, fazenda real), Paquetá, Pedra de Guaratiba, Freguesia (Ilha) e Freguesia/Jacarepaguá (núcleos de freguesia).",
+  "nomes_osm": "O campo 'bairro' usa exatamente o nome dos polígonos de cidades/rio/dados/brutos/bairros.geojson (campo 'nome') que caem >50% dentro de municipio.geojson — 165 polígonos, conferido em 22/10/2026 (o geojson também traz bairros de Niterói, Nova Iguaçu, Itaguaí etc., e repete nomes como 'Centro'). Lugares que NêO são polígono entram só como texto na evidência do bairro que os contém: Morro da Providência (Gamboa), Morro do Castelo (Centro), 'Leopoldina' (região, não bairro), Engenho Velho (Tijuca).",
+  "coordenadas": "lat/lon = representative_point do polígono OSM (shapely). O motor não usa lat/lon deste arquivo (casa só pelo nome).",
+  "ajuste_linear": "Para o Rio a regressão ano × distância do motor é fraca: Santa Cruz (~56 km) e Campo Grande (~40 km) são longe mas antigos (fazenda real 1808; estação 1878) e a Barra (~23 km) é perto mas de 1969. Por isso as datas explícitas desses bairros importam.",
   "criterios": {
    "assentamento": "núcleo de povoamento documentado (ou 'ocupado a partir de' na fonte)",
-   "equipamento": "estaçêo, bonde, túnel, estrada, fábrica, conjunto ou palácio que ancorou a ocupaçêo",
+   "equipamento": "estação, bonde, túnel, estrada, fábrica, conjunto ou palácio que ancorou a ocupação",
    "loteamento": "loteamento/arruamento/plano urbanístico datado",
-   "limite_superior": "a fonte só prova que o lugar já existia naquele ano (ocupaçêo começou antes)"
+   "limite_superior": "a fonte só prova que o lugar já existia naquele ano (ocupação começou antes)"
   },
-  "fonte_padrao": "Wikipédia em português, página de cada bairro (HTML lido em 22/10/2026, URL em 'fonte'); Ralph M. Giesbrecht, Estações Ferroviárias do Brasil (https://www.estacoesferroviarias.com.br/ — índices da Linha do Centro, Linha Auxiliar, E. F. Rio d'Ouro e Leopoldina Linha do Norte); L. C. Soares, 'Prostitution in Nineteenth-Century Rio de Janeiro', ILAS/Univ. of London (expansêo urbana depois de 1808). Datas oficiais de criaçêo dos bairros (decreto nº 3.158 de 23/07/1981, decreto nº 5.280 de 23/08/1985, leis de 1993) NêO foram usadas como ocupaçêo.",
-  "divergencias": "ver RESUMO-POP.md (seçêo Bairros)"
+  "fonte_padrao": "Wikipédia em português, página de cada bairro (HTML lido em 22/10/2026, URL em 'fonte'); Ralph M. Giesbrecht, Estações Ferroviárias do Brasil (https://www.estacoesferroviarias.com.br/ — índices da Linha do Centro, Linha Auxiliar, E. F. Rio d'Ouro e Leopoldina Linha do Norte); L. C. Soares, 'Prostitution in Nineteenth-Century Rio de Janeiro', ILAS/Univ. of London (expansão urbana depois de 1808). Datas oficiais de criação dos bairros (decreto nº 3.158 de 23/07/1981, decreto nº 5.280 de 23/08/1985, leis de 1993) NêO foram usadas como ocupação.",
+  "divergencias": "ver RESUMO-POP.md (seção Bairros)"
  },
  "bairros": [
   {
    "bairro": "Centro",
    "ano_aprox_ocupacao": 1567,
    "criterio": "assentamento",
-   "evidencia": "em 1567 os portugueses que fundaram a cidade dois anos antes no Morro Cara de Cêo se transferem para o Morro do Castelo (berço da cidade); freguesia de Sêo Sebastiêo criada em 1569, Candelária em 1621/1634",
+   "evidencia": "em 1567 os portugueses que fundaram a cidade dois anos antes no Morro Cara de Cão se transferem para o Morro do Castelo (berço da cidade); freguesia de São Sebastião criada em 1569, Candelária em 1621/1634",
    "fonte": "https://pt.wikipedia.org/wiki/Centro_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9054,
    "lon": -43.1798,
@@ -54,7 +54,7 @@
    "bairro": "Jacarepaguá",
    "ano_aprox_ocupacao": 1661,
    "criterio": "limite_superior",
-   "evidencia": "freguesia de Jacarepaguá de 1661 (ptwiki Freguesia); aterro de pântanos e divisêo em chácaras do fim do séc. XIX até os anos 1960",
+   "evidencia": "freguesia de Jacarepaguá de 1661 (ptwiki Freguesia); aterro de pântanos e divisão em chácaras do fim do séc. XIX até os anos 1960",
    "fonte": "https://pt.wikipedia.org/wiki/Freguesia_(Jacarepagu%C3%A1)",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Jacarepagu%C3%A1_%28bairro_do_Rio_de_Janeiro%29"
@@ -68,7 +68,7 @@
    "bairro": "Paquetá",
    "ano_aprox_ocupacao": 1697,
    "criterio": "limite_superior",
-   "evidencia": "capela de Sêo Roque construída em 1697; ilha dividida em duas sesmarias em 1565",
+   "evidencia": "capela de São Roque construída em 1697; ilha dividida em duas sesmarias em 1565",
    "fonte": "https://pt.wikipedia.org/wiki/Paquet%C3%A1_%28bairro_do_Rio_de_Janeiro%29",
    "ano_colonial": 1565,
    "lat": -22.7561,
@@ -102,7 +102,7 @@
    "bairro": "Saúde",
    "ano_aprox_ocupacao": 1774,
    "criterio": "equipamento",
-   "evidencia": "a partir de 1774 a regiêo do Cais do Valongo vira o ponto de desembarque de africanos escravizados (antes era a Praça XV); Fortaleza da Conceiçêo construída em 1713 no alto do morro",
+   "evidencia": "a partir de 1774 a região do Cais do Valongo vira o ponto de desembarque de africanos escravizados (antes era a Praça XV); Fortaleza da Conceição construída em 1713 no alto do morro",
    "fonte": "https://pt.wikipedia.org/wiki/Sa%C3%BAde_%28bairro_do_Rio_de_Janeiro%29",
    "ano_colonial": 1713,
    "lat": -22.8971,
@@ -128,7 +128,7 @@
    "bairro": "Catete",
    "ano_aprox_ocupacao": 1808,
    "criterio": "assentamento",
-   "evidencia": "mesma expansêo pós-1808 para o sul (Soares); Rugendas pinta a rua do Catete em 1835; Palácio do Catete sede do governo em 1897",
+   "evidencia": "mesma expansão pós-1808 para o sul (Soares); Rugendas pinta a rua do Catete em 1835; Palácio do Catete sede do governo em 1897",
    "fonte": "https://sas-space.sas.ac.uk/3384/1/B55_-_Prostitution_in_Nineteenth-Century_Rio_de_Janeiro.pdf",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Catete_%28bairro_do_Rio_de_Janeiro%29"
@@ -142,7 +142,7 @@
    "bairro": "Cosme Velho",
    "ano_aprox_ocupacao": 1808,
    "criterio": "assentamento",
-   "evidencia": "parte alta do vale de Laranjeiras, mesma expansêo pós-1808 (Soares); sesmarias às margens do rio Carioca desde 1567 (ptwiki Cosme Velho)",
+   "evidencia": "parte alta do vale de Laranjeiras, mesma expansão pós-1808 (Soares); sesmarias às margens do rio Carioca desde 1567 (ptwiki Cosme Velho)",
    "fonte": "https://sas-space.sas.ac.uk/3384/1/B55_-_Prostitution_in_Nineteenth-Century_Rio_de_Janeiro.pdf",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Cosme_Velho_%28bairro_do_Rio_de_Janeiro%29"
@@ -172,7 +172,7 @@
    "bairro": "Glória",
    "ano_aprox_ocupacao": 1808,
    "criterio": "assentamento",
-   "evidencia": "depois da chegada da Corte (1808) a área urbana se estende às praias antes desocupadas (Flamengo, Botafogo) e ao vale de Laranjeiras; no fim dos anos 1830 a cidade ia de Sêo Cristóvêo a Botafogo. Ano = 1808, início da expansêo citada (aproximado)",
+   "evidencia": "depois da chegada da Corte (1808) a área urbana se estende às praias antes desocupadas (Flamengo, Botafogo) e ao vale de Laranjeiras; no fim dos anos 1830 a cidade ia de São Cristóvão a Botafogo. Ano = 1808, início da expansão citada (aproximado)",
    "fonte": "https://sas-space.sas.ac.uk/3384/1/B55_-_Prostitution_in_Nineteenth-Century_Rio_de_Janeiro.pdf",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Gl%C3%B3ria_%28bairro_do_Rio_de_Janeiro%29"
@@ -186,7 +186,7 @@
    "bairro": "Jardim Botânico",
    "ano_aprox_ocupacao": 1808,
    "criterio": "equipamento",
-   "evidencia": "Jardim Botânico (Real Horto) criado por decreto de dom Joêo de 13/06/1808 (primeira palmeira-imperial plantada em 1809) junto ao antigo Engenho de N. S. da Conceiçêo da Lagoa (1575)",
+   "evidencia": "Jardim Botânico (Real Horto) criado por decreto de dom João de 13/06/1808 (primeira palmeira-imperial plantada em 1809) junto ao antigo Engenho de N. S. da Conceição da Lagoa (1575)",
    "fonte": "https://pt.wikipedia.org/wiki/Jardim_Bot%C3%A2nico_do_Rio_de_Janeiro",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Jardim_Bot%C3%A2nico_%28bairro_do_Rio_de_Janeiro%29"
@@ -201,7 +201,7 @@
    "bairro": "Laranjeiras",
    "ano_aprox_ocupacao": 1808,
    "criterio": "assentamento",
-   "evidencia": "Soares cita o 'vale de Laranjeiras' na expansêo pós-1808; as terras foram divididas em sesmarias a partir de 1567 (ptwiki)",
+   "evidencia": "Soares cita o 'vale de Laranjeiras' na expansão pós-1808; as terras foram divididas em sesmarias a partir de 1567 (ptwiki)",
    "fonte": "https://sas-space.sas.ac.uk/3384/1/B55_-_Prostitution_in_Nineteenth-Century_Rio_de_Janeiro.pdf",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Laranjeiras_%28bairro_do_Rio_de_Janeiro%29"
@@ -216,7 +216,7 @@
    "bairro": "Santa Cruz",
    "ano_aprox_ocupacao": 1808,
    "criterio": "equipamento",
-   "evidencia": "a Fazenda de Santa Cruz (dos jesuítas até 1759, depois da Coroa) vira residência de veraneio da Família Real a partir de 1808; estaçêo Santa Cruz em 02/12/1878. Jesuítas na fazenda desde o séc. XVI (ptwiki: 'criado em 30/12/1567, extra-oficial')",
+   "evidencia": "a Fazenda de Santa Cruz (dos jesuítas até 1759, depois da Coroa) vira residência de veraneio da Família Real a partir de 1808; estação Santa Cruz em 02/12/1878. Jesuítas na fazenda desde o séc. XVI (ptwiki: 'criado em 30/12/1567, extra-oficial')",
    "fonte": "https://pt.wikipedia.org/wiki/Santa_Cruz_%28bairro_do_Rio_de_Janeiro%29",
    "ano_colonial": 1567,
    "lat": -22.9165,
@@ -240,10 +240,10 @@
    "confianca": "baixa"
   },
   {
-   "bairro": "Sêo Cristóvêo",
+   "bairro": "São Cristóvão",
    "ano_aprox_ocupacao": 1810,
    "criterio": "equipamento",
-   "evidencia": "a partir de 1810 o príncipe-regente dom Joêo adota o Paço da Quinta da Boa Vista como residência oficial; igreja de Sêo Cristóvêo (1627) marca o povoamento português; estaçêo de 1858",
+   "evidencia": "a partir de 1810 o príncipe-regente dom João adota o Paço da Quinta da Boa Vista como residência oficial; igreja de São Cristóvão (1627) marca o povoamento português; estação de 1858",
    "fonte": "https://pt.wikipedia.org/wiki/S%C3%A3o_Crist%C3%B3v%C3%A3o_%28bairro_do_Rio_de_Janeiro%29",
    "ano_colonial": 1627,
    "lat": -22.8984,
@@ -266,7 +266,7 @@
    "bairro": "Botafogo",
    "ano_aprox_ocupacao": 1816,
    "criterio": "limite_superior",
-   "evidencia": "Taunay pinta a enseada de Botafogo com casas na praia em 1816 (imagem e03); Soares cita Botafogo na expansêo pós-1808; sesmaria de Antônio Francisco Velho vendida em 1590 a Joêo Pereira de Souza Botafogo",
+   "evidencia": "Taunay pinta a enseada de Botafogo com casas na praia em 1816 (imagem e03); Soares cita Botafogo na expansão pós-1808; sesmaria de Antônio Francisco Velho vendida em 1590 a João Pereira de Souza Botafogo",
    "fonte": "https://commons.wikimedia.org/wiki/File:Nicolas-Antoine_Taunay_-_Vista_da_enseada_de_Botafogo,_1816.jpg",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Botafogo_%28bairro_do_Rio_de_Janeiro%29"
@@ -292,7 +292,7 @@
    "bairro": "Humaitá",
    "ano_aprox_ocupacao": 1825,
    "criterio": "assentamento",
-   "evidencia": "em 1825 Joaquim Marques Batista de Leêo compra a fazenda da olaria e mais tarde a loteia; capela de Sêo Clemente em 1657",
+   "evidencia": "em 1825 Joaquim Marques Batista de Leão compra a fazenda da olaria e mais tarde a loteia; capela de São Clemente em 1657",
    "fonte": "https://pt.wikipedia.org/wiki/Humait%C3%A1_%28bairro_do_Rio_de_Janeiro%29",
    "ano_colonial": 1657,
    "lat": -22.9557,
@@ -304,7 +304,7 @@
    "bairro": "Caju",
    "ano_aprox_ocupacao": 1830,
    "criterio": "assentamento",
-   "evidencia": "'entre 1830 e 1940 foi um bairro nobre'; cemitério Sêo Francisco Xavier da Santa Casa a partir de 1851; fábrica de tecidos em 1880",
+   "evidencia": "'entre 1830 e 1940 foi um bairro nobre'; cemitério São Francisco Xavier da Santa Casa a partir de 1851; fábrica de tecidos em 1880",
    "fonte": "https://pt.wikipedia.org/wiki/Caju_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8835,
    "lon": -43.2248,
@@ -326,7 +326,7 @@
    "bairro": "Cascadura",
    "ano_aprox_ocupacao": 1858,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Cascadura inaugurada em 29/03/1858, fim do primeiro trecho suburbano da E. F. D. Pedro II",
+   "evidencia": "estação Cascadura inaugurada em 29/03/1858, fim do primeiro trecho suburbano da E. F. D. Pedro II",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/cascadura.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Cascadura_%28bairro_do_Rio_de_Janeiro%29"
@@ -340,7 +340,7 @@
    "bairro": "Engenho Novo",
    "ano_aprox_ocupacao": 1858,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Engenho Novo de 1858 (primeiro trecho da E. F. D. Pedro II); capela de 1720 e freguesia do Engenho Novo criada em 1783",
+   "evidencia": "estação Engenho Novo de 1858 (primeiro trecho da E. F. D. Pedro II); capela de 1720 e freguesia do Engenho Novo criada em 1783",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/engenho.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Engenho_Novo_%28Rio_de_Janeiro%29"
@@ -355,7 +355,7 @@
    "bairro": "Deodoro",
    "ano_aprox_ocupacao": 1859,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Sapopemba (atual Deodoro) inaugurada em 08/03/1859; engenho Sapopemba de 1612",
+   "evidencia": "estação Sapopemba (atual Deodoro) inaugurada em 08/03/1859; engenho Sapopemba de 1612",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/deodoro.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Deodoro_%28bairro_do_Rio_de_Janeiro%29"
@@ -367,10 +367,10 @@
    "confianca": "alta"
   },
   {
-   "bairro": "Sêo Francisco Xavier",
+   "bairro": "São Francisco Xavier",
    "ano_aprox_ocupacao": 1861,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Sêo Francisco Xavier inaugurada em 16/05/1861, em terras do Engenho Novo dos Jesuítas (1707)",
+   "evidencia": "estação São Francisco Xavier inaugurada em 16/05/1861, em terras do Engenho Novo dos Jesuítas (1707)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/sfxavier.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/S%C3%A3o_Francisco_Xavier_%28bairro_do_Rio_de_Janeiro%29"
@@ -385,7 +385,7 @@
    "bairro": "Encantado",
    "ano_aprox_ocupacao": 1868,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Encantado inaugurada em 15/04/1868",
+   "evidencia": "estação Encantado inaugurada em 15/04/1868",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/encantado.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Encantado_%28bairro_do_Rio_de_Janeiro%29"
@@ -399,7 +399,7 @@
    "bairro": "Todos os Santos",
    "ano_aprox_ocupacao": 1868,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Todos os Santos de 1868",
+   "evidencia": "estação Todos os Santos de 1868",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/todos.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Todos_os_Santos_%28bairro_do_Rio_de_Janeiro%29"
@@ -413,7 +413,7 @@
    "bairro": "Mangueira",
    "ano_aprox_ocupacao": 1869,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Mangueira inaugurada em 1869 (Estações Ferroviárias); a ptwiki dá 1889 — ver RESUMO-POP",
+   "evidencia": "estação Mangueira inaugurada em 1869 (Estações Ferroviárias); a ptwiki dá 1889 — ver RESUMO-POP",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/mangueira.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Mangueira_%28bairro_do_Rio_de_Janeiro%29"
@@ -427,7 +427,7 @@
    "bairro": "Riachuelo",
    "ano_aprox_ocupacao": 1869,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Riachuelo de 1869",
+   "evidencia": "estação Riachuelo de 1869",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/riachuelo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Riachuelo_%28bairro_do_Rio_de_Janeiro%29"
@@ -441,7 +441,7 @@
    "bairro": "Rocha",
    "ano_aprox_ocupacao": 1870,
    "criterio": "loteamento",
-   "evidencia": "urbanizaçêo entre 1870 e 1875; estaçêo de 1885",
+   "evidencia": "urbanização entre 1870 e 1875; estação de 1885",
    "fonte": "https://pt.wikipedia.org/wiki/Rocha_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8987,
    "lon": -43.2489,
@@ -452,7 +452,7 @@
    "bairro": "Vila Isabel",
    "ano_aprox_ocupacao": 1872,
    "criterio": "loteamento",
-   "evidencia": "bairro fundado em 03/01/1872 pelo Barêo de Drummond; Companhia Arquitetônica de Vila Isabel em 1873",
+   "evidencia": "bairro fundado em 03/01/1872 pelo Barão de Drummond; Companhia Arquitetônica de Vila Isabel em 1873",
    "fonte": "https://pt.wikipedia.org/wiki/Vila_Isabel_%28Rio_de_Janeiro%29",
    "lat": -22.916,
    "lon": -43.2493,
@@ -463,7 +463,7 @@
    "bairro": "Engenho de Dentro",
    "ano_aprox_ocupacao": 1873,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Engenho de Dentro de 1873; regiêo da Freguesia de Inhaúma desde o séc. XVIII",
+   "evidencia": "estação Engenho de Dentro de 1873; região da Freguesia de Inhaúma desde o séc. XVIII",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/engdentro.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Engenho_de_Dentro_%28bairro_do_Rio_de_Janeiro%29"
@@ -477,7 +477,7 @@
    "bairro": "Maracanê",
    "ano_aprox_ocupacao": 1873,
    "criterio": "assentamento",
-   "evidencia": "a partir de 1873 inicia-se a urbanizaçêo da área; Derby Club fundado em 1885",
+   "evidencia": "a partir de 1873 inicia-se a urbanização da área; Derby Club fundado em 1885",
    "fonte": "https://pt.wikipedia.org/wiki/Maracan%C3%A3_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9145,
    "lon": -43.2274,
@@ -488,7 +488,7 @@
    "bairro": "Piedade",
    "ano_aprox_ocupacao": 1873,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Piedade inaugurada em 11/04/1873; sesmaria de 1779; primeiro bairro do subúrbio com luz elétrica (1905)",
+   "evidencia": "estação Piedade inaugurada em 11/04/1873; sesmaria de 1779; primeiro bairro do subúrbio com luz elétrica (1905)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/piedade.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Piedade_%28bairro_do_Rio_de_Janeiro%29"
@@ -503,7 +503,7 @@
    "bairro": "Andaraí",
    "ano_aprox_ocupacao": 1875,
    "criterio": "equipamento",
-   "evidencia": "primeira rua aberta, a Estrada do Andarahy (atual Barêo de Mesquita), em 1875",
+   "evidencia": "primeira rua aberta, a Estrada do Andarahy (atual Barão de Mesquita), em 1875",
    "fonte": "https://pt.wikipedia.org/wiki/Andara%C3%AD_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9289,
    "lon": -43.2503,
@@ -514,7 +514,7 @@
    "bairro": "Quintino Bocaiúva",
    "ano_aprox_ocupacao": 1876,
    "criterio": "equipamento",
-   "evidencia": "estaçêo (Cupertino) inaugurada em 01/05/1876",
+   "evidencia": "estação (Cupertino) inaugurada em 01/05/1876",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/quintino.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Quintino_Bocai%C3%BAva_%28bairro_do_Rio_de_Janeiro%29"
@@ -528,7 +528,7 @@
    "bairro": "Campo Grande",
    "ano_aprox_ocupacao": 1878,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Campo Grande inaugurada em 02/12/1878; ocupaçêo remonta a 1603 (trabalhos jesuíticos, ptwiki) e a regiêo era da freguesia de Irajá em 1644",
+   "evidencia": "estação Campo Grande inaugurada em 02/12/1878; ocupação remonta a 1603 (trabalhos jesuíticos, ptwiki) e a região era da freguesia de Irajá em 1644",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/campo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Campo_Grande_%28bairro_do_Rio_de_Janeiro%29"
@@ -543,7 +543,7 @@
    "bairro": "Realengo",
    "ano_aprox_ocupacao": 1878,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Realengo inaugurada em 02/12/1878; terras realengas concedidas em 1814",
+   "evidencia": "estação Realengo inaugurada em 02/12/1878; terras realengas concedidas em 1814",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/realengo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Realengo_%28bairro_do_Rio_de_Janeiro%29"
@@ -558,7 +558,7 @@
    "bairro": "Colégio",
    "ano_aprox_ocupacao": 1883,
    "criterio": "equipamento",
-   "evidencia": "estaçêo do Colégio aberta com a Rio d'Ouro em 15/01/1883; sesmaria de Irajá de 1568",
+   "evidencia": "estação do Colégio aberta com a Rio d'Ouro em 15/01/1883; sesmaria de Irajá de 1568",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/colegio.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Col%C3%A9gio_%28bairro_do_Rio_de_Janeiro%29"
@@ -573,7 +573,7 @@
    "bairro": "Irajá",
    "ano_aprox_ocupacao": 1883,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Irajá da Rio d'Ouro de 15/01/1883; igreja matriz de N. S. da Apresentaçêo instituída em 30/12/1644 e engenho de 1568 (ptwiki)",
+   "evidencia": "estação Irajá da Rio d'Ouro de 15/01/1883; igreja matriz de N. S. da Apresentação instituída em 30/12/1644 e engenho de 1568 (ptwiki)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/iraja.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Iraj%C3%A1_%28bairro_do_Rio_de_Janeiro%29"
@@ -588,7 +588,7 @@
    "bairro": "Vicente de Carvalho",
    "ano_aprox_ocupacao": 1883,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Vicente de Carvalho da E. F. Rio d'Ouro inaugurada em 15/01/1883",
+   "evidencia": "estação Vicente de Carvalho da E. F. Rio d'Ouro inaugurada em 15/01/1883",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/vicente.htm",
    "lat": -22.8566,
    "lon": -43.3166,
@@ -599,7 +599,7 @@
    "bairro": "Sepetiba",
    "ano_aprox_ocupacao": 1884,
    "criterio": "equipamento",
-   "evidencia": "em 1884 a Companhia Ferro Carril passa a levar bonde de traçêo animal até o cais de Sepetiba; loteamento 'Vila Balneário Globo' nos anos 1960",
+   "evidencia": "em 1884 a Companhia Ferro Carril passa a levar bonde de tração animal até o cais de Sepetiba; loteamento 'Vila Balneário Globo' nos anos 1960",
    "fonte": "https://pt.wikipedia.org/wiki/Sepetiba",
    "lat": -22.9686,
    "lon": -43.6965,
@@ -610,7 +610,7 @@
    "bairro": "Sampaio",
    "ano_aprox_ocupacao": 1885,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Sampaio de 1885",
+   "evidencia": "estação Sampaio de 1885",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/sampaio.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Sampaio_%28bairro_do_Rio_de_Janeiro%29"
@@ -624,7 +624,7 @@
    "bairro": "Bonsucesso",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Bonsucesso da Leopoldina de 23/10/1886; loteamento das terras do Engenho da Pedra por Guilherme Maxwell por volta de 1914",
+   "evidencia": "estação Bonsucesso da Leopoldina de 23/10/1886; loteamento das terras do Engenho da Pedra por Guilherme Maxwell por volta de 1914",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/bonsucesso_rj.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Bonsucesso"
@@ -638,7 +638,7 @@
    "bairro": "Brás de Pina",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Brás de Pina com data 23/10/1886 no site (a ptwiki diz parada inaugurada em 1910 — ver RESUMO-POP)",
+   "evidencia": "estação Brás de Pina com data 23/10/1886 no site (a ptwiki diz parada inaugurada em 1910 — ver RESUMO-POP)",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/bras.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Br%C3%A1s_de_Pina"
@@ -652,7 +652,7 @@
    "bairro": "Manguinhos",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Manguinhos da E. F. Leopoldina inaugurada em 23/10/1886",
+   "evidencia": "estação Manguinhos da E. F. Leopoldina inaugurada em 23/10/1886",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/manguinhos.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Manguinhos_%28Rio_de_Janeiro%29"
@@ -666,7 +666,7 @@
    "bairro": "Olaria",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Olaria inaugurada em 1886 (Leopoldina, 23/10/1886)",
+   "evidencia": "estação Olaria inaugurada em 1886 (Leopoldina, 23/10/1886)",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/olaria.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Olaria_%28Rio_de_Janeiro%29"
@@ -680,7 +680,7 @@
    "bairro": "Penha",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Penha da Leopoldina de 23/10/1886; igreja de N. S. da Penha erguida em 1635 por Baltasar de Abreu Cardoso",
+   "evidencia": "estação Penha da Leopoldina de 23/10/1886; igreja de N. S. da Penha erguida em 1635 por Baltasar de Abreu Cardoso",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/penha.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Penha_%28bairro_do_Rio_de_Janeiro%29"
@@ -695,7 +695,7 @@
    "bairro": "Ramos",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Ramos da Leopoldina inaugurada em 23/10/1886 (a ptwiki dá o mesmo dia)",
+   "evidencia": "estação Ramos da Leopoldina inaugurada em 23/10/1886 (a ptwiki dá o mesmo dia)",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/ramos.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Ramos"
@@ -709,7 +709,7 @@
    "bairro": "Vigário Geral",
    "ano_aprox_ocupacao": 1886,
    "criterio": "equipamento",
-   "evidencia": "estaçêo criada em 1886 (ptwiki e Estações Ferroviárias, 23/10/1886); favela ao lado da linha no fim dos anos 1940",
+   "evidencia": "estação criada em 1886 (ptwiki e Estações Ferroviárias, 23/10/1886); favela ao lado da linha no fim dos anos 1940",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/vigario.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Vig%C3%A1rio_Geral"
@@ -723,7 +723,7 @@
    "bairro": "Méier",
    "ano_aprox_ocupacao": 1889,
    "criterio": "equipamento",
-   "evidencia": "estaçêo do Méier inaugurada em 13/05/1889 — data usada como fundaçêo do bairro",
+   "evidencia": "estação do Méier inaugurada em 13/05/1889 — data usada como fundação do bairro",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/meier.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/M%C3%A9ier"
@@ -737,7 +737,7 @@
    "bairro": "Bangu",
    "ano_aprox_ocupacao": 1890,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Bangu inaugurada em 01/05/1890; Fábrica Bangu inaugurada em 1893; Fazenda Bangu de 1673",
+   "evidencia": "estação Bangu inaugurada em 01/05/1890; Fábrica Bangu inaugurada em 1893; Fazenda Bangu de 1673",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/bangu.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Bangu"
@@ -752,7 +752,7 @@
    "bairro": "Madureira",
    "ano_aprox_ocupacao": 1890,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Madureira inaugurada em 15/06/1890; a fazenda vem de 1613 (ptwiki)",
+   "evidencia": "estação Madureira inaugurada em 15/06/1890; a fazenda vem de 1613 (ptwiki)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/madureira.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Madureira_%28Rio_de_Janeiro%29"
@@ -767,7 +767,7 @@
    "bairro": "Santíssimo",
    "ano_aprox_ocupacao": 1890,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Santíssimo de 1890; capela com Santíssimo Sacramento desde 1750",
+   "evidencia": "estação Santíssimo de 1890; capela com Santíssimo Sacramento desde 1750",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/santissimo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Sant%C3%ADssimo_%28Rio_de_Janeiro%29"
@@ -782,7 +782,7 @@
    "bairro": "Tanque",
    "ano_aprox_ocupacao": 1890,
    "criterio": "assentamento",
-   "evidencia": "o Largo do Tanque 'surgiu no final do século XIX' com os bondes de traçêo animal; reservatório de 1875 (ano aproximado)",
+   "evidencia": "o Largo do Tanque 'surgiu no final do século XIX' com os bondes de tração animal; reservatório de 1875 (ano aproximado)",
    "fonte": "https://pt.wikipedia.org/wiki/Tanque_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9139,
    "lon": -43.3573,
@@ -826,7 +826,7 @@
    "bairro": "Del Castilho",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Del Castilho da Linha Auxiliar inaugurada em 01/11/1895 (e da Rio d'Ouro em 23/08/1898)",
+   "evidencia": "estação Del Castilho da Linha Auxiliar inaugurada em 01/11/1895 (e da Rio d'Ouro em 23/08/1898)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/delcastilho.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Del_Castilho"
@@ -840,7 +840,7 @@
    "bairro": "Engenheiro Leal",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Engenheiro Leal de 01/11/1895",
+   "evidencia": "estação Engenheiro Leal de 01/11/1895",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/engleal.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Engenheiro_Leal"
@@ -854,7 +854,7 @@
    "bairro": "Honório Gurgel",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Munguengue (atual Honório Gurgel) de 01/11/1895",
+   "evidencia": "estação Munguengue (atual Honório Gurgel) de 01/11/1895",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/honorio.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Hon%C3%B3rio_Gurgel_%28bairro_do_Rio_de_Janeiro%29"
@@ -868,7 +868,7 @@
    "bairro": "Pilares",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Cintra Vidal (Linha Auxiliar) de 01/11/1895 (a ptwiki diz 1898)",
+   "evidencia": "estação Cintra Vidal (Linha Auxiliar) de 01/11/1895 (a ptwiki diz 1898)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/cintra.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Pilares_%28bairro_do_Rio_de_Janeiro%29"
@@ -882,7 +882,7 @@
    "bairro": "Tomás Coelho",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Thomas Coelho (Linha Auxiliar) de 01/11/1895; a ptwiki cita a estaçêo Engenho do Mato da Rio d'Ouro (1876)",
+   "evidencia": "estação Thomas Coelho (Linha Auxiliar) de 01/11/1895; a ptwiki cita a estação Engenho do Mato da Rio d'Ouro (1876)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/thomas.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Tom%C3%A1s_Coelho_%28bairro_do_Rio_de_Janeiro%29"
@@ -896,7 +896,7 @@
    "bairro": "Turiaçu",
    "ano_aprox_ocupacao": 1895,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Turiassu de 01/11/1895 (a ptwiki diz 1898)",
+   "evidencia": "estação Turiassu de 01/11/1895 (a ptwiki diz 1898)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/turiassu.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Turia%C3%A7u_%28bairro_do_Rio_de_Janeiro%29"
@@ -910,7 +910,7 @@
    "bairro": "Anchieta",
    "ano_aprox_ocupacao": 1896,
    "criterio": "equipamento",
-   "evidencia": "bairro fundado em 01/10/1896 junto com a estaçêo (inicialmente 'Nazareth')",
+   "evidencia": "bairro fundado em 01/10/1896 junto com a estação (inicialmente 'Nazareth')",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/anchieta.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Anchieta_%28bairro_do_Rio_de_Janeiro%29"
@@ -924,7 +924,7 @@
    "bairro": "Paciência",
    "ano_aprox_ocupacao": 1897,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Paciência inaugurada em 01/06/1897; grandes loteamentos nos anos 1950",
+   "evidencia": "estação Paciência inaugurada em 01/06/1897; grandes loteamentos nos anos 1950",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/paciencia.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Paci%C3%AAncia_%28bairro_do_Rio_de_Janeiro%29"
@@ -949,7 +949,7 @@
    "bairro": "Costa Barros",
    "ano_aprox_ocupacao": 1898,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Costa Barros inaugurada em 28/03/1898",
+   "evidencia": "estação Costa Barros inaugurada em 28/03/1898",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/costa.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Costa_Barros"
@@ -963,7 +963,7 @@
    "bairro": "Inhaúma",
    "ano_aprox_ocupacao": 1898,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Inhaúma da Rio d'Ouro de 23/08/1898; sesmaria da 'tapera de Inhaúma' em 1565 e freguesia de Inhaúma criada em 1743",
+   "evidencia": "estação Inhaúma da Rio d'Ouro de 23/08/1898; sesmaria da 'tapera de Inhaúma' em 1565 e freguesia de Inhaúma criada em 1743",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/inhauma.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Inha%C3%BAma_%28bairro_do_Rio_de_Janeiro%29"
@@ -978,7 +978,7 @@
    "bairro": "Osvaldo Cruz",
    "ano_aprox_ocupacao": 1898,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Rio das Pedras (atual Osvaldo Cruz) inaugurada em 17/04/1898; antiga freguesia de Irajá (1644)",
+   "evidencia": "estação Rio das Pedras (atual Osvaldo Cruz) inaugurada em 17/04/1898; antiga freguesia de Irajá (1644)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/osvaldo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Osvaldo_Cruz_%28bairro_do_Rio_de_Janeiro%29"
@@ -993,7 +993,7 @@
    "bairro": "Barros Filho",
    "ano_aprox_ocupacao": 1904,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Barros Filho inaugurada em 25/07/1904 (a ptwiki diz 1908)",
+   "evidencia": "estação Barros Filho inaugurada em 25/07/1904 (a ptwiki diz 1908)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/barros.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Barros_Filho"
@@ -1007,7 +1007,7 @@
    "bairro": "Rocha Miranda",
    "ano_aprox_ocupacao": 1905,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Sapê (atual Rocha Miranda) inaugurada em 17/03/1905",
+   "evidencia": "estação Sapê (atual Rocha Miranda) inaugurada em 17/03/1905",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/rochamir.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Rocha_Miranda_%28bairro_do_Rio_de_Janeiro%29"
@@ -1021,7 +1021,7 @@
    "bairro": "Cavalcanti",
    "ano_aprox_ocupacao": 1908,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Cavalcanti inaugurada em 15/02/1908",
+   "evidencia": "estação Cavalcanti inaugurada em 15/02/1908",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/cavalcanti.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Cavalcanti_%28bairro_do_Rio_de_Janeiro%29"
@@ -1035,7 +1035,7 @@
    "bairro": "Cordovil",
    "ano_aprox_ocupacao": 1910,
    "criterio": "equipamento",
-   "evidencia": "inauguraçêo da estaçêo em 05/10/1910 (data de aniversário do bairro, ptwiki); loteamento em 1912. O site de estações dá 23/10/1886 — ver RESUMO-POP",
+   "evidencia": "inauguração da estação em 05/10/1910 (data de aniversário do bairro, ptwiki); loteamento em 1912. O site de estações dá 23/10/1886 — ver RESUMO-POP",
    "fonte": "https://pt.wikipedia.org/wiki/Cordovil",
    "lat": -22.8198,
    "lon": -43.2919,
@@ -1046,7 +1046,7 @@
    "bairro": "Pavuna",
    "ano_aprox_ocupacao": 1910,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Pavuna inaugurada em 07/07/1910",
+   "evidencia": "estação Pavuna inaugurada em 07/07/1910",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_auxiliar/pavuna.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Pavuna"
@@ -1060,7 +1060,7 @@
    "bairro": "Vila Militar",
    "ano_aprox_ocupacao": 1910,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Vila Militar inaugurada em 18/08/1910; construçêo da Vila iniciada em 1904–1908",
+   "evidencia": "estação Vila Militar inaugurada em 18/08/1910; construção da Vila iniciada em 1904–1908",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/vlmilitar.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Vila_Militar_%28Rio_de_Janeiro%29"
@@ -1074,7 +1074,7 @@
    "bairro": "Campo dos Afonsos",
    "ano_aprox_ocupacao": 1911,
    "criterio": "equipamento",
-   "evidencia": "em outubro de 1911 começa a funcionar ali o Aeroclube Brasileiro; Escola de Aviaçêo Militar em 1919",
+   "evidencia": "em outubro de 1911 começa a funcionar ali o Aeroclube Brasileiro; Escola de Aviação Militar em 1919",
    "fonte": "https://pt.wikipedia.org/wiki/Campo_dos_Afonsos",
    "lat": -22.877,
    "lon": -43.383,
@@ -1085,7 +1085,7 @@
    "bairro": "Inhoaíba",
    "ano_aprox_ocupacao": 1912,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Engenheiro Trindade (atual Inhoaíba) inaugurada em 01/09/1912",
+   "evidencia": "estação Engenheiro Trindade (atual Inhoaíba) inaugurada em 01/09/1912",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/inhoaiba.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Inhoa%C3%ADba"
@@ -1096,10 +1096,10 @@
    "confianca": "alta"
   },
   {
-   "bairro": "Sêo Conrado",
+   "bairro": "São Conrado",
    "ano_aprox_ocupacao": 1912,
    "criterio": "equipamento",
-   "evidencia": "bairro surge com a estrada aberta por Charles Armstrong em 1912; igreja de Sêo Conrado (1903); loteamento nos anos 1920–30",
+   "evidencia": "bairro surge com a estrada aberta por Charles Armstrong em 1912; igreja de São Conrado (1903); loteamento nos anos 1920–30",
    "fonte": "https://pt.wikipedia.org/wiki/S%C3%A3o_Conrado_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9915,
    "lon": -43.2684,
@@ -1110,7 +1110,7 @@
    "bairro": "Marechal Hermes",
    "ano_aprox_ocupacao": 1913,
    "criterio": "equipamento",
-   "evidencia": "bairro operário planejado inaugurado em 01/05/1913 junto com a estaçêo",
+   "evidencia": "bairro operário planejado inaugurado em 01/05/1913 junto com a estação",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/malhermes.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Marechal_Hermes"
@@ -1135,7 +1135,7 @@
    "bairro": "Ricardo de Albuquerque",
    "ano_aprox_ocupacao": 1913,
    "criterio": "equipamento",
-   "evidencia": "estaçêo inaugurada em 01/07/1913",
+   "evidencia": "estação inaugurada em 01/07/1913",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/ricardo.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Ricardo_de_Albuquerque"
@@ -1149,7 +1149,7 @@
    "bairro": "Bento Ribeiro",
    "ano_aprox_ocupacao": 1914,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Bento Ribeiro inaugurada em 07/11/1914",
+   "evidencia": "estação Bento Ribeiro inaugurada em 07/11/1914",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_linha_centro/bento.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Bento_Ribeiro_%28bairro_do_Rio_de_Janeiro%29"
@@ -1174,7 +1174,7 @@
    "bairro": "Magalhêes Bastos",
    "ano_aprox_ocupacao": 1914,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Magalhêes Bastos de 1914; desapropriaçêo da Fazenda Sapopemba em 1907",
+   "evidencia": "estação Magalhêes Bastos de 1914; desapropriação da Fazenda Sapopemba em 1907",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/magalhaes.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Magalh%C3%A3es_Bastos"
@@ -1188,7 +1188,7 @@
    "bairro": "Senador Vasconcelos",
    "ano_aprox_ocupacao": 1914,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Augusto (Senador) Vasconcelos inaugurada em 07/11/1914",
+   "evidencia": "estação Augusto (Senador) Vasconcelos inaugurada em 07/11/1914",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/augusto.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Senador_Vasconcelos"
@@ -1202,7 +1202,7 @@
    "bairro": "Guaratiba",
    "ano_aprox_ocupacao": 1918,
    "criterio": "equipamento",
-   "evidencia": "linha de bondes elétricos Campo Grande–Guaratiba de 1918 a 1964; freguesia antiga (doaçêo à matriz de Sêo Salvador do Mundo em 1750)",
+   "evidencia": "linha de bondes elétricos Campo Grande–Guaratiba de 1918 a 1964; freguesia antiga (doação à matriz de São Salvador do Mundo em 1750)",
    "fonte": "https://pt.wikipedia.org/wiki/Guaratiba",
    "ano_colonial": 1750,
    "lat": -22.9975,
@@ -1271,7 +1271,7 @@
    "bairro": "Praça da Bandeira",
    "ano_aprox_ocupacao": 1920,
    "criterio": "assentamento",
-   "evidencia": "povoamento rápido a partir de 1920, com casas; edifícios a partir de 1933; estaçêo Praça da Bandeira de 1907",
+   "evidencia": "povoamento rápido a partir de 1920, com casas; edifícios a partir de 1933; estação Praça da Bandeira de 1907",
    "fonte": "https://pt.wikipedia.org/wiki/Pra%C3%A7a_da_Bandeira_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.9118,
    "lon": -43.2137,
@@ -1326,7 +1326,7 @@
    "bairro": "Urca",
    "ano_aprox_ocupacao": 1922,
    "criterio": "loteamento",
-   "evidencia": "plano geral de arruamento e loteamento da Urca aprovado em 1922 (sobre aterro). A cidade foi fundada ali, ao pé do Pêo de Açúcar, em 01/03/1565, mas o núcleo mudou para o Castelo em 1567; Hospício Pedro II na Praia Vermelha em 1852",
+   "evidencia": "plano geral de arruamento e loteamento da Urca aprovado em 1922 (sobre aterro). A cidade foi fundada ali, ao pé do Pão de Açúcar, em 01/03/1565, mas o núcleo mudou para o Castelo em 1567; Hospício Pedro II na Praia Vermelha em 1852",
    "fonte": "https://pt.wikipedia.org/wiki/Urca",
    "ano_colonial": 1565,
    "lat": -22.9501,
@@ -1338,7 +1338,7 @@
    "bairro": "Senador Camará",
    "ano_aprox_ocupacao": 1923,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Senador Camará inaugurada em 01/06/1923; capela de N. S. da Lapa de 1725",
+   "evidencia": "estação Senador Camará inaugurada em 01/06/1923; capela de N. S. da Lapa de 1725",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/senador.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Senador_Camar%C3%A1"
@@ -1353,7 +1353,7 @@
    "bairro": "Penha Circular",
    "ano_aprox_ocupacao": 1924,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Penha Circular inaugurada em 10/08/1924",
+   "evidencia": "estação Penha Circular inaugurada em 10/08/1924",
    "fonte": "https://www.estacoesferroviarias.com.br/efl_rj_petropolis/penhacirc.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Penha_Circular"
@@ -1367,7 +1367,7 @@
    "bairro": "Maria da Graça",
    "ano_aprox_ocupacao": 1925,
    "criterio": "loteamento",
-   "evidencia": "arruamento e loteamento do 'Bairro-Jardim Maria da Graça' em 1925; estaçêo de 1929",
+   "evidencia": "arruamento e loteamento do 'Bairro-Jardim Maria da Graça' em 1925; estação de 1929",
    "fonte": "https://pt.wikipedia.org/wiki/Maria_da_Gra%C3%A7a_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8828,
    "lon": -43.2627,
@@ -1378,7 +1378,7 @@
    "bairro": "Acari",
    "ano_aprox_ocupacao": 1926,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Acari inaugurada em 15/05/1926; Av. Brasil (1946) aumenta a populaçêo",
+   "evidencia": "estação Acari inaugurada em 15/05/1926; Av. Brasil (1946) aumenta a população",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/acari.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Acari_%28bairro_do_Rio_de_Janeiro%29"
@@ -1392,7 +1392,7 @@
    "bairro": "Rocinha",
    "ano_aprox_ocupacao": 1927,
    "criterio": "loteamento",
-   "evidencia": "a regiêo foi loteada em 1927 por Castro Guidas & Cia.; a 'roça' foi tomada pela mancha urbana na década de 1920",
+   "evidencia": "a região foi loteada em 1927 por Castro Guidas & Cia.; a 'roça' foi tomada pela mancha urbana na década de 1920",
    "fonte": "https://pt.wikipedia.org/wiki/Rocinha_%28Rio_de_Janeiro%29",
    "lat": -22.9898,
    "lon": -43.2477,
@@ -1414,7 +1414,7 @@
    "bairro": "Cosmos",
    "ano_aprox_ocupacao": 1928,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Cosmos inaugurada em 01/07/1928",
+   "evidencia": "estação Cosmos inaugurada em 01/07/1928",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/cosmos.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Cosmos_%28bairro_do_Rio_de_Janeiro%29"
@@ -1461,7 +1461,7 @@
    "bairro": "Engenho da Rainha",
    "ano_aprox_ocupacao": 1931,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Engenho da Rainha de 1931; antiga Freguesia de Inhaúma (1743)",
+   "evidencia": "estação Engenho da Rainha de 1931; antiga Freguesia de Inhaúma (1743)",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_riodeouro/engenho.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Engenho_da_Rainha"
@@ -1487,7 +1487,7 @@
    "bairro": "Parada de Lucas",
    "ano_aprox_ocupacao": 1932,
    "criterio": "limite_superior",
-   "evidencia": "agremiações Aprendizes de Lucas (1932) e Unidos da Capela (1933) já existiam; data da estaçêo incerta nas fontes",
+   "evidencia": "agremiações Aprendizes de Lucas (1932) e Unidos da Capela (1933) já existiam; data da estação incerta nas fontes",
    "fonte": "https://pt.wikipedia.org/wiki/Parada_de_Lucas",
    "lat": -22.8159,
    "lon": -43.2982,
@@ -1498,7 +1498,7 @@
    "bairro": "Higienópolis",
    "ano_aprox_ocupacao": 1936,
    "criterio": "loteamento",
-   "evidencia": "primeiros lotes vendidos em 21/11/1936 (data de criaçêo do bairro)",
+   "evidencia": "primeiros lotes vendidos em 21/11/1936 (data de criação do bairro)",
    "fonte": "https://pt.wikipedia.org/wiki/Higien%C3%B3polis_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8738,
    "lon": -43.2622,
@@ -1520,7 +1520,7 @@
    "bairro": "Maré",
    "ano_aprox_ocupacao": 1940,
    "criterio": "assentamento",
-   "evidencia": "comunidade do Morro do Timbau (anos 1940); Baixa do Sapateiro (1947); ocupaçêo toma impulso com a Av. Brasil (meados dos anos 1940); Vila do Joêo (1982)",
+   "evidencia": "comunidade do Morro do Timbau (anos 1940); Baixa do Sapateiro (1947); ocupação toma impulso com a Av. Brasil (meados dos anos 1940); Vila do João (1982)",
    "fonte": "https://pt.wikipedia.org/wiki/Mar%C3%A9_%28bairro%29",
    "lat": -22.8595,
    "lon": -43.2424,
@@ -1531,7 +1531,7 @@
    "bairro": "Padre Miguel",
    "ano_aprox_ocupacao": 1940,
    "criterio": "equipamento",
-   "evidencia": "estaçêo Moça Bonita (atual Padre Miguel) inaugurada em 06/04/1940 (ptwiki diz 1939); Vila Vintém cresce depois dela",
+   "evidencia": "estação Moça Bonita (atual Padre Miguel) inaugurada em 06/04/1940 (ptwiki diz 1939); Vila Vintém cresce depois dela",
    "fonte": "https://www.estacoesferroviarias.com.br/efcb_rj_mangaratiba/padre.htm",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Padre_Miguel"
@@ -1556,7 +1556,7 @@
    "bairro": "Jardim Sulacap",
    "ano_aprox_ocupacao": 1945,
    "criterio": "loteamento",
-   "evidencia": "'segundo históricos, sua fundaçêo data do ano de 1945'",
+   "evidencia": "'segundo históricos, sua fundação data do ano de 1945'",
    "fonte": "https://pt.wikipedia.org/wiki/Jardim_Sulacap",
    "lat": -22.893,
    "lon": -43.393,
@@ -1567,7 +1567,7 @@
    "bairro": "Cidade Universitária",
    "ano_aprox_ocupacao": 1949,
    "criterio": "equipamento",
-   "evidencia": "ilha do Fundêo criada por aterro de um arquipélago de 8 ilhas durante a construçêo do câmpus a partir de 1949",
+   "evidencia": "ilha do Fundão criada por aterro de um arquipélago de 8 ilhas durante a construção do câmpus a partir de 1949",
    "fonte": "https://pt.wikipedia.org/wiki/Cidade_Universit%C3%A1ria_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8535,
    "lon": -43.2331,
@@ -1578,7 +1578,7 @@
    "bairro": "Coelho Neto",
    "ano_aprox_ocupacao": 1950,
    "criterio": "assentamento",
-   "evidencia": "'a regiêo começou a se desenvolver principalmente a partir da década de 1950' (a data da estaçêo no site está com erro de digitaçêo, '15.01.8983')",
+   "evidencia": "'a região começou a se desenvolver principalmente a partir da década de 1950' (a data da estação no site está com erro de digitação, '15.01.8983')",
    "fonte": "https://pt.wikipedia.org/wiki/Coelho_Neto_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8312,
    "lon": -43.3503,
@@ -1586,10 +1586,10 @@
    "confianca": "baixa"
   },
   {
-   "bairro": "Complexo do Alemêo",
+   "bairro": "Complexo do Alemão",
    "ano_aprox_ocupacao": 1950,
    "criterio": "assentamento",
-   "evidencia": "expansêo das favelas em dois momentos: a partir da década de 1950 e em meados dos anos 1970",
+   "evidencia": "expansão das favelas em dois momentos: a partir da década de 1950 e em meados dos anos 1970",
    "fonte": "https://pt.wikipedia.org/wiki/Complexo_do_Alem%C3%A3o_%28Rio_de_Janeiro%29",
    "lat": -22.861,
    "lon": -43.2764,
@@ -1600,7 +1600,7 @@
    "bairro": "Jardim Guanabara",
    "ano_aprox_ocupacao": 1950,
    "criterio": "loteamento",
-   "evidencia": "urbanizaçêo intensa nos anos 1950–60 (Companhia Imobiliária Santa Cruz)",
+   "evidencia": "urbanização intensa nos anos 1950–60 (Companhia Imobiliária Santa Cruz)",
    "fonte": "https://pt.wikipedia.org/wiki/Jardim_Guanabara_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.8129,
    "lon": -43.2023,
@@ -1634,7 +1634,7 @@
    "bairro": "Gardênia Azul",
    "ano_aprox_ocupacao": 1953,
    "criterio": "loteamento",
-   "evidencia": "mesmo loteamento de Padilha (1953) no fim da Estrada do Capêo",
+   "evidencia": "mesmo loteamento de Padilha (1953) no fim da Estrada do Capão",
    "fonte": "https://pt.wikipedia.org/wiki/Gard%C3%AAnia_Azul",
    "lat": -22.9578,
    "lon": -43.35,
@@ -1645,7 +1645,7 @@
    "bairro": "Recreio dos Bandeirantes",
    "ano_aprox_ocupacao": 1953,
    "criterio": "loteamento",
-   "evidencia": "Projeto de Urbanizaçêo do Recreio dos Bandeirantes (PA 6028) lançado em 11/02/1953; Predial Bandeirantes fundada em 1934",
+   "evidencia": "Projeto de Urbanização do Recreio dos Bandeirantes (PA 6028) lançado em 11/02/1953; Predial Bandeirantes fundada em 1934",
    "fonte": "https://pt.wikipedia.org/wiki/Recreio_dos_Bandeirantes",
    "lat": -23.0152,
    "lon": -43.4702,
@@ -1656,7 +1656,7 @@
    "bairro": "Moneró",
    "ano_aprox_ocupacao": 1956,
    "criterio": "loteamento",
-   "evidencia": "loteamento dos irmêos Moneró ('Jardim Ipatinga') em 1956; urbanizaçêo desde a década de 1950",
+   "evidencia": "loteamento dos irmãos Moneró ('Jardim Ipatinga') em 1956; urbanização desde a década de 1950",
    "fonte": "https://pt.wikipedia.org/wiki/Moner%C3%B3",
    "lat": -22.7967,
    "lon": -43.1972,
@@ -1689,7 +1689,7 @@
    "bairro": "Curicica",
    "ano_aprox_ocupacao": 1957,
    "criterio": "loteamento",
-   "evidencia": "urbanizaçêo em 1957 com o loteamento Parque Curicica",
+   "evidencia": "urbanização em 1957 com o loteamento Parque Curicica",
    "fonte": "https://pt.wikipedia.org/wiki/Curicica_%28Rio_de_Janeiro%29",
    "lat": -22.9504,
    "lon": -43.3848,
@@ -1733,7 +1733,7 @@
    "bairro": "Jabour",
    "ano_aprox_ocupacao": 1965,
    "criterio": "loteamento",
-   "evidencia": "Abrahêo Jabour começa a construir o bairro em meados dos anos 1960",
+   "evidencia": "Abrahão Jabour começa a construir o bairro em meados dos anos 1960",
    "fonte": "https://pt.wikipedia.org/wiki/Jabour",
    "lat": -22.8808,
    "lon": -43.4935,
@@ -1744,7 +1744,7 @@
    "bairro": "Portuguesa",
    "ano_aprox_ocupacao": 1965,
    "criterio": "loteamento",
-   "evidencia": "urbanizaçêo recente: rua Haroldo Lobo aberta em 1965, expansêo nos anos 1970",
+   "evidencia": "urbanização recente: rua Haroldo Lobo aberta em 1965, expansão nos anos 1970",
    "fonte": "https://pt.wikipedia.org/wiki/Portuguesa_%28bairro_do_Rio_de_Janeiro%29",
    "lat": -22.7978,
    "lon": -43.2065,
@@ -1776,12 +1776,12 @@
   }
  ],
  "bairros_so_com_lei": {
-  "_obs": "vazio de propósito: os bairros do Rio foram oficializados todos juntos pelo decreto 3.158/1981 (e 5.280/1985, leis de 1993) — essas datas nêo dizem nada sobre ocupaçêo e nêo devem virar 'lei − 15'."
+  "_obs": "vazio de propósito: os bairros do Rio foram oficializados todos juntos pelo decreto 3.158/1981 (e 5.280/1985, leis de 1993) — essas datas não dizem nada sobre ocupação e não devem virar 'lei − 15'."
  },
  "bairros_sem_dado": [
   {
-   "bairro": "Aboliçêo",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "bairro": "Abolição",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8852,
    "lon": -43.2995,
    "coord_fonte": "representative_point OSM",
@@ -1789,7 +1789,7 @@
   },
   {
    "bairro": "Barra Olímpica",
-   "nota": "autódromo de 1977 a 2012; bairro criado depois; sem data de ocupaçêo",
+   "nota": "autódromo de 1977 a 2012; bairro criado depois; sem data de ocupação",
    "lat": -22.9742,
    "lon": -43.3975,
    "coord_fonte": "representative_point OSM",
@@ -1797,7 +1797,7 @@
   },
   {
    "bairro": "Barra de Guaratiba",
-   "nota": "doaçêo de 1750 à freguesia de Guaratiba; chácaras de veraneio nos anos 1960–70; sem data de ocupaçêo",
+   "nota": "doação de 1750 à freguesia de Guaratiba; chácaras de veraneio nos anos 1960–70; sem data de ocupação",
    "lat": -23.0413,
    "lon": -43.5522,
    "coord_fonte": "representative_point OSM",
@@ -1805,7 +1805,7 @@
   },
   {
    "bairro": "Benfica",
-   "nota": "sem data de ocupaçêo na fonte (só Pedregulho, projeto de 1947)",
+   "nota": "sem data de ocupação na fonte (só Pedregulho, projeto de 1947)",
    "lat": -22.8907,
    "lon": -43.2399,
    "coord_fonte": "representative_point OSM",
@@ -1813,7 +1813,7 @@
   },
   {
    "bairro": "Cachambi",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8908,
    "lon": -43.2734,
    "coord_fonte": "representative_point OSM",
@@ -1829,7 +1829,7 @@
   },
   {
    "bairro": "Camorim",
-   "nota": "engenho do Camorim (igreja de 1625) e açude de 1908; ocupaçêo urbana sem data",
+   "nota": "engenho do Camorim (igreja de 1625) e açude de 1908; ocupação urbana sem data",
    "lat": -22.9688,
    "lon": -43.433,
    "coord_fonte": "representative_point OSM",
@@ -1837,7 +1837,7 @@
   },
   {
    "bairro": "Campinho",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8846,
    "lon": -43.3462,
    "coord_fonte": "representative_point OSM",
@@ -1845,14 +1845,14 @@
   },
   {
    "bairro": "Estácio",
-   "nota": "'Berço do Samba' (Deixa Falar, 1928) — sem data de ocupaçêo",
+   "nota": "'Berço do Samba' (Deixa Falar, 1928) — sem data de ocupação",
    "lat": -22.9179,
    "lon": -43.2043,
    "coord_fonte": "representative_point OSM",
    "confianca": "baixa"
   },
   {
-   "bairro": "Galeêo",
+   "bairro": "Galeão",
    "nota": "Coutada Real (1811), Colônia de Alienados (1888), Base Aérea; ponte para o continente em 1948/1950; sem data de bairro residencial",
    "lat": -22.8088,
    "lon": -43.2386,
@@ -1861,7 +1861,7 @@
   },
   {
    "bairro": "Gericinó",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8416,
    "lon": -43.4772,
    "coord_fonte": "representative_point OSM",
@@ -1869,7 +1869,7 @@
   },
   {
    "bairro": "Gávea",
-   "nota": "ptwiki só traz corridas de 1926–45 e o Túnel Dois Irmêos (1970); sem data de ocupaçêo",
+   "nota": "ptwiki só traz corridas de 1926–45 e o Túnel Dois Irmãos (1970); sem data de ocupação",
    "lat": -22.9806,
    "lon": -43.2366,
    "coord_fonte": "representative_point OSM",
@@ -1877,7 +1877,7 @@
   },
   {
    "bairro": "Itanhangá",
-   "nota": "sem data de ocupaçêo na fonte",
+   "nota": "sem data de ocupação na fonte",
    "lat": -22.9854,
    "lon": -43.3122,
    "coord_fonte": "representative_point OSM",
@@ -1893,7 +1893,7 @@
   },
   {
    "bairro": "Lins de Vasconcelos",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.9127,
    "lon": -43.2848,
    "coord_fonte": "representative_point OSM",
@@ -1901,7 +1901,7 @@
   },
   {
    "bairro": "Parque Anchieta",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8361,
    "lon": -43.4107,
    "coord_fonte": "representative_point OSM",
@@ -1909,7 +1909,7 @@
   },
   {
    "bairro": "Pechincha",
-   "nota": "desmembrado de Jacarepaguá em 1993; sem data de ocupaçêo",
+   "nota": "desmembrado de Jacarepaguá em 1993; sem data de ocupação",
    "lat": -22.9309,
    "lon": -43.355,
    "coord_fonte": "representative_point OSM",
@@ -1917,7 +1917,7 @@
   },
   {
    "bairro": "Rio Comprido",
-   "nota": "Alvará de 1811 (isençêo para sobrados em ruas novas) é geral da cidade; Av. Paulo de Frontin 1919; sem data própria",
+   "nota": "Alvará de 1811 (isenção para sobrados em ruas novas) é geral da cidade; Av. Paulo de Frontin 1919; sem data própria",
    "lat": -22.9277,
    "lon": -43.2073,
    "coord_fonte": "representative_point OSM",
@@ -1933,7 +1933,7 @@
   },
   {
    "bairro": "Taquara",
-   "nota": "engenho de Salvador Correia de Sá desde 1569 (casa-grande de 1738), mas era rural; sem data de ocupaçêo urbana — nêo usar 1569 para nêo acender o bairro com o Centro",
+   "nota": "engenho de Salvador Correia de Sá desde 1569 (casa-grande de 1738), mas era rural; sem data de ocupação urbana — não usar 1569 para não acender o bairro com o Centro",
    "lat": -22.9248,
    "lon": -43.3776,
    "coord_fonte": "representative_point OSM",
@@ -1941,7 +1941,7 @@
   },
   {
    "bairro": "Vargem Grande",
-   "nota": "latifúndio beneditino vendido em 1891 e 1936; ocupaçêo urbana recente sem data",
+   "nota": "latifúndio beneditino vendido em 1891 e 1936; ocupação urbana recente sem data",
    "lat": -22.9764,
    "lon": -43.4959,
    "coord_fonte": "representative_point OSM",
@@ -1949,7 +1949,7 @@
   },
   {
    "bairro": "Vargem Pequena",
-   "nota": "fazenda beneditina desde 1667; ocupaçêo urbana recente sem data",
+   "nota": "fazenda beneditina desde 1667; ocupação urbana recente sem data",
    "lat": -22.9796,
    "lon": -43.4577,
    "coord_fonte": "representative_point OSM",
@@ -1957,7 +1957,7 @@
   },
   {
    "bairro": "Vidigal",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.9947,
    "lon": -43.2395,
    "coord_fonte": "representative_point OSM",
@@ -1973,7 +1973,7 @@
   },
   {
    "bairro": "Zumbi",
-   "nota": "sem data de ocupaçêo nas fontes lidas (ptwiki e Estações Ferroviárias)",
+   "nota": "sem data de ocupação nas fontes lidas (ptwiki e Estações Ferroviárias)",
    "lat": -22.8221,
    "lon": -43.1759,
    "coord_fonte": "representative_point OSM",
@@ -1981,7 +1981,7 @@
   },
   {
    "bairro": "Água Santa",
-   "nota": "fonte hidromineral descoberta em 1888 — nêo é dado de ocupaçêo",
+   "nota": "fonte hidromineral descoberta em 1888 — não é dado de ocupação",
    "lat": -22.9106,
    "lon": -43.3127,
    "coord_fonte": "representative_point OSM",
@@ -2011,9 +2011,9 @@
    "periodo": "1949–(anos 1950)",
    "ano_inicio": 1949,
    "ano_fim": 1960,
-   "o_que": "Ilha do Fundêo (Cidade Universitária) criada pelo aterro de um arquipélago de 8 ilhas",
+   "o_que": "Ilha do Fundão (Cidade Universitária) criada pelo aterro de um arquipélago de 8 ilhas",
    "area_ha": null,
-   "area_obs": "ano_fim aproximado (a fonte fala da construçêo do câmpus a partir de 1949)",
+   "area_obs": "ano_fim aproximado (a fonte fala da construção do câmpus a partir de 1949)",
    "fonte": "https://pt.wikipedia.org/wiki/Cidade_Universit%C3%A1ria_%28bairro_do_Rio_de_Janeiro%29",
    "confianca": "media"
   },
@@ -2027,13 +2027,13 @@
    "confianca": "baixa"
   }
  ],
- "aterros_obs": "Desmonte do Morro do Castelo (1920–22, aterro da Esplanada/Calabouço), Aterro do Flamengo (1954–65) e Porto/Praça Mauá (1904–11) nêo foram conferidos por mim — ficam com o agente dos eventos (RESUMO.md).",
+ "aterros_obs": "Desmonte do Morro do Castelo (1920–22, aterro da Esplanada/Calabouço), Aterro do Flamengo (1954–65) e Porto/Praça Mauá (1904–11) não foram conferidos por mim — ficam com o agente dos eventos (RESUMO.md).",
  "pontes": [
   {
    "nome": "Ponte Rio–Niterói (Presidente Costa e Silva)",
    "ano_inicio": 1968,
    "ano_fim": 1974,
-   "evidencia": "decreto de 23/08/1968 autoriza a construçêo; fotos da obra em 1971; selo comemorativo da inauguraçêo em 1974; 13.300 m",
+   "evidencia": "decreto de 23/08/1968 autoriza a construção; fotos da obra em 1971; selo comemorativo da inauguração em 1974; 13.300 m",
    "fonte": "https://pt.wikipedia.org/wiki/Ponte_Rio-Niter%C3%B3i",
    "fontes_extra": [
     "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_Ponte_Rio-Niter%C3%B3i.tif"
@@ -2044,7 +2044,7 @@
    "nome": "Ponte Ilha do Governador–continente (Av. Brasil)",
    "ano_inicio": 1948,
    "ano_fim": 1948,
-   "evidencia": "ptwiki Galeêo: ponte projetada por Salgado Filho, inaugurada em janeiro de 1948; ptwiki Praia da Bandeira fala em 'primeira ponte que ligou a ilha ao continente, em 1950' (divergência)",
+   "evidencia": "ptwiki Galeão: ponte projetada por Salgado Filho, inaugurada em janeiro de 1948; ptwiki Praia da Bandeira fala em 'primeira ponte que ligou a ilha ao continente, em 1950' (divergência)",
    "fonte": "https://pt.wikipedia.org/wiki/Gale%C3%A3o_%28bairro_do_Rio_de_Janeiro%29",
    "fontes_extra": [
     "https://pt.wikipedia.org/wiki/Praia_da_Bandeira_%28bairro_do_Rio_de_Janeiro%29"

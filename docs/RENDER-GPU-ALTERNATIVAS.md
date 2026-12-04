@@ -2,13 +2,13 @@
 
 Pergunta do Nei: quanto custaria fazer o timelapse em Blender, e qual alternativa usa a GPU da nossa máquina.
 
-**Resposta curta:** o Blender que temos nêo usa a GPU, entêo cada vídeo levaria de 4 a 6 dias de render. O **Mitsuba 3** roda na GPU (NVIDIA GB10) e, medido com os prédios e o relevo de cada cidade, faria um vídeo inteiro em **1 a 5 horas**. Para comparar: o motor atual (deck.gl no Chrome) faz o mesmo vídeo em **5 a 18 minutos**, medido nos logs de render.
+**Resposta curta:** o Blender que temos não usa a GPU, então cada vídeo levaria de 4 a 6 dias de render. O **Mitsuba 3** roda na GPU (NVIDIA GB10) e, medido com os prédios e o relevo de cada cidade, faria um vídeo inteiro em **1 a 5 horas**. Para comparar: o motor atual (deck.gl no Chrome) faz o mesmo vídeo em **5 a 18 minutos**, medido nos logs de render.
 
 ## O que é cada coisa
 
-- **Motor atual (deck.gl):** é como os vídeos sêo feitos hoje, e **nêo é o Remotion**. É uma página web (`motor/mapa.html`) que desenha o mapa 3D com a biblioteca deck.gl. O script `motor/render.mjs` abre essa página num Chrome sem janela, usando a GPU pelo Vulkan, e fotografa quadro por quadro; o `render_trechos.sh` faz isso em trechos de 60 s e junta tudo com o ffmpeg. Desenha como um jogo (rasterizaçêo): muito rápido, mas com luz e sombra simplificadas, daí o visual de "mapa".
-- **Mitsuba 3:** programa de render de código aberto, criado por pesquisadores da EPFL (Suíça). Calcula a luz como na vida real (*path tracing*): segue milhões de raios de luz quicando na cena, e daí saem sombras macias, luz rebatida entre prédios e céu realista. É o mesmo princípio do Cycles do Blender, o visual de "maquete fotografada". Nêo tem tela nem editor como o Blender: a cena é toda montada por um script Python, o que combina com o nosso jeito de trabalhar, porque o motor já é todo por script. Roda na GPU NVIDIA pelo OptiX. Instala com `pip install mitsuba`.
-- **Blender:** programa completo de 3D, com editor visual. Aqui só roda pelo processador (ver seçêo 2).
+- **Motor atual (deck.gl):** é como os vídeos são feitos hoje, e **não é o Remotion**. É uma página web (`motor/mapa.html`) que desenha o mapa 3D com a biblioteca deck.gl. O script `motor/render.mjs` abre essa página num Chrome sem janela, usando a GPU pelo Vulkan, e fotografa quadro por quadro; o `render_trechos.sh` faz isso em trechos de 60 s e junta tudo com o ffmpeg. Desenha como um jogo (rasterização): muito rápido, mas com luz e sombra simplificadas, daí o visual de "mapa".
+- **Mitsuba 3:** programa de render de código aberto, criado por pesquisadores da EPFL (Suíça). Calcula a luz como na vida real (*path tracing*): segue milhões de raios de luz quicando na cena, e daí saem sombras macias, luz rebatida entre prédios e céu realista. É o mesmo princípio do Cycles do Blender, o visual de "maquete fotografada". Não tem tela nem editor como o Blender: a cena é toda montada por um script Python, o que combina com o nosso jeito de trabalhar, porque o motor já é todo por script. Roda na GPU NVIDIA pelo OptiX. Instala com `pip install mitsuba`.
+- **Blender:** programa completo de 3D, com editor visual. Aqui só roda pelo processador (ver seção 2).
 
 ## 1. A máquina
 
@@ -20,23 +20,23 @@ Pergunta do Nei: quanto custaria fazer o timelapse em Blender, e qual alternativ
 
 ## 2. Por que o Blender fica lento aqui
 
-- **Cycles:** o pacote do apt nêo traz o código da GPU do GB10 (sm_121) nem o removedor de ruído. Roda só no processador.
+- **Cycles:** o pacote do apt não traz o código da GPU do GB10 (sm_121) nem o removedor de ruído. Roda só no processador.
 - **EEVEE:** o teste de antes (`~/projetos/reel3d-blender/out/medir.log`) rodou no `DISPLAY=:99`, um X virtual (Xvfb) **sem GPU**. Os 40 s por quadro foram de render por software. Conferido de novo em 24/10: o mesmo resultado no `:99` e no `:10` (xrdp).
-- **Nêo há Blender oficial para Linux ARM64.** Para usar a GPU seria preciso compilar do código-fonte com CUDA/OptiX (um relato no Jetson Orin levou ~3 dias de erros de compilaçêo) ou abrir um X com o driver NVIDIA para o EEVEE.
+- **Não há Blender oficial para Linux ARM64.** Para usar a GPU seria preciso compilar do código-fonte com CUDA/OptiX (um relato no Jetson Orin levou ~3 dias de erros de compilação) ou abrir um X com o driver NVIDIA para o EEVEE.
 
-Medido num quarto de 8 m² (cena simples), por quadro: EEVEE por software ~40 s, Cycles no processador 57–83 s. Uma cidade é mais pesada, entêo esses números sêo o piso.
+Medido num quarto de 8 m² (cena simples), por quadro: EEVEE por software ~40 s, Cycles no processador 57–83 s. Uma cidade é mais pesada, então esses números são o piso.
 
 ## 3. Alternativas pesquisadas
 
-| Opçêo | Usa a GPU aqui? | Esforço | Observaçêo |
+| Opção | Usa a GPU aqui? | Esforço | Observação |
 |---|---|---|---|
 | **Mitsuba 3** (Python, path tracing com OptiX) | **Sim, medido** | Médio | Instala com `pip` (pacote aarch64 3.9.1). Tem removedor de ruído OptiX. |
-| three.js + three-gpu-pathtracer, no mesmo Chrome do motor | Provável: o Chrome já usa Vulkan na GPU | Baixo/médio | Nêo testado. Aproveita a parte web do motor atual. |
+| three.js + three-gpu-pathtracer, no mesmo Chrome do motor | Provável: o Chrome já usa Vulkan na GPU | Baixo/médio | Não testado. Aproveita a parte web do motor atual. |
 | Blender compilado com CUDA/OptiX | Possível | Alto | Risco de quebrar com o CUDA 13. |
 | EEVEE com X do driver NVIDIA | Possível | Baixo, mas pode exigir root | Teste rápido pendente. |
-| NVIDIA Isaac Sim / Omniverse (RTX) | Sim, suporte oficial no DGX Spark | Alto | Instalaçêo pesada. Exagero para o caso. |
-| Unreal Engine 5 | Nêo: sem editor ARM64 oficial, travamentos relatados | — | Descartado. |
-| Godot 4 | Talvez: precisa compilar para ARM64 | Médio/alto | Nêo ganha das opções acima. |
+| NVIDIA Isaac Sim / Omniverse (RTX) | Sim, suporte oficial no DGX Spark | Alto | Instalação pesada. Exagero para o caso. |
+| Unreal Engine 5 | Não: sem editor ARM64 oficial, travamentos relatados | — | Descartado. |
+| Godot 4 | Talvez: precisa compilar para ARM64 | Médio/alto | Não ganha das opções acima. |
 
 ## 4. Medida do Mitsuba com os dados reais das cidades
 
@@ -44,7 +44,7 @@ Medido num quarto de 8 m² (cena simples), por quadro: EEVEE por software ~40 s,
 
 **Montagem da cena:**
 - Cada prédio do `predios_meta.npz` vira uma caixa: lado igual à raiz da área, altura igual a `alt`, apoiada no relevo.
-- O relevo é a malha do `chao.npy`, na mesma resoluçêo do motor.
+- O relevo é a malha do `chao.npy`, na mesma resolução do motor.
 
 **Condições do render:**
 - Câmera oblíqua vendo o recorte inteiro, que é o pior caso: tudo na tela.
@@ -76,19 +76,19 @@ Os tempos do motor atual saem dos logs `cidades/<id>/final/trechos/t*.log` (rend
 - Na mesma medida, Floripa com 16 amostras levou 0,06 s por quadro.
 - A GPU consumiu ~33 W durante o teste.
 
-### O que a medida ainda nêo cobre (por isso o ×4)
+### O que a medida ainda não cobre (por isso o ×4)
 
-- **Material:** a cena medida é branca e lisa. O vídeo real tem textura de satélite no chêo, água e cores por época.
+- **Material:** a cena medida é branca e lisa. O vídeo real tem textura de satélite no chão, água e cores por época.
 - **Câmera de perto (zoom ≥ 18):** o Itaguaí centro, com a cidade enchendo a tela, já foi o mais lento por quadro (0,21 s).
-- **Removedor de ruído** OptiX e gravaçêo do PNG.
+- **Removedor de ruído** OptiX e gravação do PNG.
 - **Peças do motor atual a refazer:** globo, ruas, marcos 3D, frotas e pontes. Os cartões, o contador e o HUD podem continuar em HTML por cima.
 
-O ×4 é margem, nêo medida. O próximo passo é medir um trecho real com textura e câmera de perto.
+O ×4 é margem, não medida. O próximo passo é medir um trecho real com textura e câmera de perto.
 
-## 5. Conclusêo
+## 5. Conclusão
 
-- **Com o Mitsuba, o render sai em horas, nêo dias.** Ainda assim é mais lento que o motor atual (minutos). Uma revisêo por noite é viável, mas acaba o "corrige e vê de novo em 15 min" de hoje.
-- **O maior custo passa a ser refazer o motor.** É levar para o Mitsuba o que hoje o `mapa.html` faz no deck.gl: globo, câmera por bloco, prédios por ano, ruas, marcos. Conta em semanas de sessêo.
+- **Com o Mitsuba, o render sai em horas, não dias.** Ainda assim é mais lento que o motor atual (minutos). Uma revisão por noite é viável, mas acaba o "corrige e vê de novo em 15 min" de hoje.
+- **O maior custo passa a ser refazer o motor.** É levar para o Mitsuba o que hoje o `mapa.html` faz no deck.gl: globo, câmera por bloco, prédios por ano, ruas, marcos. Conta em semanas de sessão.
 - **Caminho barato para testar o visual:**
   1. Renderizar 1 bloco de Floripa (10–20 s) no Mitsuba, com textura de satélite e câmera do `roteiro.json`.
   2. Comparar com o mesmo bloco do motor atual.
@@ -104,7 +104,7 @@ O ×4 é margem, nêo medida. O próximo passo é medir um trecho real com textu
 **Conferências:**
 - Mistura 50/50 com o quadro do motor atual sem contorno duplo.
 - Floripa no modo normal idêntica (diferença 0 em 3 quadros).
-- Cintilaçêo igual à do deck.gl.
+- Cintilação igual à do deck.gl.
 
 **Tempo (95 s, 2.849 quadros, 64 amostras):** camada 0,15 s por quadro e Mitsuba 0,79 s por quadro, total ~45 min. O motor atual faz o mesmo vídeo em ~5 min.
 
@@ -115,7 +115,7 @@ python3 -m venv <pasta>/mi && <pasta>/mi/bin/pip install mitsuba drjit numpy
 <pasta>/mi/bin/python scripts/bench_mitsuba.py floripa 64   # imprime JSON com tempos e salva PNG
 ```
 
-Armadilha: o alcance padrêo da câmera do Mitsuba é 10 km (`far_clip`). Com o recorte de uma cidade a imagem sai só com o céu, por isso o script usa `far_clip: 1e6`.
+Armadilha: o alcance padrão da câmera do Mitsuba é 10 km (`far_clip`). Com o recorte de uma cidade a imagem sai só com o céu, por isso o script usa `far_clip: 1e6`.
 
 ## Fontes
 

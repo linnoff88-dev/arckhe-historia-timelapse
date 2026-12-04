@@ -1,12 +1,12 @@
 # Render com luz real (Mitsuba 3 na GPU)
 
-Ferramenta opcional do motor: o mesmo vídeo do `render_trechos.sh`, com o relevo e os prédios iluminados por *path tracing*. A luz segue os raios de verdade, entêo aparecem sombras entre os prédios, luz rebatida e volume de maquete. HUD, cartões, globo e efeitos continuam iguais.
+Ferramenta opcional do motor: o mesmo vídeo do `render_trechos.sh`, com o relevo e os prédios iluminados por *path tracing*. A luz segue os raios de verdade, então aparecem sombras entre os prédios, luz rebatida e volume de maquete. HUD, cartões, globo e efeitos continuam iguais.
 
-Primeiro uso: Porto Alegre, 24/10/2026 (`cidades/poa/final/poa-mitsuba.mp4`). A comparaçêo de ferramentas e os tempos de cada cidade estêo em [RENDER-GPU-ALTERNATIVAS.md](RENDER-GPU-ALTERNATIVAS.md).
+Primeiro uso: Porto Alegre, 24/10/2026 (`cidades/poa/final/poa-mitsuba.mp4`). A comparação de ferramentas e os tempos de cada cidade estão em [RENDER-GPU-ALTERNATIVAS.md](RENDER-GPU-ALTERNATIVAS.md).
 
 ## O que é o Mitsuba
 
-Programa de render de código aberto, feito por pesquisadores da EPFL (Suíça). Nêo tem tela: a cena é montada por script Python. Roda na GPU NVIDIA pelo OptiX e tem removedor de ruído. Instala com `pip`.
+Programa de render de código aberto, feito por pesquisadores da EPFL (Suíça). Não tem tela: a cena é montada por script Python. Roda na GPU NVIDIA pelo OptiX e tem removedor de ruído. Instala com `pip`.
 
 ## Como funciona (render híbrido)
 
@@ -26,9 +26,9 @@ montagem por quadro       ──►  céu do motor → Mitsuba → tom de época
 - **Relevo:** `elev.png` decodificado como no motor, multiplicado por `exz`, com a `textura.jpg` do satélite.
 - **Prédios:** os contornos reais (`pred_pos`/`pred_ini`), com telhado triangulado (earcut). Cada prédio **sobe** ao longo de `nascer` anos, em vez de aparecer de uma vez, e a altura respeita o `teto` da época.
 - **Fundo:** o plano além do recorte (`corLonge`).
-- **Luz:** o sol vem da mesma direçêo do motor (nordeste, alto), com luz do céu.
+- **Luz:** o sol vem da mesma direção do motor (nordeste, alto), com luz do céu.
 
-**Câmera:** sai do próprio deck.gl a cada quadro (`unprojectPosition(cameraPosition)`, `fovy` e dois pontos do chêo). Usa Mercator em metros, o mesmo modelo do deck. Numa mistura 50/50 com o quadro do motor nêo aparece contorno duplo.
+**Câmera:** sai do próprio deck.gl a cada quadro (`unprojectPosition(cameraPosition)`, `fovy` e dois pontos do chão). Usa Mercator em metros, o mesmo modelo do deck. Numa mistura 50/50 com o quadro do motor não aparece contorno duplo.
 
 ## Uso
 
@@ -66,13 +66,13 @@ cd motor && node render.mjs ../cidades/<id>/cena --camada /tmp/kf --quadros 15,4
 
 ## Armadilhas já resolvidas
 
-- **`far_clip`:** o padrêo do Mitsuba é 10 km, e a cidade inteira some (sai só o céu). Usar `far_clip: 1e6`.
+- **`far_clip`:** o padrão do Mitsuba é 10 km, e a cidade inteira some (sai só o céu). Usar `far_clip: 1e6`.
 - **Material de um lado só:** a face do avesso sai preta. Usar BSDF `twosided`.
 - **Cor por vértice (`mesh_attribute`):** gera NaN, que aparece como pontos pretos. A cor dos prédios vai por uma paleta (bitmap 1024×1) com coordenadas de textura.
 - **Textura do relevo:** coordenada `v = 0` no **norte**.
 - **Fundo da camada:** o plano `chao-longe` é desenhado antes do relevo e apareceria através do relevo transparente. No modo camada ele sai do motor e vira um plano no Mitsuba.
-- **Chêo de perto (zoom ≥ 15):** fica borrado, porque o satélite tem ~9 m por pixel. O Mitsuba nêo resolve isso; precisa de textura melhor ou câmera mais alta.
+- **Chão de perto (zoom ≥ 15):** fica borrado, porque o satélite tem ~9 m por pixel. O Mitsuba não resolve isso; precisa de textura melhor ou câmera mais alta.
 
 ## Opções da cena ligadas a esta ferramenta
 
-- `fim.esconde_hud: true` faz bandeira, ano, populaçêo e linha do tempo sumirem no fecho. Usado no Porto Alegre, com `fim.titulo`, `fim.sub`, `fim.marca`, `escuro` e `fica`.
+- `fim.esconde_hud: true` faz bandeira, ano, população e linha do tempo sumirem no fecho. Usado no Porto Alegre, com `fim.titulo`, `fim.sub`, `fim.marca`, `escuro` e `fica`.

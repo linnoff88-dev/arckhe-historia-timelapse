@@ -1,5 +1,5 @@
 """Ato 3 de "As capitais do Brasil": BRASÍLIA (1956 → hoje). Gera cidades/capitais-bsb/roteiro.json.
-Motor: versêo centro (centro/motor + marcos-capitais.js). Prédios do poder desenhados (predios.json da pesquisa + contornos do OSM).
+Motor: versão centro (centro/motor + marcos-capitais.js). Prédios do poder desenhados (predios.json da pesquisa + contornos do OSM).
 Uso: python3 cidades/capitais-bsb/roteiro_bsb.py   (depois centro/scripts/gerar_cena.py com CIDADE=capitais-bsb)"""
 import json
 import os
@@ -89,7 +89,7 @@ IMGS = {"catetinho-1956": (0, "O Catetinho, o 'palácio de tábuas', em 1956"),
         "congresso-obra-1959": (7, "As torres do Congresso em estrutura, 1959"),
         "lago-paranoa-1959": (9, "O Lago Paranoá enchendo, com troncos na água"),
         "esplanada-1959": (8, "Os blocos dos ministérios em obra"),
-        "inauguracao-1960": (12, "JK hasteia a bandeira na inauguraçêo, 21/4/1960"),
+        "inauguracao-1960": (12, "JK hasteia a bandeira na inauguração, 21/4/1960"),
         "catedral-itamaraty-1970": (13, "A Catedral pronta, 1970")}
 for b in blocos:
     if b["id"] in IMGS:
@@ -141,7 +141,7 @@ MARCOS = [
 ] + [M(f"min_n{i}", "ministerio", lo, la, 288, 1958.6 + i * 0.12, 1959.9 + i * 0.03, larg=104, comp=18) for i, (lo, la) in enumerate(MIN_N)] \
   + [M(f"min_s{i}", "ministerio", lo, la, 288, 1958.7 + i * 0.12, 1960.0 + i * 0.03, larg=104, comp=18) for i, (lo, la) in enumerate(MIN_S)]
 
-# lago: polígono do OSM (sem as ilhas), enche de 12/9/1959 até a inauguraçêo
+# lago: polígono do OSM (sem as ilhas), enche de 12/9/1959 até a inauguração
 lago = json.load(open(f"{AQUI}/dados/lago.json"))
 
 roteiro = {

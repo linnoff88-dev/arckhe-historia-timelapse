@@ -2,8 +2,8 @@
  "globo": {
   "dur": 5.616,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/globo.wav",
-  "texto": "Itaguaí, na Baixada de Sepetiba: um morro pequeno guarda o coraçêo da cidade inteira.",
-  "ouvido": "Itaguaí, na Baixada de Sepetiba, um morro pequeno guarda o coraçêo da cidade inteira."
+  "texto": "Itaguaí, na Baixada de Sepetiba: um morro pequeno guarda o coração da cidade inteira.",
+  "ouvido": "Itaguaí, na Baixada de Sepetiba, um morro pequeno guarda o coração da cidade inteira."
  },
  "capela-1688": {
   "dur": 5.235,
@@ -44,8 +44,8 @@
  "aclamacao-1822": {
   "dur": 4.747,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/aclamacao-1822.wav",
-  "texto": "A caminho de Sêo Paulo, dom Pedro para bem aqui, no largo da igreja.",
-  "ouvido": "A caminho de Sêo Paulo, Dom Pedro para bem aqui, no Largo da Igreja."
+  "texto": "A caminho de São Paulo, dom Pedro para bem aqui, no largo da igreja.",
+  "ouvido": "A caminho de São Paulo, Dom Pedro para bem aqui, no Largo da Igreja."
  },
  "graham-1823": {
   "dur": 5.628,
@@ -74,8 +74,8 @@
  "quintino-casa-1873": {
   "dur": 4.294,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/quintino-casa-1873.wav",
-  "texto": "Um sobrado de onze janelas que a tradiçêo liga a Quintino Bocaiúva.",
-  "ouvido": "Um sobrado de 11 janelas que a tradiçêo liga a Quintino Bocaiuva."
+  "texto": "Um sobrado de onze janelas que a tradição liga a Quintino Bocaiúva.",
+  "ouvido": "Um sobrado de 11 janelas que a tradição liga a Quintino Bocaiuva."
  },
  "biblioteca-1880": {
   "dur": 5.246,
@@ -92,8 +92,8 @@
  "estacao-1910": {
   "dur": 5.319,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/estacao-1910.wav",
-  "texto": "O trem chega em mil novecentos e dez, numa estaçêo que parece um castelo.",
-  "ouvido": "O trem chega em 1910, numa estaçêo que parece um castelo."
+  "texto": "O trem chega em mil novecentos e dez, numa estação que parece um castelo.",
+  "ouvido": "O trem chega em 1910, numa estação que parece um castelo."
  },
  "coreto-1943": {
   "dur": 4.924,
@@ -134,8 +134,8 @@
  "trem-fim-1980": {
   "dur": 5.185,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/trem-fim-1980.wav",
-  "texto": "No mesmo ano, o último trem de passageiros passa. A estaçêo fica vazia.",
-  "ouvido": "No mesmo ano, o último trem de passageiros passa. A estaçêo fica vazia."
+  "texto": "No mesmo ano, o último trem de passageiros passa. A estação fica vazia.",
+  "ouvido": "No mesmo ano, o último trem de passageiros passa. A estação fica vazia."
  },
  "casa-cultura-2006": {
   "dur": 4.858,
@@ -146,8 +146,8 @@
  "tombamento-2006": {
   "dur": 3.964,
   "wav": "/home/nmaldaner/projetos/arckhe-historia-timelapse/cidades/itaguai-centro/narracao/build/tombamento-2006.wav",
-  "texto": "O estado tomba a Matriz: agora ela nêo pode mais ser derrubada.",
-  "ouvido": "O estado tomba a matriz. Agora ela nêo pode mais ser derrubada."
+  "texto": "O estado tomba a Matriz: agora ela não pode mais ser derrubada.",
+  "ouvido": "O estado tomba a matriz. Agora ela não pode mais ser derrubada."
  },
  "casa-do-pai-2007": {
   "dur": 5.251,

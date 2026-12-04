@@ -10,39 +10,39 @@
       "ano": 1752,
       "data_exata": "janeiro de 1752 (60 casais); novas levas por volta de junho de 1752",
       "titulo_curto_PT": "CHEGAM OS AÇORIANOS",
-      "legenda": "60 casais dos Açores desembarcam no Porto de Viamêo — nasce o Porto dos Casais",
+      "legenda": "60 casais dos Açores desembarcam no Porto de Viamão — nasce o Porto dos Casais",
       "local": {"nome": "Largo dos Açorianos (junto à antiga foz do Arroio Dilúvio, onde ficava o atracadouro; terra firme em 1752 — ponto aproximado)", "lat": -30.0380933, "lon": -51.2284117, "coord_fonte": "OSM/Nominatim"},
       "recurso_visual": "barcos chegando pela água; primeiros pontos de luz na ponta da península",
       "numero_impacto": "60 CASAIS",
       "fontes": ["https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedosul/portoalegre.pdf", "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Porto_Alegre"],
       "confianca": "alta",
-      "obs": "IBGE/DTB: 60 casais (~300 pessoas) chegaram em jan/1752. ptwiki: ~500 pessoas se fixaram em 1752. Nêo é a data oficial de fundaçêo."
+      "obs": "IBGE/DTB: 60 casais (~300 pessoas) chegaram em jan/1752. ptwiki: ~500 pessoas se fixaram em 1752. Não é a data oficial de fundação."
     },
     {
       "id": "fundacao-1772",
       "ano": 1772,
       "data_exata": "26/03/1772",
       "titulo_curto_PT": "NASCE PORTO ALEGRE",
-      "legenda": "26 de março de 1772: o povoado vira Freguesia de Sêo Francisco do Porto dos Casais",
+      "legenda": "26 de março de 1772: o povoado vira Freguesia de São Francisco do Porto dos Casais",
       "local": {"nome": "Praça da Matriz (Praça Marechal Deodoro)", "lat": -30.0328553, "lon": -51.2301234, "coord_fonte": "OSM/Nominatim"},
       "recurso_visual": "marco/pin pulsando + traçado do quadrilátero urbano (~141 ha separados em 1772)",
       "numero_impacto": "26/03/1772",
       "fontes": ["https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedosul/portoalegre.pdf", "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Porto_Alegre"],
       "confianca": "alta",
-      "obs": "Data OFICIAL de fundaçêo = criaçêo da freguesia (provisêo régia de 26/03/1772). 1752 é a chegada dos casais."
+      "obs": "Data OFICIAL de fundação = criação da freguesia (provisão régia de 26/03/1772). 1752 é a chegada dos casais."
     },
     {
       "id": "capital-1773",
       "ano": 1773,
       "data_exata": "24/07/1773 (Aviso do governador, segundo IBGE/DTB) — ptwiki diz 25/07/1773",
       "titulo_curto_PT": "VIRA CAPITAL",
-      "legenda": "1773: o governador Marcelino de Figueiredo traz a sede da capitania de Viamêo",
+      "legenda": "1773: o governador Marcelino de Figueiredo traz a sede da capitania de Viamão",
       "local": {"nome": "Palácio Piratini (área do antigo Palácio de Barro)", "lat": -30.03388889, "lon": -51.23083333, "coord_fonte": "en.wikipedia (Piratini Palace)"},
-      "recurso_visual": "coroa/selo de capital; linha animada Viamêo → Porto Alegre",
+      "recurso_visual": "coroa/selo de capital; linha animada Viamão → Porto Alegre",
       "numero_impacto": "1773",
       "fontes": ["https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedosul/portoalegre.pdf", "https://pt.wikipedia.org/wiki/Porto_Alegre"],
       "confianca": "alta",
-      "obs": "Ano certo; dia diverge (24 × 25 de julho). Na narraçêo, dizer só '1773' ou 'julho de 1773'. Nome muda para N. Sra. Madre de Deus de Porto Alegre no mesmo ano."
+      "obs": "Ano certo; dia diverge (24 × 25 de julho). Na narração, dizer só '1773' ou 'julho de 1773'. Nome muda para N. Sra. Madre de Deus de Porto Alegre no mesmo ano."
     },
     {
       "id": "farrapos-cerco-1836",
@@ -68,12 +68,12 @@
       "numero_impacto": "~300 M DE MARGEM",
       "fontes": ["https://pt.wikipedia.org/wiki/Cais_Mau%C3%A1", "https://www.ihu.unisinos.br/639540-em-quase-dois-seculos-porto-alegre-aterrou-trechos-do-guaiba-para-triplicar-o-centro-historico"],
       "confianca": "media",
-      "obs": "'~300 m' é o avanço total da margem desde a Rua dos Andradas (Folha/IHU 2024), somando aterros do séc. XIX e XX — nêo só o do cais. Datas do cais: ptwiki Cais Mauá."
+      "obs": "'~300 m' é o avanço total da margem desde a Rua dos Andradas (Folha/IHU 2024), somando aterros do séc. XIX e XX — não só o do cais. Datas do cais: ptwiki Cais Mauá."
     },
     {
       "id": "gasometro-1928",
       "ano": 1928,
-      "data_exata": "15/11/1928 (inauguraçêo; pedra fundamental 16/04/1926)",
+      "data_exata": "15/11/1928 (inauguração; pedra fundamental 16/04/1926)",
       "titulo_curto_PT": "NASCE O GASÔMETRO",
       "legenda": "Usina do Gasômetro inaugurada: 20 mil kW e chaminé à beira do Guaíba",
       "local": {"nome": "Usina do Gasômetro", "lat": -30.0340842, "lon": -51.2410902, "coord_fonte": "OSM/Nominatim"},
@@ -81,7 +81,7 @@
       "numero_impacto": "20 MIL kW",
       "fontes": ["https://pt.wikipedia.org/wiki/Usina_do_Gas%C3%B4metro"],
       "confianca": "media",
-      "obs": "Fonte única (ptwiki, citando IPHAE). Era o 'novo Gasômetro' — havia geraçêo elétrica antes (CEERG 1923, usinas anteriores): nêo dizer que a cidade 'ganhou luz' em 1928. Altura da chaminé nêo verificada — nêo usar número de altura."
+      "obs": "Fonte única (ptwiki, citando IPHAE). Era o 'novo Gasômetro' — havia geração elétrica antes (CEERG 1923, usinas anteriores): não dizer que a cidade 'ganhou luz' em 1928. Altura da chaminé não verificada — não usar número de altura."
     },
     {
       "id": "enchente-1941",
@@ -99,7 +99,7 @@
     {
       "id": "muro-maua-1974",
       "ano": 1974,
-      "data_exata": "obra 1971–1974 (convênio DNOS–Estado–Prefeitura formalizado em 28/04/1973); conclusêo oficial 1974",
+      "data_exata": "obra 1971–1974 (convênio DNOS–Estado–Prefeitura formalizado em 28/04/1973); conclusão oficial 1974",
       "titulo_curto_PT": "O MURO CONTRA O RIO",
       "legenda": "Muro da Mauá: 2.647 m de concreto e 3 m de altura para nunca repetir 1941",
       "local": {"nome": "Avenida Mauá", "lat": -30.0265931, "lon": -51.2292419, "coord_fonte": "OSM/Nominatim"},
@@ -116,11 +116,11 @@
       "titulo_curto_PT": "O MUNDO VEM PRA CÁ",
       "legenda": "1º Fórum Social Mundial: delegados de mais de 100 países em Porto Alegre",
       "local": {"nome": "PUCRS (principal sede do FSM 2001 — confirmar)", "lat": -30.05778, "lon": -51.17444, "coord_fonte": "pt.wikipedia (PUCRS)"},
-      "recurso_visual": "linhas/arcos de conexêo saindo de POA para o globo",
+      "recurso_visual": "linhas/arcos de conexão saindo de POA para o globo",
       "numero_impacto": "117 PAÍSES",
       "fontes": ["https://pt.wikipedia.org/wiki/F%C3%B3rum_Social_Mundial", "https://siac.fpabramo.org.br/uploads/acervo/J_EM_TEMPO_2001_0320.pdf", "https://repositorio.ufmg.br/bitstream/1843/VCSA-6XYQDP/2/terceiro_capitulo.pdf"],
       "confianca": "media",
-      "obs": "Participantes divergem: 10–15 mil (ptwiki), 16 mil credenciados (Em Tempo), 18 mil (Conselho do FSM via UFMG). Países: 117 (Em Tempo) ou ~120. Datas: 25–30 (maioria) × 25–31. Sede na PUCRS nêo confirmada nas fontes lidas."
+      "obs": "Participantes divergem: 10–15 mil (ptwiki), 16 mil credenciados (Em Tempo), 18 mil (Conselho do FSM via UFMG). Países: 117 (Em Tempo) ou ~120. Datas: 25–30 (maioria) × 25–31. Sede na PUCRS não confirmada nas fontes lidas."
     },
     {
       "id": "enchente-2024",
@@ -133,7 +133,7 @@
       "numero_impacto": "5,37 M",
       "fontes": ["https://www.ihu.unisinos.br/643260-guaiba-alcancou-5-37m-na-enchente-de-maio-diz-servico-geologico-do-brasil-em-novo-estudo", "https://pt.wikipedia.org/wiki/Enchentes_no_Rio_Grande_do_Sul_em_2024", "https://prefeitura.poa.br/sites/default/files/usu_doc/noticias/2024/06/06/oficio_presidencia.pdf", "https://www.jornaldocomercio.com/geral/2024/05/1157029-exercito-instala-novas-marcacoes-de-onde-chegou-o-guaiba-no-cais.html"],
       "confianca": "alta",
-      "obs": "MECANISMO: o sistema (muro + diques) foi projetado para a cota ~6 m; 5,37 m ficou abaixo. A água entrou sobretudo por comportas sem manutençêo e casas de bombas que pararam — NêO dizer que 'passou por cima do muro' (fontes: https://ihu.unisinos.br/639233-negligencia-e-manejo-errado-das-comportas-pioraram-enchente-na-capital-entrevista-com-gino-gehling ; https://ihu.unisinos.br/639719-eu-nao-teria-aberto-as-comportas-diz-ex-diretor-do-dep-e-do-dmae). Cota: 5,37 m (SGB, marcas de cheia no Cais Mauá, estudo set/2024) × 5,35 m (régua Sema/ANA em tempo real) × 5,33 m (6/5, imprensa). Régua do Cais foi perdida. POA: 160.210 pessoas AFETADAS, 138 km² (~30% do território), 93.952 domicílios (ofício da Prefeitura, 06/06/2024, preliminar) — nêo há número oficial de desabrigados só de POA. RS: 183 mortes (DC 20/08/2024; 184 em abr/2025), ~2,4 milhões afetados, >442 mil fora de casa (~18 mil em abrigos + ~423 mil desalojados), 478 municípios."
+      "obs": "MECANISMO: o sistema (muro + diques) foi projetado para a cota ~6 m; 5,37 m ficou abaixo. A água entrou sobretudo por comportas sem manutenção e casas de bombas que pararam — NêO dizer que 'passou por cima do muro' (fontes: https://ihu.unisinos.br/639233-negligencia-e-manejo-errado-das-comportas-pioraram-enchente-na-capital-entrevista-com-gino-gehling ; https://ihu.unisinos.br/639719-eu-nao-teria-aberto-as-comportas-diz-ex-diretor-do-dep-e-do-dmae). Cota: 5,37 m (SGB, marcas de cheia no Cais Mauá, estudo set/2024) × 5,35 m (régua Sema/ANA em tempo real) × 5,33 m (6/5, imprensa). Régua do Cais foi perdida. POA: 160.210 pessoas AFETADAS, 138 km² (~30% do território), 93.952 domicílios (ofício da Prefeitura, 06/06/2024, preliminar) — não há número oficial de desabrigados só de POA. RS: 183 mortes (DC 20/08/2024; 184 em abr/2025), ~2,4 milhões afetados, >442 mil fora de casa (~18 mil em abrigos + ~423 mil desalojados), 478 municípios."
     }
   ],
   "reserva": [
@@ -142,26 +142,26 @@
       "ano": 1874,
       "data_exata": "14/04/1874",
       "titulo_curto_PT": "CHEGA O TREM",
-      "legenda": "1ª ferrovia do RS liga Porto Alegre a Sêo Leopoldo, terra dos colonos alemêes",
-      "local": {"nome": "Navegantes (estaçêo/zona da ferrovia)", "lat": -29.99888889, "lon": -51.20083333, "coord_fonte": "en.wikipedia (Navegantes)"},
-      "recurso_visual": "linha férrea se desenhando para o norte; casas surgindo ao longo dela (Navegantes/Sêo Joêo)",
+      "legenda": "1ª ferrovia do RS liga Porto Alegre a São Leopoldo, terra dos colonos alemêes",
+      "local": {"nome": "Navegantes (estação/zona da ferrovia)", "lat": -29.99888889, "lon": -51.20083333, "coord_fonte": "en.wikipedia (Navegantes)"},
+      "recurso_visual": "linha férrea se desenhando para o norte; casas surgindo ao longo dela (Navegantes/São João)",
       "numero_impacto": "33,7 KM",
       "fontes": ["https://www.jornaldocomercio.com/jornal-cidades/2024/04/1151256-os-150-anos-da-primeira-ferrovia-inaugurada-no-rio-grande-do-sul.html", "https://pt.wikipedia.org/wiki/Navegantes_(Porto_Alegre)"],
       "confianca": "media",
-      "obs": "Imigrantes alemêes (1824) foram para Sêo Leopoldo (chegada 25/07/1824, 39 pessoas), nêo para POA — nêo chamar de 'chegada dos alemêes a POA'. Extensêo a Novo Hamburgo em 1876."
+      "obs": "Imigrantes alemêes (1824) foram para São Leopoldo (chegada 25/07/1824, 39 pessoas), não para POA — não chamar de 'chegada dos alemêes a POA'. Extensão a Novo Hamburgo em 1876."
     },
     {
       "id": "praia-de-belas-1960",
       "ano": 1960,
-      "data_exata": "aterro concluído em 1960 (ptwiki); ampliaçêo por convênio de 1973; Parque Marinha inaugurado 1976 (UFRGS) ou 09/12/1978 (ptwiki)",
+      "data_exata": "aterro concluído em 1960 (ptwiki); ampliação por convênio de 1973; Parque Marinha inaugurado 1976 (UFRGS) ou 09/12/1978 (ptwiki)",
       "titulo_curto_PT": "TERRA ONDE ERA ÁGUA",
       "legenda": "Aterro Praia de Belas cria um bairro inteiro sobre o Guaíba após a cheia de 1941",
       "local": {"nome": "Parque Marinha do Brasil / Praia de Belas", "lat": -30.05694444, "lon": -51.23222222, "coord_fonte": "en.wikipedia (Marinha do Brasil Park)"},
-      "recurso_visual": "aterro avançando: margem sul empurrada ~4 km de extensêo",
+      "recurso_visual": "aterro avançando: margem sul empurrada ~4 km de extensão",
       "numero_impacto": "229 HA",
       "fontes": ["https://pt.wikipedia.org/wiki/Praia_de_Belas_(Porto_Alegre)", "https://seer.ufrgs.br/index.php/bgg/article/view/37982", "https://www.jornaldocomercio.com/colunas/pensar-a-cidade/2024/05/1153639-aterro-feito-em-porto-alegre-apos-cheia-de-1941-tambem-alagou.html"],
       "confianca": "media",
-      "obs": "229 ha = área aterrada no projeto Praia do Guaíba (artigo UFRGS/BGG). Ano exato do início do aterro nêo confirmado (década de 1950)."
+      "obs": "229 ha = área aterrada no projeto Praia do Guaíba (artigo UFRGS/BGG). Ano exato do início do aterro não confirmado (década de 1950)."
     }
   ]
 }

@@ -1,8 +1,8 @@
 // marcos.js — marcos históricos, árvores e cidade futura como malhas paramétricas (SimpleMeshLayer, deck.gl 9.0.38).
 // Carregar depois de deck.min.js. API em window.MARCOS (documentada em centro/DESIGN-PREDIOS.md).
-// Convenções: malha em METROS locais (x leste, y norte, z para cima), origem no centro do lote, no chêo.
+// Convenções: malha em METROS locais (x leste, y norte, z para cima), origem no centro do lote, no chão.
 // A fachada (frente) é construída olhando para −y; `rumo` (graus, horário a partir do norte) gira o prédio
-// de modo que a frente aponte para esse azimute. Alturas multiplicam `ez` (padrêo C.exb); z do chêo multiplica C.exz.
+// de modo que a frente aponte para esse azimute. Alturas multiplicam `ez` (padrão C.exb); z do chão multiplica C.exz.
 (function () {
 'use strict';
 const deck = window.deck;
@@ -17,7 +17,7 @@ const c255 = c => [Math.round(c[0] * 255), Math.round(c[1] * 255), Math.round(c[
 
 // ---------------------------------------------------------------- paleta (0..1) — ver DESIGN-PREDIOS.md
 const P = {
-  cal: hex('#EAE3D4'),        // parede caiada (nêo é branco puro: nêo estoura na luz)
+  cal: hex('#EAE3D4'),        // parede caiada (não é branco puro: não estoura na luz)
   calSombra: hex('#D8D0C0'),
   soco: hex('#8F8477'),       // embasamento de pedra
   pedra: hex('#A8A196'),      // adro, escadas, laje
@@ -27,11 +27,11 @@ const P = {
   ardosia: hex('#4A5560'),    // coruchéu, ferro pintado
   branco: hex('#F2EDE3'),     // molduras brancas (eclético)
   rosa: hex('#D8B4A2'),       // parede rosa-antigo (prefeitura eclética)
-  creme: hex('#E6CDB3'),      // parede da estaçêo
-  tijolo: hex('#8C3B2E'),     // molduras da estaçêo
+  creme: hex('#E6CDB3'),      // parede da estação
+  tijolo: hex('#8C3B2E'),     // molduras da estação
   telha: hex('#A9533A'), telha2: hex('#964832'), telhaSombra: hex('#7E3B27'), cumeeira: hex('#7E3C28'),
   testeira: hex('#7A5A48'), sofito: hex('#5E4A3E'),
-  vidro: hex('#26303A'),      // vêo escuro (janela)
+  vidro: hex('#26303A'),      // vão escuro (janela)
   veneziana: hex('#2F4A3B'),
   madeira: hex('#4A3324'),
   ferro: hex('#3A3F45'), zinco: hex('#9AA2A8'), zinco2: hex('#8A9298'),
@@ -45,7 +45,7 @@ const P = {
   leito: hex('#B9BCB8'), bonde: hex('#F2F4F5'), bondeFaixa: hex('#1F7A8C'), bondeVidro: hex('#2B3A44'),
   grama: hex('#5F9C4C'), caminho: hex('#D9CDB3'), agua: hex('#4B8FC2'), ciclovia: hex('#9B4A3B'),
   ocre: hex('#B3782A'),       // molduras ocre (foto da Coletânea) — queimado, distinto do amarelo de destaque
-  ocreParede: hex('#CFA34B'), // parede amarelo-ocre (estaçêo-castelo, corpo central da catedral)
+  ocreParede: hex('#CFA34B'), // parede amarelo-ocre (estação-castelo, corpo central da catedral)
   prata: hex('#CDD1D6'), prata2: hex('#A9AFB6'),   // cúpula "meia-laranja" de zinco
   verdeEscuro: hex('#4F6358'), vitral: hex('#3C7FA6'), bronze: hex('#6B5A3A'), claro: hex('#E8E4DA'),
   amb: hex('#6C67BD'),
@@ -97,12 +97,12 @@ class Malha {
     const ref = [cx, cy, z0], top = [apice[0], apice[1], apice[2]];
     for (let i = 0; i < n; i++) { const a = pol[i], b = pol[(i + 1) % n]; this.tri([a[0], a[1], z0], [b[0], b[1], z0], top, cor, ref); }
   }
-  // barra: caixa ao longo do segmento p0→p1 (3D), seçêo w (horizontal) × h (vertical), segmento no centro da seçêo
+  // barra: caixa ao longo do segmento p0→p1 (3D), seção w (horizontal) × h (vertical), segmento no centro da seção
   barra(p0, p1, w, h, cor) {
     let dx = p1[0] - p0[0], dy = p1[1] - p0[1], dz = p1[2] - p0[2]; const l = Math.hypot(dx, dy, dz) || 1; dx /= l; dy /= l; dz /= l;
     let sx = dy, sy = -dx, sz = 0; const sl = Math.hypot(sx, sy) || 1; sx /= sl; sy /= sl;   // lado horizontal
     if (Math.abs(dz) > 0.999) { sx = 1; sy = 0; }
-    const ux = sy * dz - sz * dy, uy = sz * dx - sx * dz, uz = sx * dy - sy * dx;             // "para cima" da seçêo
+    const ux = sy * dz - sz * dy, uy = sz * dx - sx * dz, uz = sx * dy - sy * dx;             // "para cima" da seção
     const v = (p, s, u) => [p[0] + sx * s + ux * u, p[1] + sy * s + uy * u, p[2] + sz * s + uz * u];
     const ref = [(p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2, (p0[2] + p1[2]) / 2];
     const a0 = v(p0, -w / 2, -h / 2), a1 = v(p0, w / 2, -h / 2), a2 = v(p0, w / 2, h / 2), a3 = v(p0, -w / 2, h / 2);
@@ -118,7 +118,7 @@ class Malha {
       const nx = n[i], ny = n[i + 1]; n[i] = c * nx - s * ny; n[i + 1] = s * nx + c * ny; }
     return this;
   }
-  // escala só o z (exagero vertical) com correçêo das normais
+  // escala só o z (exagero vertical) com correção das normais
   escalaZ(ez) {
     if (ez === 1) return this; const p = this.p, n = this.n;
     for (let i = 0; i < p.length; i += 3) { p[i + 2] *= ez; const nz = n[i + 2] / ez, l = Math.hypot(n[i], n[i + 1], nz) || 1; n[i] /= l; n[i + 1] /= l; n[i + 2] = nz / l; }
@@ -142,7 +142,7 @@ function faceMap(face, x0, x1, y0, y1) {
   return (u, v, d) => [x0 - d, u, v];
 }
 
-// polígono 2D (u,v) de um vêo, anti-horário: retângulo, com topo em arco (`arco`, meia-volta de 0 a π) ou círculo (`oculo`)
+// polígono 2D (u,v) de um vão, anti-horário: retângulo, com topo em arco (`arco`, meia-volta de 0 a π) ou círculo (`oculo`)
 function vaoPoli2(u, v0, w, h, forma) {
   if (forma === 'oculo') { const o = []; for (let i = 0; i < 12; i++) { const a = i / 12 * 2 * Math.PI; o.push([u + w / 2 * Math.cos(a), v0 + w / 2 + w / 2 * Math.sin(a)]); } return o; }
   const o = [[u - w / 2, v0], [u + w / 2, v0]];
@@ -201,13 +201,13 @@ function plataforma(M, F, PX0, PX1, PY0, PY1) {
       M.quad([PX0 + .5, yb, zb - .12], [PX1 - .5, yb, zb - .12], [PX1 - .5, yb, zb], [PX0 + .5, yb, zb], P.ferro, [0, PY0, zb]);
       for (let x = PX0 + 2; x < PX1 - .5; x += 1.9) M.barra([x, ya, za + .02], [x, yb, zb + .02], .09, .09, esc(P.zinco, .8)); } }
 }
-// polígono "engordado" para a moldura: afasta cada vértice do centro do vêo
+// polígono "engordado" para a moldura: afasta cada vértice do centro do vão
 function engorda(pol, m) {
   let cx = 0, cy = 0; for (const p of pol) { cx += p[0]; cy += p[1]; } cx /= pol.length; cy /= pol.length;
-  // para retângulos/arcos a expansêo radial fica torta; usa expansêo por eixo (|dx|,|dy|) + m
+  // para retângulos/arcos a expansão radial fica torta; usa expansão por eixo (|dx|,|dy|) + m
   return pol.map(([x, y]) => [x + Math.sign(x - cx) * m, y + Math.sign(y - cy) * m]);
 }
-// VêO (porta/janela) numa face: moldura em relevo (anel) + folha escura recuada em relaçêo à moldura
+// VêO (porta/janela) numa face: moldura em relevo (anel) + folha escura recuada em relação à moldura
 // opts: {forma:'reta'|'arco'|'oculo', moldura: cor, folha: cor, sal: saliência da moldura, mb: largura da moldura, pane: saliência da folha}
 function vao(M, face, x0, x1, y0, y1, u, v0, w, h, opts) {
   const f = faceMap(face, x0, x1, y0, y1), sal = opts.sal ?? 0.14, mb = opts.mb ?? 0.18, pane = opts.pane ?? 0.05;
@@ -223,7 +223,7 @@ function vao(M, face, x0, x1, y0, y1, u, v0, w, h, opts) {
   M.poli(I.map(p => f(p[0], p[1], pane)), cf, refAtras);                                                      // folha
   if (opts.peitoril) M.barra(f(u - w / 2 - mb - .05, v0 - .02, sal), f(u + w / 2 + mb + .05, v0 - .02, sal), .12, .1, opts.moldura || P.azul); // soleira/peitoril
 }
-// SACADA (balcêo) sob um vêo da face: laje + guarda-corpo de ferro
+// SACADA (balcão) sob um vão da face: laje + guarda-corpo de ferro
 function sacada(M, face, x0, x1, y0, y1, u, v0, w, cor) {
   const f = faceMap(face, x0, x1, y0, y1), prof = .9, lw = w + .7, ref = f(u, v0 - .3, prof / 2);
   const q = (a, b, c, d) => M.quad(a, b, c, d, cor, ref);
@@ -235,7 +235,7 @@ function sacada(M, face, x0, x1, y0, y1, u, v0, w, cor) {
   q(p(u - lw / 2, prof, z0), p(u + lw / 2, prof, z0), p(u + lw / 2, prof, z1), p(u - lw / 2, prof, z1));
   q(p(u - lw / 2, 0, z0), p(u - lw / 2, 0, z1), p(u - lw / 2, prof, z1), p(u - lw / 2, prof, z0));
   q(p(u + lw / 2, 0, z0), p(u + lw / 2, prof, z0), p(u + lw / 2, prof, z1), p(u + lw / 2, 0, z1));
-  // guarda-corpo: 3 montantes + corrimêo + barra média
+  // guarda-corpo: 3 montantes + corrimão + barra média
   const h = .95, fe = P.ferro;
   for (const uu of [u - lw / 2 + .05, u, u + lw / 2 - .05]) M.barra(p(uu, prof - .05, z1), p(uu, prof - .05, z1 + h), .06, .06, fe);
   M.barra(p(u - lw / 2, prof - .05, z1 + h), p(u + lw / 2, prof - .05, z1 + h), .07, .06, fe);
@@ -252,24 +252,24 @@ function faixasTelha(M, e0, e1, r1, r0, cor, cor2, ref, passo = .85) {
     const c = (i % 2) ? cor2 : cor;
     M.quad(a0, a1, m1, m0, esc(c, .82), ref); M.quad(m0, m1, b1, b0, c, ref); }
 }
-// TELHADO DE 2 ÁGUAS: cumeeira paralela a x (eixo 'x') ou a y (eixo 'y'); beiral b; inclinaçêo ang (graus)
+// TELHADO DE 2 ÁGUAS: cumeeira paralela a x (eixo 'x') ou a y (eixo 'y'); beiral b; inclinação ang (graus)
 // retorna {alt} (altura da cumeeira acima de z0)
 function telhado2(M, x0, x1, y0, y1, z0, ang, b, eixo, cores, dz = 0) {
   if (eixo === 'y') { // constrói girado 90° e devolve
     const T = new Malha(), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     const r = telhado2(T, cy - (y1 - y0) / 2, cy + (y1 - y0) / 2, cx - (x1 - x0) / 2, cx + (x1 - x0) / 2, z0, ang, b, 'x', cores, dz);
-    // troca x↔y (os intervalos passados já estêo centrados em cy/cx); as normais trocam junto, as faces continuam corretas
+    // troca x↔y (os intervalos passados já estão centrados em cy/cx); as normais trocam junto, as faces continuam corretas
     const p = T.p, n = T.n; for (let i = 0; i < p.length; i += 3) { const x = p[i], y = p[i + 1]; p[i] = y; p[i + 1] = x; const nx = n[i], ny = n[i + 1]; n[i] = ny; n[i + 1] = nx; }
     M.junta(T); return r;
   }
-  const t = Math.tan(ang * rad), esp = .2, bg = b * .6;   // bg = beiral no oitêo
+  const t = Math.tan(ang * rad), esp = .2, bg = b * .6;   // bg = beiral no oitão
   const ya = y0 - b, yb = y1 + b, xa = x0 - bg, xb = x1 + bg, ym = (y0 + y1) / 2;
   const ze = z0 + .1 - b * t + dz, zr = z0 + .1 + (y1 - y0) / 2 * t + dz;
   const ref = [(x0 + x1) / 2, ym, z0 - 3 + dz];
   const C = cores;
   faixasTelha(M, [xa, ya, ze], [xb, ya, ze], [xb, ym, zr], [xa, ym, zr], C.telha, C.telha2, ref);
   faixasTelha(M, [xb, yb, ze], [xa, yb, ze], [xa, ym, zr], [xb, ym, zr], C.telha, C.telha2, ref);
-  // testeiras (beiral) e tábuas de oitêo; sofito
+  // testeiras (beiral) e tábuas de oitão; sofito
   const refc = [(x0 + x1) / 2, ym, zr - 1 + dz];
   M.quad([xa, ya, ze - esp], [xb, ya, ze - esp], [xb, ya, ze], [xa, ya, ze], C.testeira, refc);
   M.quad([xb, yb, ze - esp], [xa, yb, ze - esp], [xa, yb, ze], [xb, yb, ze], C.testeira, refc);
@@ -321,7 +321,7 @@ function corpo(M, x0, x1, y0, y1, z0, z1, o) {
   if (o.cornija) { const h = o.cornija, e = .12; M.caixa(x0 - e, x1 + e, y0 - e, y1 + e, z1 - h, z1, { lado: o.corCornija || cm, topo: esc(cp, .9), fundo: o.corCornija || cm }); }
   if (o.beiral) { const h = o.beiral, e = .02, zc = z1 - (o.cornija || 0); M.caixa(x0 - e, x1 + e, y0 - e, y1 + e, zc - h, zc, { lado: esc(cp, .8), topo: cp, fundo: cp }); }   // sombra do beiral na parede
 }
-// fases da construçêo a partir do progresso k (0..1)
+// fases da construção a partir do progresso k (0..1)
 function fases(k) {
   return { laje: ease(k / .12), paredes: ease((k - .10) / .58), telhado: ease((k - .66) / .24), coroa: ease((k - .86) / .14), k };
 }
@@ -336,7 +336,7 @@ ARQ.casa = (m, F, cor) => {
   if (F.laje > 0) M.caixa(x0 - .3, x1 + .3, y0 - .3, y1 + .3, 0, .25 * F.laje, P.pedra);
   const hp = pe * F.paredes; if (hp <= .02) return { M, alt: .3, sombra: 0 };
   corpo(M, x0, x1, y0, y1, 0, hp, { parede: cp, moldura: cm, soco: .55, cunhal: .4, cornija: F.paredes >= 1 ? .22 : 0, beiral: F.paredes >= 1 ? .4 : 0 });
-  // vêos da frente: porta à esquerda, janelas no resto (só os que cabem na parede já erguida)
+  // vãos da frente: porta à esquerda, janelas no resto (só os que cabem na parede já erguida)
   const vaos = []; let u = x0 + 1.2; vaos.push({ u, w: 1.1, h: 2.3, v0: .08, porta: true }); u += 2.2;
   while (u < x1 - .9) { vaos.push({ u, w: 1.0, h: 1.45, v0: 1.0 }); u += 2.1; }
   for (const v of vaos) if (v.v0 + v.h + .2 <= hp) vao(M, 'S', x0, x1, y0, y1, v.u, v.v0, v.w, v.h, v.porta ? { moldura: cm, folha: P.madeira } : { moldura: cm, folha: P.veneziana, peitoril: true });
@@ -367,8 +367,8 @@ ARQ.sobrado = (m, F, cor) => {
   return { M, alt, sombra: hp };
 };
 
-// IGREJA colonial luso-brasileira: nave com 2 águas (cumeeira perpendicular à fachada), frontêo com óculo e cruz, torre(s) com cúpula ou coruchéu, sacristia, adro
-// m.torre_lado: 'direita' (padrêo: à direita de quem olha a fachada — Matriz de Itaguaí) | 'esquerda'; m.torres: 1|2; m.coroa: 'cupula' (padrêo) | 'piramide'
+// IGREJA colonial luso-brasileira: nave com 2 águas (cumeeira perpendicular à fachada), frontão com óculo e cruz, torre(s) com cúpula ou coruchéu, sacristia, adro
+// m.torre_lado: 'direita' (padrão: à direita de quem olha a fachada — Matriz de Itaguaí) | 'esquerda'; m.torres: 1|2; m.coroa: 'cupula' (padrão) | 'piramide'
 ARQ.igreja = (m, F, cor) => {
   const M = new Malha(), larg = m.larg || 12, comp = m.comp || 28, pe = m.pe || 10, torres = m.torres ?? 1, tl = m.torre_m || 4.6, tAlt = m.torre_alt || 21, coroa = m.coroa || 'cupula';
   const x0 = -larg / 2, x1 = larg / 2, y0 = -comp / 2, y1 = comp / 2, cm = cor.moldura, cp = cor.parede || P.cal;
@@ -377,7 +377,7 @@ ARQ.igreja = (m, F, cor) => {
   if (F.laje > 0) { M.caixa(x0 - 3, x1 + 3, y0 - 9, y0 + .5, 0, .18 * F.laje, P.pedra); M.caixa(x0 - .3, x1 + .3, y0 - .3, y1 + .3, 0, .3 * F.laje, P.pedra); }
   const hp = pe * F.paredes; if (hp <= .02) return { M, alt: .4, sombra: 0 };
   corpo(M, x0, x1, y0, y1, 0, hp, { parede: cp, moldura: cm, soco: .8, cunhal: .6, cornija: F.paredes >= 1 ? .35 : 0, beiral: F.paredes >= 1 ? .5 : 0 });
-  // vêos da fachada: porta central em arco, 2 janelas laterais, 3 janelas do coro, óculo
+  // vãos da fachada: porta central em arco, 2 janelas laterais, 3 janelas do coro, óculo
   const pw = 2.4, ph = 4.6;
   if (.1 + ph + .2 <= hp) vao(M, 'S', x0, x1, y0, y1, 0, .1, pw, ph, { moldura: cm, folha: P.madeira, forma: 'arco', sal: .22, mb: .3 });
   for (const u of [-larg * .3, larg * .3]) if (1.2 + 2.6 + .2 <= hp) vao(M, 'S', x0, x1, y0, y1, u, 1.2, 1.4, 2.6, { moldura: cm, folha: P.veneziana, forma: 'arco', peitoril: true });
@@ -424,7 +424,7 @@ ARQ.igreja = (m, F, cor) => {
 // ESTAÇêO ferroviária: prédio baixo de 4 águas com beiral largo, plataforma, cobertura metálica em colunas de ferro, linha com dormentes e trilhos
 ARQ.estacao = (m, F, cor) => {
   const M = new Malha(), larg = m.larg || 24, comp = m.comp || 9, pe = m.pe || 4.6, x0 = -larg / 2, x1 = larg / 2, y0 = -comp / 2, y1 = comp / 2;
-  const cm = cor.moldura || P.tijolo, cp = cor.parede || P.creme, pl = m.plataforma || 18;   // plataforma: extensêo além do prédio, de cada lado
+  const cm = cor.moldura || P.tijolo, cp = cor.parede || P.creme, pl = m.plataforma || 18;   // plataforma: extensão além do prédio, de cada lado
   const PX0 = x0 - pl, PX1 = x1 + pl, PY0 = y1, PY1 = y1 + 4.2;                              // plataforma atrás (+y)
   if (F.laje > 0) M.caixa(x0 - .3, x1 + .3, y0 - .3, y1 + .3, 0, .25 * F.laje, P.pedra);
   plataforma(M, F, PX0, PX1, PY0, PY1);
@@ -472,8 +472,8 @@ ARQ.estacao_castelo = (m, F, cor) => {
   return { M, alt, sombra: hpT };
 };
 
-// CHAFARIZ (1847): "pequena casa" ~3×3 m, frontêo triangular com cornija na fachada, arco pleno grande fechado em pedra com saídas de água,
-// tanque retangular de pedra embaixo; branco com pilastras, frontêo e moldura do arco em cinza/verde-escuro; laterais com vêos abertos
+// CHAFARIZ (1847): "pequena casa" ~3×3 m, frontão triangular com cornija na fachada, arco pleno grande fechado em pedra com saídas de água,
+// tanque retangular de pedra embaixo; branco com pilastras, frontão e moldura do arco em cinza/verde-escuro; laterais com vãos abertos
 ARQ.chafariz = (m, F, cor) => {
   const M = new Malha(), larg = m.larg || 3.2, comp = m.comp || 3.0, pe = m.pe || 3.2, x0 = -larg / 2, x1 = larg / 2, y0 = -comp / 2, y1 = comp / 2;
   const cp = cor.parede || P.branco, cm = cor.moldura || P.verdeEscuro;
@@ -540,7 +540,7 @@ ARQ.claustro = (m, F, cor) => {
   return { M, alt, sombra: hp };
 };
 
-// MODERNO (Patronato Sêo José, 1968): 3 pavimentos sobre muro de pedra, faixas horizontais de janelas, cobogós no 1º andar,
+// MODERNO (Patronato São José, 1968): 3 pavimentos sobre muro de pedra, faixas horizontais de janelas, cobogós no 1º andar,
 // pilares aparentes, lajes salientes, terraço com volume e estátua de santo (m.estatua). Claro, concreto nos pilares.
 ARQ.moderno = (m, F, cor) => {
   const M = new Malha(), larg = m.larg || 22, comp = m.comp || 12, andares = m.andares || 3, pe = m.pe || 3.3, H = andares * pe + .3;
@@ -651,7 +651,7 @@ ARQ.coreto = (m, F, cor) => {
   return { M, alt, sombra: 1 + hc };
 };
 
-// GENÉRICO: casarêo/galpêo de 4 águas (usa o sobrado com 1 andar e sem sacadas)
+// GENÉRICO: casarão/galpão de 4 águas (usa o sobrado com 1 andar e sem sacadas)
 ARQ.casarao = (m, F, cor) => ARQ.sobrado({ ...m, andares: m.andares || 1, sacadas: false }, F, cor);
 
 // ---- futuro
@@ -759,7 +759,7 @@ const malhaUnidade = (tipo, extra = {}) => { const ch = `unid|${tipo}|${JSON.str
 // ---------------------------------------------------------------- geometria auxiliar
 const M_LAT = 111320;
 const mLon = lat => M_LAT * Math.cos(lat * rad);
-// sombra no chêo: casco convexo da base ∪ base deslocada pela luz (altura h)
+// sombra no chão: casco convexo da base ∪ base deslocada pela luz (altura h)
 function sombraPoli(m, larg, comp, h, luz) {
   const th = (180 - (m.rumo ?? 180)) * rad, c = Math.cos(th), s = Math.sin(th);
   const dx = -luz[0] / luz[2] * h, dy = -luz[1] / luz[2] * h, pts = [];
@@ -800,7 +800,7 @@ function tDoAno(C, ano) {
   return Infinity;
 }
 const dentroJ = (t, j) => !!j && j.some(([a, b]) => t >= a && t <= b);
-// caminho [[lon,lat,z?],...] → funçêo s (m) → {p:[lon,lat,z], yaw}
+// caminho [[lon,lat,z?],...] → função s (m) → {p:[lon,lat,z], yaw}
 function aoLongo(caminho) {
   const cum = [0], m = []; for (let i = 1; i < caminho.length; i++) { const a = caminho[i - 1], b = caminho[i], kx = mLon((a[1] + b[1]) / 2);
     const dx = (b[0] - a[0]) * kx, dy = (b[1] - a[1]) * M_LAT; m.push([dx, dy]); cum.push(cum[i - 1] + Math.hypot(dx, dy)); }
@@ -826,7 +826,7 @@ function camadas(t, ano, C, D, opts = {}) {
   // --- pisos (praças, adros) e ruas desenhadas
   for (const p of (C.pisos || [])) { if (ano < (p.ano ?? -1e9) || t < (p.t0 ?? -1) || t > (p.t1 ?? 1e9)) continue;
     L.push(new deck.SolidPolygonLayer({ id: 'piso-' + p.id, data: [p], getPolygon: d => d.poligono.map(q => [q[0], q[1], (q[2] ?? p.z ?? 0) * EXZ + .05]), getFillColor: p.cor || [160, 154, 142], material: false, extensions: ext })); }
-  // ruas numa camada só (versêo centro: ~2.500 trechos); cada rua aparece no seu ano (fade de 3 anos) — data em ordem: calçadas antes do asfalto
+  // ruas numa camada só (versão centro: ~2.500 trechos); cada rua aparece no seu ano (fade de 3 anos) — data em ordem: calçadas antes do asfalto
   if (C.ruas && C.ruas.length) {
     const ra = Math.round(ano * 4) / 4;
     L.push(new deck.PathLayer({ id: 'ruas', data: C.ruas, getPath: d => d._p || (d._p = d.caminho.map(q => [q[0], q[1], (q[2] ?? d.z ?? 0) * EXZ + .08])),
@@ -835,7 +835,7 @@ function camadas(t, ano, C, D, opts = {}) {
   // --- marcos
   for (const m of (C.marcos || [])) {
     if (m._t0 === undefined) { m._t0 = m.t0 ?? tDoAno(C, m.ano ?? -1e9);
-      const ate = m.ate ?? m.some_ano; m._t1 = ate !== undefined ? tDoAno(C, ate) : Infinity;                    // `ate`/`some_ano`: desmonta em `desmonta` s (padrêo 2) a partir do ano
+      const ate = m.ate ?? m.some_ano; m._t1 = ate !== undefined ? tDoAno(C, ate) : Infinity;                    // `ate`/`some_ano`: desmonta em `desmonta` s (padrão 2) a partir do ano
       m._dura = m.pronto !== undefined ? Math.max(.5, tDoAno(C, m.pronto) - m._t0) : (m.dura || 3); }           // `pronto`: a obra vai do t do `ano` ao t do `pronto`
     let k = m.k !== undefined ? m.k : m.sempre ? 1 : clamp01((t - m._t0) / m._dura);
     if (t > m._t1) k = Math.min(k, 1 - clamp01((t - m._t1) / (m.desmonta || 2)));
@@ -870,7 +870,7 @@ function camadas(t, ano, C, D, opts = {}) {
         if (e.bonde !== false && k > .5) { const s = (t - Fz.t0) * (e.vel || 7), a = e._ao.em(s), u = malhaUnidade('bonde', { comp: e.comp || 24 });
           e._bd = e._bd || [{}];
           L.push(new deck.SimpleMeshLayer({ id: id + '-bonde', data: e._bd, mesh: u, getPosition: [a.p[0], a.p[1], z + .15], getOrientation: [0, a.yaw, 0], getColor: BRANCO, material: MAT, updateTriggers: { getPosition: s, getOrientation: s } }));
-          sombras.push({ p: sombraPoli({ lon: a.p[0], lat: a.p[1], rumo: 180 - a.yaw }, e.comp || 24, 2.6, 3, luz).map(q => [q[0], q[1], z + .04]), a: 60 }); }   // rumo = 180 − yaw: mesma rotaçêo da malha
+          sombras.push({ p: sombraPoli({ lon: a.p[0], lat: a.p[1], rumo: 180 - a.yaw }, e.comp || 24, 2.6, 3, luz).map(q => [q[0], q[1], z + .04]), a: 60 }); }   // rumo = 180 − yaw: mesma rotação da malha
       } else {
         const u = malhaUnidade(e.tipo, { larg: e.larg, comp: e.comp, andares: e.andares, pe: e.pe, solar: e.solar, cor: e.cor });
         e._data = e._data || [e];
@@ -902,7 +902,7 @@ function arvoresCamadas(L, id, lista, kFixo, EXZ, zDe, kDe, trig) {
       getScale: a => { const k = kFixo ?? kDe(a), s = (a.esc || 1) * Math.max(.001, k); return [s, s, s]; }, getOrientation: a => [0, a.giro || 0, 0], getColor: a => a.tinta || BRANCO, material: MAT,
       updateTriggers: { getScale: kFixo ?? trig } })); }
 }
-// elevaçêo (m) do chêo em lon/lat a partir de D.elev (carregaElev)
+// elevação (m) do chão em lon/lat a partir de D.elev (carregaElev)
 function elevEm(D, lon, lat) {
   const E = D.elev, [W, S, Ea, N] = E.bbox, x = Math.max(0, Math.min(E.w - 1.001, (lon - W) / (Ea - W) * E.w)), y = Math.max(0, Math.min(E.h - 1.001, (N - lat) / (N - S) * E.h));
   const xi = x | 0, yi = y | 0, fx = x - xi, fy = y - yi, v = (i, j) => { const o = ((yi + j) * E.w + xi + i) * 4; return E.d[o] * 256 + E.d[o + 1] + E.d[o + 2] / 256 - 32768; };

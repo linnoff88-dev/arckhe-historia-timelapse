@@ -3,8 +3,8 @@
     "gerado_em": "2026-10-22",
     "bandeiras_disponiveis": ["portugal.svg", "reino.svg", "imperio.svg", "imperio2.svg", "republica.svg", "brasil.svg", "espanha.svg"],
     "arquivos_bandeira": "bandeira_arquivo usa SÓ os arquivos locais de motor/assets/bandeiras/ (mesmas chaves de REGIMES_BR em scripts/gerar_cena.py: … → republica 1889.87 → brasil 1960). Para Brasília (vídeo 1956–hoje) só entram republica.svg (1956–1960) e brasil.svg (1960 em diante). Nada foi baixado.",
-    "convencao_ano_decimal": "Como no Rio: 1960.3 = 21/04/1960 (inauguraçêo). 1956.72 = 19/09/1956; 1959.7 = 12/09/1959; 1964.25 = 31/03/1964; 1985.2 = 15/03/1985; 1987.93 = 07/12/1987; 1988.76 = 05/10/1988; 1990.2 = 14/03/1990.",
-    "coincidencia": "A bandeira troca para brasil.svg em 1960, o ano da inauguraçêo de Brasília — o motor já faz isso sozinho."
+    "convencao_ano_decimal": "Como no Rio: 1960.3 = 21/04/1960 (inauguração). 1956.72 = 19/09/1956; 1959.7 = 12/09/1959; 1964.25 = 31/03/1964; 1985.2 = 15/03/1985; 1987.93 = 07/12/1987; 1988.76 = 05/10/1988; 1990.2 = 14/03/1990.",
+    "coincidencia": "A bandeira troca para brasil.svg em 1960, o ano da inauguração de Brasília — o motor já faz isso sozinho."
   },
   "regimes": [
     {
@@ -36,7 +36,7 @@
       "fonte": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira",
       "fontes_extra": ["https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964"],
       "confianca": "alta",
-      "obs": "Infobox da ptwiki: 'Golpe de Estado 31 de março–1 de abril de 1964' e 'Nova República 15 de março de 1985'. Faixa de texto, nêo troca bandeira. Em Brasília: a Ponte Costa e Silva (1976) foi inaugurada por Geisel com o nome de outro presidente da ditadura (ptwiki Ponte Honestino Guimarêes)."
+      "obs": "Infobox da ptwiki: 'Golpe de Estado 31 de março–1 de abril de 1964' e 'Nova República 15 de março de 1985'. Faixa de texto, não troca bandeira. Em Brasília: a Ponte Costa e Silva (1976) foi inaugurada por Geisel com o nome de outro presidente da ditadura (ptwiki Ponte Honestino Guimarêes)."
     }
   ],
   "extras_hud": {
@@ -58,15 +58,15 @@
         "data": "19/09/1956 (Lei 2.874 cria a Novacap)",
         "fonte": "https://pt.wikipedia.org/wiki/Companhia_Urbanizadora_da_Nova_Capital",
         "fontes_extra": ["https://ipe.df.gov.br/documents/d/ipedf/estudo-urbano-ambiental-plano-piloto-pdf"],
-        "obs": "ptwiki Novacap: 'fundada em 19 de setembro de 1956, mediante aprovaçêo da Lei nº 2874/1956 sancionada pelo presidente Juscelino Kubitschek'. 1957: plano de Lúcio Costa vence o concurso (IPEDF)."
+        "obs": "ptwiki Novacap: 'fundada em 19 de setembro de 1956, mediante aprovação da Lei nº 2874/1956 sancionada pelo presidente Juscelino Kubitschek'. 1957: plano de Lúcio Costa vence o concurso (IPEDF)."
       },
       {
         "de": 1960.3,
         "ate": null,
         "nome": "CAPITAL DA REPÚBLICA",
-        "data": "21/04/1960 (inauguraçêo de Brasília)",
+        "data": "21/04/1960 (inauguração de Brasília)",
         "fonte": "https://ipe.df.gov.br/documents/d/ipedf/estudo-urbano-ambiental-plano-piloto-pdf",
-        "obs": "IPEDF: '21 de abril de 1960: Inauguraçêo de Brasília'. No mesmo dia o Rio vira Estado da Guanabara (regimes.json do Rio)."
+        "obs": "IPEDF: '21 de abril de 1960: Inauguração de Brasília'. No mesmo dia o Rio vira Estado da Guanabara (regimes.json do Rio)."
       }
     ],
     "linhas_opcionais": [
@@ -76,16 +76,16 @@
         "data": "07/12/1987",
         "fonte": "https://pt.wikipedia.org/wiki/Bras%C3%ADlia",
         "fontes_extra": ["https://ipe.df.gov.br/documents/d/ipedf/estudo-urbano-ambiental-sudoeste-octogonal-pdf", "https://pt.wikipedia.org/wiki/Plano_Piloto_de_Bras%C3%ADlia"],
-        "obs": "ptwiki Brasília: 'Patrimônio Mundial pela UNESCO, desde 7 de dezembro de 1987'; IPEDF Sudoeste: 'em 7 de dezembro [de 1987] a poligonal de preservaçêo… foi inscrita pela UNESCO'. A página da UNESCO (whc.unesco.org/en/list/445) bloqueou o acesso (Cloudflare) — nêo conferida.",
+        "obs": "ptwiki Brasília: 'Patrimônio Mundial pela UNESCO, desde 7 de dezembro de 1987'; IPEDF Sudoeste: 'em 7 de dezembro [de 1987] a poligonal de preservação… foi inscrita pela UNESCO'. A página da UNESCO (whc.unesco.org/en/list/445) bloqueou o acesso (Cloudflare) — não conferida.",
         "confianca": "alta"
       },
       {
         "ano": 1988.76,
         "texto": "AUTONOMIA POLÍTICA DO DF",
-        "data": "05/10/1988 (Constituiçêo)",
+        "data": "05/10/1988 (Constituição)",
         "fonte": "https://pt.wikipedia.org/wiki/Distrito_Federal_(Brasil)",
         "fontes_extra": ["https://pt.wikipedia.org/wiki/C%C3%A2mara_Legislativa_do_Distrito_Federal"],
-        "obs": "ptwiki DF: a Constituiçêo de 1988 aprovou a autonomia política do DF, com eleições diretas para governador, vice e 24 deputados distritais. A data 05/10/1988 é a da promulgaçêo (nêo citada nas páginas lidas — conferir se for para a tela).",
+        "obs": "ptwiki DF: a Constituição de 1988 aprovou a autonomia política do DF, com eleições diretas para governador, vice e 24 deputados distritais. A data 05/10/1988 é a da promulgação (não citada nas páginas lidas — conferir se for para a tela).",
         "confianca": "media"
       },
       {
@@ -93,7 +93,7 @@
         "texto": "1ª ELEIÇêO PARA GOVERNADOR E CÂMARA LEGISLATIVA",
         "data": "outubro de 1990 (posse da 1ª legislatura em 1º/01/1991)",
         "fonte": "https://pt.wikipedia.org/wiki/C%C3%A2mara_Legislativa_do_Distrito_Federal",
-        "obs": "ptwiki CLDF: 'suas primeiras eleições ocorreram em outubro de 1990'; 'Em outubro de 1990, os eleitores do DF foram às urnas para eleger, pela primeira vez, seus representantes locais, bem como o governador'; 24 parlamentares empossados em 1º de [janeiro de 1991]. Divergência: ptwiki DF diz que o 1º governador eleito, Joaquim Roriz, teve 'mandato de 1988 a 1990' (ver RESUMO-POP.md). Até 1991 o Senado legislava pelo DF (Comissêo do DF, 1961–1991).",
+        "obs": "ptwiki CLDF: 'suas primeiras eleições ocorreram em outubro de 1990'; 'Em outubro de 1990, os eleitores do DF foram às urnas para eleger, pela primeira vez, seus representantes locais, bem como o governador'; 24 parlamentares empossados em 1º de [janeiro de 1991]. Divergência: ptwiki DF diz que o 1º governador eleito, Joaquim Roriz, teve 'mandato de 1988 a 1990' (ver RESUMO-POP.md). Até 1991 o Senado legislava pelo DF (Comissão do DF, 1961–1991).",
         "confianca": "media"
       },
       {

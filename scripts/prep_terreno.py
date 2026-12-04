@@ -2,7 +2,7 @@
 
 Entrada: dl/dem_*.tif (Copernicus GLO-30, 1"), dados/brutos/agua.geojson
 Saída em cidades/<id>/assets/: elev.png (Terrarium), textura.jpg, regiao.jpg (satélite regional), terreno.json (bbox, tamanhos, janela regional)
-         dados/chao.npy (altitude do chêo em metros, grade do elev.png, para apoiar os prédios)
+         dados/chao.npy (altitude do chão em metros, grade do elev.png, para apoiar os prédios)
 Uso: CIDADE=<id> .venv/bin/python -I scripts/prep_terreno.py
 """
 import json
@@ -129,7 +129,7 @@ def main():
     dsm = mosaico()
     h, w = dsm.shape
     agua = mascara_agua(h, w, 1) | mar(dsm)
-    # chêo aproximado: abertura morfológica tira prédios e copas (~150 m), depois suaviza
+    # chão aproximado: abertura morfológica tira prédios e copas (~150 m), depois suaviza
     chao = ndimage.grey_opening(dsm, size=(5, 5))
     chao = ndimage.grey_closing(chao, size=(7, 7))   # fecha covas (açudes, cavas) que viram poços escuros
     chao = ndimage.gaussian_filter(chao, 1.2)
@@ -178,12 +178,12 @@ def main():
         for msk in (aguaT, ~aguaT):
             alvo = rec[msk].mean(0); atual = img[msk].mean(0)
             img = np.where(msk[..., None], img * (alvo / np.maximum(atual, 1)), img)
-    if CFG.get("cor_alvo_bm"):   # opcional: média de terra/água = pixels verdes/azuis do Blue Marble da regiêo (nêo depende do encaixe da máscara)
+    if CFG.get("cor_alvo_bm"):   # opcional: média de terra/água = pixels verdes/azuis do Blue Marble da região (não depende do encaixe da máscara)
         from PIL import Image as _I
         _I.MAX_IMAGE_PIXELS = None
         sat = np.asarray(_I.open(f"{ASSETS}/regiao.jpg").convert("RGB")).astype(np.float32)
         verde = (sat[..., 1] > sat[..., 2] + 8) & (sat[..., 1] > 40)
-        rw, rs, re_, rn = rb   # água: mar do satélite DENTRO do recorte (perto da costa), nêo o oceano fundo da regiêo
+        rw, rs, re_, rn = rb   # água: mar do satélite DENTRO do recorte (perto da costa), não o oceano fundo da região
         sx0, sx1 = int((W - rw) / (re_ - rw) * sat.shape[1]), int((E - rw) / (re_ - rw) * sat.shape[1])
         sy0, sy1 = int((rn - N) / (rn - rs) * sat.shape[0]), int((rn - S) / (rn - rs) * sat.shape[0])
         rec = sat[sy0:sy1, sx0:sx1].reshape(-1, 3); azul = rec[rec[:, 2] > rec[:, 1] + 8]

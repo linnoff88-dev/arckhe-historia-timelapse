@@ -1,6 +1,6 @@
-"""Monta cidades/itaguai/roteiro.json a partir de dados/pesquisa/eventos.json + direçêo visual de cada evento.
-Vídeo SEM narraçêo: o cartêo conta a história (título, número de impacto, legenda, detalhe, fonte).
-Padrêo copiado de cidades/floripa/roteiro_floripa.py (aprovado em 22/10/2026).
+"""Monta cidades/itaguai/roteiro.json a partir de dados/pesquisa/eventos.json + direção visual de cada evento.
+Vídeo SEM narração: o cartão conta a história (título, número de impacto, legenda, detalhe, fonte).
+Padrão copiado de cidades/floripa/roteiro_floripa.py (aprovado em 22/10/2026).
 Uso: python3 cidades/itaguai/roteiro_itaguai.py"""
 import json
 import math
@@ -79,7 +79,7 @@ blocos = [
     bloco("tupinambas", [1500, 1500], C0, BAIA, 9.5, numero="SÉC. XVI", titulo="A terra dos <b>tupinambás</b>", pulso_r=2500),
     bloco("nome-tupi", [1500, 1500], BAIA, CENTRO_L, 9.0, numero="ITÁ · KÛÁ · 'Y", titulo="Itaguaí, nome <b>tupi</b>"),
     bloco("sesmaria-1556", [1500, 1556, 1557], CENTRO_L, SANTACRUZ, 8.5, pulo=1.5, destaque=2,
-          frota={"de": [-43.62, -23.06], "para": [-43.70, -22.96], "n": 1, "r": 110, "dura": 6, "rotulo": "Cristóvêo Monteiro", "sub": "1556 · sesmaria"}),
+          frota={"de": [-43.62, -23.06], "para": [-43.70, -22.96], "n": 1, "r": 110, "dura": 6, "rotulo": "Cristóvão Monteiro", "sub": "1556 · sesmaria"}),
     bloco("jesuitas-1589", [1557, 1589, 1590], SANTACRUZ, SANTACRUZ, 8.5, pulo=1.2, destaque=2),
     bloco("jaguaramenom", [1590, 1620, 1621], SANTACRUZ, ITACURUCA, 9.0, pulo=1.0, destaque=1,
           frota={"de": [-43.95, -22.97], "para": [-43.90, -22.925], "n": 5, "r": 40, "dura": 5, "icone": "canoa", "rotulo": "Aldeia indígena", "sub": "da ilha para o continente"}),

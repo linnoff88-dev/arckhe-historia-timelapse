@@ -1634,7 +1634,7 @@ window.CENA = {
   {
    "titulo": "A terra dos <b>tupinambás</b>",
    "numero": "SÉC. XVI",
-   "legenda": "Antes dos portugueses, aldeias tupis ocupavam toda a costa entre Sêo Sebastiêo e Cabo Frio",
+   "legenda": "Antes dos portugueses, aldeias tupis ocupavam toda a costa entre São Sebastião e Cabo Frio",
    "detalhe": "Os tupinambás (chamados de tamoios pelos portugueses) dominavam o litoral do Rio. A Baía de Sepetiba guarda sambaquis, sinais de povos ainda mais antigos.",
    "fonte": "Wikipédia",
    "local": [
@@ -1648,7 +1648,7 @@ window.CENA = {
    "titulo": "Itaguaí, nome <b>tupi</b>",
    "numero": "ITÁ · KÛÁ · 'Y",
    "legenda": "Itá (pedra) + kûá (enseada) + 'y (rio): o \"rio da enseada da pedra\"",
-   "detalhe": "O nome vem do tupi antigo, segundo o dicionário de Eduardo Navarro. Outros nomes da regiêo também sêo tupis: Sepetiba, Marambaia, Mazomba, Itacuruçá.",
+   "detalhe": "O nome vem do tupi antigo, segundo o dicionário de Eduardo Navarro. Outros nomes da região também são tupis: Sepetiba, Marambaia, Mazomba, Itacuruçá.",
    "fonte": "Wikipédia",
    "local": [
     -43.775,
@@ -1660,8 +1660,8 @@ window.CENA = {
   {
    "titulo": "A SESMARIA <b>DE SEPETIBA</b>",
    "numero": "10 léguas",
-   "legenda": "Cristóvêo Monteiro ganha terras da orla de Sepetiba até perto de Itacuruçá",
-   "detalhe": "Prêmio por lutar contra os franceses na Guanabara: cerca de 4 léguas de largura por 10 de extensêo, para fazer açúcar. A sede começou a ser erguida em 1570.",
+   "legenda": "Cristóvão Monteiro ganha terras da orla de Sepetiba até perto de Itacuruçá",
+   "detalhe": "Prêmio por lutar contra os franceses na Guanabara: cerca de 4 léguas de largura por 10 de extensão, para fazer açúcar. A sede começou a ser erguida em 1570.",
    "fonte": "Wikipédia",
    "local": [
     -43.68333,
@@ -1673,7 +1673,7 @@ window.CENA = {
   {
    "titulo": "OS JESUÍTAS EM <b>SANTA CRUZ</b>",
    "numero": "1589",
-   "legenda": "A viúva de Cristóvêo Monteiro doa as terras aos padres da Companhia de Jesus",
+   "legenda": "A viúva de Cristóvão Monteiro doa as terras aos padres da Companhia de Jesus",
    "detalhe": "Os jesuítas juntam sesmarias e marcam o latifúndio com uma grande cruz de madeira: a Santa Cruz. Vira o maior complexo agropastoril do Brasil no séc. XVIII.",
    "fonte": "Wikipédia; ifch.unicamp.br",
    "local": [
@@ -1700,7 +1700,7 @@ window.CENA = {
    "titulo": "A ALDEIA DE <b>ITINGA</b>",
    "numero": "Y-TINGA",
    "legenda": "No continente, os índios chamam a terra de Y-tinga; os jesuítas erguem ali uma igreja",
-   "detalhe": "Nasce a aldeia de Sêo Francisco Xavier de Itinga, dos padres da Fazenda de Santa Cruz. A primeira igreja ficou pronta antes de 1688. É a semente da cidade.",
+   "detalhe": "Nasce a aldeia de São Francisco Xavier de Itinga, dos padres da Fazenda de Santa Cruz. A primeira igreja ficou pronta antes de 1688. É a semente da cidade.",
    "fonte": "ifch.unicamp.br; IBGE; anpuh.org.br",
    "local": [
     -43.775,
@@ -1725,7 +1725,7 @@ window.CENA = {
   {
    "titulo": "O CAMINHO PARA <b>SêO PAULO</b>",
    "numero": "c. 1725",
-   "legenda": "Abre-se por terra o caminho Rio–Sêo Paulo, fugindo dos piratas da Ilha Grande",
+   "legenda": "Abre-se por terra o caminho Rio–São Paulo, fugindo dos piratas da Ilha Grande",
    "detalhe": "A viagem por mar de Paraty ao Rio era perigosa por causa dos corsários. O novo caminho passava por Itaguaí: terreno firme, poucos alagadiços e muita água para os animais.",
    "fonte": "Wikipédia",
    "local": [
@@ -1738,8 +1738,8 @@ window.CENA = {
   {
    "titulo": "Igreja de S. Francisco <b>Xavier</b>",
    "numero": "1729",
-   "legenda": "Índios e jesuítas terminam a igreja de Sêo Francisco Xavier, no alto da colina",
-   "detalhe": "De lá se vê a baixada de Santa Cruz. A igreja deu nome à povoaçêo e hoje é a matriz (catedral desde 1980) no centro de Itaguaí.",
+   "legenda": "Índios e jesuítas terminam a igreja de São Francisco Xavier, no alto da colina",
+   "detalhe": "De lá se vê a baixada de Santa Cruz. A igreja deu nome à povoação e hoje é a matriz (catedral desde 1980) no centro de Itaguaí.",
    "fonte": "IBGE; Wikipédia",
    "local": [
     -43.775,
@@ -1765,7 +1765,7 @@ window.CENA = {
    "titulo": "JESUÍTAS <b>EXPULSOS</b>",
    "numero": "1759",
    "legenda": "Pombal expulsa a Companhia de Jesus; a fazenda e a aldeia passam para a Coroa",
-   "detalhe": "Os padres perdem o controle da povoaçêo e sêo forçados a sair. A Fazenda de Santa Cruz vira Fazenda Real, subordinada aos vice-reis.",
+   "detalhe": "Os padres perdem o controle da povoação e são forçados a sair. A Fazenda de Santa Cruz vira Fazenda Real, subordinada aos vice-reis.",
    "fonte": "Wikipédia; IBGE",
    "local": [
     -43.68333,
@@ -1777,8 +1777,8 @@ window.CENA = {
   {
    "titulo": "NASCE A <b>FREGUESIA</b>",
    "numero": "22/12/1795",
-   "legenda": "A aldeia vira freguesia de Sêo Francisco Xavier de Itaguaí, ligada ao Rio e a Angra",
-   "detalhe": "Primeiro degrau oficial da futura cidade: a paróquia de Sêo Francisco Xavier de Itaguaí, subordinada ao Rio de Janeiro e a Angra dos Reis (Ilha Grande).",
+   "legenda": "A aldeia vira freguesia de São Francisco Xavier de Itaguaí, ligada ao Rio e a Angra",
+   "detalhe": "Primeiro degrau oficial da futura cidade: a paróquia de São Francisco Xavier de Itaguaí, subordinada ao Rio de Janeiro e a Angra dos Reis (Ilha Grande).",
    "fonte": "IBGE",
    "local": [
     -43.775,
@@ -1790,8 +1790,8 @@ window.CENA = {
   {
    "titulo": "O REI VEM PASSAR <b>O VERêO</b>",
    "numero": "23 mil ha",
-   "legenda": "D. Joêo transforma o antigo convento de Santa Cruz em palácio de veraneio",
-   "detalhe": "A fazenda tinha 23 mil hectares. D. Joêo ficava meses ali, despachando e dando audiências. Em 1812, chineses vieram plantar chá no Morro do Chá.",
+   "legenda": "D. João transforma o antigo convento de Santa Cruz em palácio de veraneio",
+   "detalhe": "A fazenda tinha 23 mil hectares. D. João ficava meses ali, despachando e dando audiências. Em 1812, chineses vieram plantar chá no Morro do Chá.",
    "fonte": "Wikipédia",
    "local": [
     -43.68333,
@@ -1803,8 +1803,8 @@ window.CENA = {
   {
    "titulo": "NASCE A VILA DE <b>ITAGUAÍ</b>",
    "numero": "05/07/1818",
-   "legenda": "A aldeia vira Vila de Sêo Francisco Xavier de Itaguaí, separada do Rio e de Angra",
-   "detalhe": "Abrangia as freguesias de Itaguaí, Marapicu e Mangaratiba e o Ribeirêo das Lajes. Foi extinta meses depois e refeita em 1819; instalada de vez em 1820.",
+   "legenda": "A aldeia vira Vila de São Francisco Xavier de Itaguaí, separada do Rio e de Angra",
+   "detalhe": "Abrangia as freguesias de Itaguaí, Marapicu e Mangaratiba e o Ribeirão das Lajes. Foi extinta meses depois e refeita em 1819; instalada de vez em 1820.",
    "fonte": "IBGE; Wikipédia",
    "local": [
     -43.775,
@@ -1816,7 +1816,7 @@ window.CENA = {
   {
    "titulo": "D. PEDRO PASSA POR <b>AQUI</b>",
    "numero": "15/08/1822",
-   "legenda": "A caminho de Sêo Paulo, onde proclamaria a Independência, D. Pedro pernoita em Itaguaí",
+   "legenda": "A caminho de São Paulo, onde proclamaria a Independência, D. Pedro pernoita em Itaguaí",
    "detalhe": "Antes, reuniu-se com José Bonifácio em Santa Cruz (15/08/1822). Na vila, parou para descansar e dar água aos cavalos, perto da Igreja Matriz.",
    "fonte": "Wikipédia; IBGE",
    "local": [
@@ -1830,7 +1830,7 @@ window.CENA = {
    "titulo": "MANGARATIBA SE <b>SEPARA</b>",
    "numero": "1831",
    "legenda": "A freguesia de Mangaratiba vira vila e leva parte do território de Itaguaí",
-   "detalhe": "Mangaratiba foi formada com terras de Sêo Joêo Marcos, Angra dos Reis e Itaguaí. Na República foi extinta e recriada (1892), de novo com terras de Itaguaí.",
+   "detalhe": "Mangaratiba foi formada com terras de São João Marcos, Angra dos Reis e Itaguaí. Na República foi extinta e recriada (1892), de novo com terras de Itaguaí.",
    "fonte": "IBGE; Wikipédia",
    "local": [
     -44.040556,
@@ -1843,7 +1843,7 @@ window.CENA = {
    "titulo": "O FIM DA ALDEIA DE <b>ITINGA</b>",
    "numero": "1834",
    "legenda": "Depois de anos de conflito por terra, a aldeia indígena é declarada extinta",
-   "detalhe": "Fazendeiros disputavam as terras da aldeia. Pesquisas recentes mostram que os indígenas continuaram na regiêo mesmo depois do fim oficial da aldeia.",
+   "detalhe": "Fazendeiros disputavam as terras da aldeia. Pesquisas recentes mostram que os indígenas continuaram na região mesmo depois do fim oficial da aldeia.",
    "fonte": "anpuh.org.br",
    "local": [
     -43.775,
@@ -1855,7 +1855,7 @@ window.CENA = {
   {
    "titulo": "NASCE QUINTINO <b>BOCAIÚVA</b>",
    "numero": "04/12/1836",
-   "legenda": "Na vila nasce o jornalista que seria um dos líderes da Proclamaçêo da República",
+   "legenda": "Na vila nasce o jornalista que seria um dos líderes da Proclamação da República",
    "detalhe": "Quintino Bocaiúva foi o primeiro ministro das Relações Exteriores da República e depois senador. A casa onde nasceu aparece na monografia do IBGE.",
    "fonte": "Wikipédia; IBGE",
    "local": [
@@ -1868,8 +1868,8 @@ window.CENA = {
   {
    "titulo": "CAFÉ, AÇÚCAR E <b>FARINHA</b>",
    "numero": "até 1880",
-   "legenda": "Com mêo de obra escravizada, Itaguaí exporta cereais, café, farinha, açúcar e aguardente",
-   "detalhe": "Ponto de passagem para Minas e Sêo Paulo, a vila viveu de agricultura e comércio até 1880. Em 1851 nasce a freguesia do Bananal, hoje Seropédica.",
+   "legenda": "Com mão de obra escravizada, Itaguaí exporta cereais, café, farinha, açúcar e aguardente",
+   "detalhe": "Ponto de passagem para Minas e São Paulo, a vila viveu de agricultura e comércio até 1880. Em 1851 nasce a freguesia do Bananal, hoje Seropédica.",
    "fonte": "IBGE",
    "local": [
     -43.775,
@@ -1881,7 +1881,7 @@ window.CENA = {
   {
    "titulo": "ABOLIÇêO E <b>DECADÊNCIA</b>",
    "numero": "13/05/1888",
-   "legenda": "Com o fim da escravidêo, os libertos deixam as fazendas e as grandes lavouras somem",
+   "legenda": "Com o fim da escravidão, os libertos deixam as fazendas e as grandes lavouras somem",
    "detalhe": "Sem transporte e com a baixada insalubre (malária), a economia desabou. Itaguaí ganharia o apelido de 'Município Abandonado' até os anos 1950.",
    "fonte": "IBGE; Wikipédia",
    "local": [
@@ -1894,8 +1894,8 @@ window.CENA = {
   {
    "titulo": "A VILA VIRA <b>CIDADE</b>",
    "numero": "03/06/1892",
-   "legenda": "Já na República, Sêo Francisco Xavier de Itaguaí vira a cidade de Itaguaí",
-   "detalhe": "O mesmo decreto encurta o nome para só Itaguaí e cria o distrito de Ribeirêo das Lajes (depois Macacos e, em 1901, Paracambi).",
+   "legenda": "Já na República, São Francisco Xavier de Itaguaí vira a cidade de Itaguaí",
+   "detalhe": "O mesmo decreto encurta o nome para só Itaguaí e cria o distrito de Ribeirão das Lajes (depois Macacos e, em 1901, Paracambi).",
    "fonte": "IBGE",
    "local": [
     -43.775,
@@ -1907,8 +1907,8 @@ window.CENA = {
   {
    "titulo": "CHEGA O <b>TREM</b>",
    "numero": "14/11/1910",
-   "legenda": "O Ramal de Mangaratiba da Central do Brasil chega a Itaguaí; Coroa Grande ganha estaçêo em 1911",
-   "detalhe": "A estaçêo de Itaguaí, no km 65,7, abriu em 14/11/1910; a de Coroa Grande em 17/11/1911. Hoje o ramal leva minério ao porto e a Mangaratiba.",
+   "legenda": "O Ramal de Mangaratiba da Central do Brasil chega a Itaguaí; Coroa Grande ganha estação em 1911",
+   "detalhe": "A estação de Itaguaí, no km 65,7, abriu em 14/11/1910; a de Coroa Grande em 17/11/1911. Hoje o ramal leva minério ao porto e a Mangaratiba.",
    "fonte": "estacoesferroviarias.com.br; Wikipédia",
    "local": [
     -43.775,
@@ -1920,8 +1920,8 @@ window.CENA = {
   {
    "titulo": "A ESTRADA <b>RIO–SêO PAULO</b>",
    "numero": "05/05/1928",
-   "legenda": "A rodovia Rio–Sêo Paulo corta o município e traz indústria e loteamentos",
-   "detalhe": "Passava pelo distrito de Seropédica, entêo parte de Itaguaí. Junto com o saneamento da baixada, ajudou o município a sair da decadência.",
+   "legenda": "A rodovia Rio–São Paulo corta o município e traz indústria e loteamentos",
+   "detalhe": "Passava pelo distrito de Seropédica, então parte de Itaguaí. Junto com o saneamento da baixada, ajudou o município a sair da decadência.",
    "fonte": "Wikipédia; IBGE",
    "local": [
     -43.6886139,
@@ -1947,7 +1947,7 @@ window.CENA = {
    "titulo": "PARACAMBI <b>SE EMANCIPA</b>",
    "numero": "+29,6% (1960–70)",
    "legenda": "O distrito de Paracambi deixa Itaguaí e vira município com terras de Vassouras",
-   "detalhe": "Era o antigo Ribeirêo das Lajes, no norte. Mesmo assim, entre 1960 e 1970 a populaçêo de Itaguaí cresceu 29,6%.",
+   "detalhe": "Era o antigo Ribeirão das Lajes, no norte. Mesmo assim, entre 1960 e 1970 a população de Itaguaí cresceu 29,6%.",
    "fonte": "IBGE",
    "local": [
     -43.775,
@@ -1973,7 +1973,7 @@ window.CENA = {
    "titulo": "ABRE A <b>RIO–SANTOS</b>",
    "numero": "BR-101",
    "legenda": "A BR-101 liga Itaguaí ao litoral sul e vira o acesso principal do futuro porto",
-   "detalhe": "A estrada facilitou a ligaçêo com Mangaratiba, Angra e Paraty e, depois, com o porto de Sepetiba, que tem na BR-101 seu acesso principal.",
+   "detalhe": "A estrada facilitou a ligação com Mangaratiba, Angra e Paraty e, depois, com o porto de Sepetiba, que tem na BR-101 seu acesso principal.",
    "fonte": "Wikipédia",
    "local": [
     -43.775,
@@ -1998,7 +1998,7 @@ window.CENA = {
   {
    "titulo": "O PORTO DE <b>SEPETIBA</b>",
    "numero": "51,7 mi t (2021)",
-   "legenda": "Inaugurado o porto, para descarregar carvêo da CSN e alumina da Valesul",
+   "legenda": "Inaugurado o porto, para descarregar carvão da CSN e alumina da Valesul",
    "detalhe": "Dragagem e aterro desde 1977 (área aproximada no mapa). Em 2021, 51,7 milhões de toneladas e 8 berços.",
    "fonte": "Wikipédia; portosrio.gov.br",
    "local": [
@@ -2288,7 +2288,7 @@ window.CENA = {
    "n": 1,
    "r": 110,
    "dura": 6,
-   "rotulo": "Cristóvêo Monteiro",
+   "rotulo": "Cristóvão Monteiro",
    "sub": "1556 · sesmaria",
    "t0": 34.5,
    "t1": 40.5
@@ -2585,21 +2585,21 @@ window.CENA = {
   {
    "src": "assets/epoca/e00.jpg",
    "legenda": "A capitania do Rio de Janeiro, 1757",
-   "credito": "M. Leveux, capitêo de engenharia · 1757 · domínio público (Wikimedia Commons)",
+   "credito": "M. Leveux, capitão de engenharia · 1757 · domínio público (Wikimedia Commons)",
    "t0": 83.3,
    "t1": 90.9
   },
   {
    "src": "assets/epoca/e01.jpg",
    "legenda": "A baía e a Marambaia, 1767",
-   "credito": "Manuel Vieira Leêo · 1767 · domínio público (Wikimedia Commons)",
+   "credito": "Manuel Vieira Leão · 1767 · domínio público (Wikimedia Commons)",
    "t0": 112.1,
    "t1": 119.7
   },
   {
    "src": "assets/epoca/e02.jpg",
    "legenda": "A costa e a Baía de Sepetiba, 1785",
-   "credito": "Simêo Antônio da Rosa Pinheiro; ed. A. Dalrymple, 1790 · 1785 · domínio público (Wikimedia Commons)",
+   "credito": "Simão Antônio da Rosa Pinheiro; ed. A. Dalrymple, 1790 · 1785 · domínio público (Wikimedia Commons)",
    "t0": 121.8,
    "t1": 128.9
   },

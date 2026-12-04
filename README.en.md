@@ -1,6 +1,6 @@
 # historia-timelapse
 
-[![historia-timelapse](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-historia-timelapse/
+[![historia-timelapse](https://linnoff88-dev.github.io/arckhe-historia-timelapse/guia/)](https://linnoff88-dev.github.io/arckhe-historia-timelapse/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

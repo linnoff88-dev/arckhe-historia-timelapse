@@ -1,9 +1,9 @@
 """Prédios do OSM → binários para o deck.gl (SolidPolygonLayer em modo binário).
 
 Saída em motor/assets/:
-  pred_pos.f32   vértices [lon, lat, z_chêo] (anel externo, sem repetir o 1º ponto)
+  pred_pos.f32   vértices [lon, lat, z_chão] (anel externo, sem repetir o 1º ponto)
   pred_ini.u32   índice inicial de cada prédio (n+1 valores)
-  pred_alt.f32   altura real em metros (OSM height / levels*3 / padrêo pelo tipo)
+  pred_alt.f32   altura real em metros (OSM height / levels*3 / padrão pelo tipo)
 dados/predios_meta.npz  lon, lat, area, alt, muni (bool: dentro do município), bairro(idx) para o modelo de anos
 Uso: .venv/bin/python -I scripts/prep_predios.py
 """

@@ -1,10 +1,10 @@
-"""Trilha só de música (vídeo sem narraçêo): faixas em sequência com crossfade, em laço até a duraçêo → final/audio.wav (-14 LUFS)."""
+"""Trilha só de música (vídeo sem narração): faixas em sequência com crossfade, em laço até a duração → final/audio.wav (-14 LUFS)."""
 import json, os, re, subprocess
 import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
 from cidade import *  # noqa
 C = json.loads(re.sub(r"^window.CENA = |;\s*$", "", open(f"{DIR}/cena/cena.js").read()))
 import glob
-# faixas: os .mp3/.wav de cidades/<id>/musica/ (ordem alfabética); se a pasta nêo existir, a lista "musicas" do config
+# faixas: os .mp3/.wav de cidades/<id>/musica/ (ordem alfabética); se a pasta não existir, a lista "musicas" do config
 FAIXAS = sorted(glob.glob(f"{DIR}/musica/*.mp3") + glob.glob(f"{DIR}/musica/*.wav"))
 if not FAIXAS:
     FAIXAS = [f for f in (os.path.join(RAIZ, os.path.expanduser(x)) for x in CFG.get("musicas", [])) if os.path.exists(f)]

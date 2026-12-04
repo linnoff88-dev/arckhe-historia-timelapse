@@ -1,4 +1,4 @@
-"""Versêo narrada = camada de áudio sobre o vídeo sem narraçêo (regra do motor, 21/10/2026).
+"""Versão narrada = camada de áudio sobre o vídeo sem narração (regra do motor, 21/10/2026).
 Cada fala entra no início do evento do bloco (blocos_t da cena); confere que cabe no bloco; música abaixa sob a voz.
 Saída: cidades/<id>/final/audio-narrado.wav (-14 LUFS).  Uso: CIDADE=<id> python3 scripts/montar_narrada.py"""
 import json, os, re, subprocess, sys

@@ -1323,7 +1323,7 @@ window.CENA = {
   {
    "titulo": "A CORTE CHEGA <b>AO RIO</b>",
    "numero": "17 NAVIOS DE GUERRA",
-   "legenda": "Fugindo de Napoleêo, a família real portuguesa desembarca no cais do Largo do Paço",
+   "legenda": "Fugindo de Napoleão, a família real portuguesa desembarca no cais do Largo do Paço",
    "detalhe": "O Paço dos Vice-Reis vira Paço Real: o Rio é a única capital europeia fora da Europa. Logo surge uma das primeiras ideias de levar a capital para o interior, longe do mar.",
    "fonte": "Wikipédia",
    "local": [
@@ -1337,7 +1337,7 @@ window.CENA = {
    "titulo": "CAPITAL DE <b>UM REINO</b>",
    "numero": "16/12/1815",
    "legenda": "O Brasil é elevado a Reino Unido com Portugal e Algarves; o Rio vira a sede da monarquia",
-   "detalhe": "Com a corte instalada desde 1808, o Rio vira a sede do Reino Unido. A bandeira muda: o brasêo real passa a ficar sobre a esfera armilar dourada em fundo azul.",
+   "detalhe": "Com a corte instalada desde 1808, o Rio vira a sede do Reino Unido. A bandeira muda: o brasão real passa a ficar sobre a esfera armilar dourada em fundo azul.",
    "fonte": "Wikipédia",
    "local": [
     -43.174233,
@@ -1363,7 +1363,7 @@ window.CENA = {
    "titulo": "CAPITAL DO <b>IMPÉRIO</b>",
    "numero": "12/10/1822",
    "legenda": "Um mês após o grito do Ipiranga, Pedro I é aclamado imperador no Campo de Santana",
-   "detalhe": "A Independência foi proclamada em Sêo Paulo em 7/9/1822, mas o Império nasceu no Rio: aclamaçêo no Campo de Santana e coroaçêo em 1º de dezembro. A cidade segue capital.",
+   "detalhe": "A Independência foi proclamada em São Paulo em 7/9/1822, mas o Império nasceu no Rio: aclamação no Campo de Santana e coroação em 1º de dezembro. A cidade segue capital.",
    "fonte": "Wikipédia",
    "local": [
     -43.188563,
@@ -1376,7 +1376,7 @@ window.CENA = {
    "titulo": "A CONSTITUINTE NA <b>CADEIA</b>",
    "numero": "3/5/1823",
    "legenda": "A primeira Assembleia Constituinte do Brasil se reúne na Cadeia Velha, ao lado do Paço",
-   "detalhe": "O velho prédio de câmara e cadeia virou o primeiro parlamento do país. Pedro I nêo gostou do rumo e mandou tropas dissolver a Assembleia em 12 de novembro: a 'noite da agonia'.",
+   "detalhe": "O velho prédio de câmara e cadeia virou o primeiro parlamento do país. Pedro I não gostou do rumo e mandou tropas dissolver a Assembleia em 12 de novembro: a 'noite da agonia'.",
    "fonte": "Wikipédia",
    "local": [
     -43.173877,
@@ -1415,7 +1415,7 @@ window.CENA = {
    "titulo": "O <b>MUNICÍPIO NEUTRO</b>",
    "numero": "12/8/1834",
    "legenda": "A capital é separada da província do Rio, que ganha Niterói como capital",
-   "detalhe": "Para que o governo do Império nêo ficasse dentro de uma província, a cidade virou o Município Neutro (a 'Corte'). Os limites do atual município do Rio vêm daí.",
+   "detalhe": "Para que o governo do Império não ficasse dentro de uma província, a cidade virou o Município Neutro (a 'Corte'). Os limites do atual município do Rio vêm daí.",
    "fonte": "Wikipédia",
    "local": [
     -43.183333,
@@ -1453,8 +1453,8 @@ window.CENA = {
   {
    "titulo": "A CONSTITUIÇêO <b>MANDA MUDAR</b>",
    "numero": "14.400 KM²",
-   "legenda": "A 1ª Constituiçêo da República reserva 14.400 km² no Planalto Central para a futura capital",
-   "detalhe": "Art. 3º: a zona 'será oportunamente demarcada para nela estabelecer-se a futura Capital federal'. Até lá, o Rio vira Distrito Federal. A Constituinte se reuniu no Palácio de Sêo Cristóvêo.",
+   "legenda": "A 1ª Constituição da República reserva 14.400 km² no Planalto Central para a futura capital",
+   "detalhe": "Art. 3º: a zona 'será oportunamente demarcada para nela estabelecer-se a futura Capital federal'. Até lá, o Rio vira Distrito Federal. A Constituinte se reuniu no Palácio de São Cristóvão.",
    "fonte": "Planalto; Wikipédia",
    "local": [
     -43.22611,
@@ -1467,7 +1467,7 @@ window.CENA = {
    "titulo": "A <b>MISSêO CRULS</b>",
    "numero": "90 × 160 KM",
    "legenda": "Do Observatório no Morro do Castelo, o astrônomo Luís Cruls parte para demarcar a nova capital",
-   "detalhe": "A comissêo de 22 pessoas percorreu mais de 4 mil km entre o Rio e Goiás e marcou um retângulo de 90 por 160 km, o Retângulo Cruls, que passou a constar em todos os mapas do país.",
+   "detalhe": "A comissão de 22 pessoas percorreu mais de 4 mil km entre o Rio e Goiás e marcou um retângulo de 90 por 160 km, o Retângulo Cruls, que passou a constar em todos os mapas do país.",
    "fonte": "Wikipédia; agencia.fapesp.br",
    "local": [
     -43.174532,
@@ -1480,7 +1480,7 @@ window.CENA = {
    "titulo": "O CATETE VIRA <b>PALÁCIO</b>",
    "numero": "19 PRESIDENTES",
    "legenda": "O antigo Palácio Nova Friburgo, no Catete, passa a ser a sede da Presidência da República",
-   "detalhe": "Foi escolhido no 6º aniversário da Constituiçêo. Até 1960, dezenove pessoas governaram o Brasil dali. As águias de ferro no alto da fachada deram ao prédio o apelido de Palácio das Águias.",
+   "detalhe": "Foi escolhido no 6º aniversário da Constituição. Até 1960, dezenove pessoas governaram o Brasil dali. As águias de ferro no alto da fachada deram ao prédio o apelido de Palácio das Águias.",
    "fonte": "Wikipédia",
    "local": [
     -43.1762278,
@@ -1532,7 +1532,7 @@ window.CENA = {
    "titulo": "O SENADO NO <b>MONROE</b>",
    "numero": "1925–1960",
    "legenda": "O Senado deixa o Conde dos Arcos e passa ao Palácio Monroe, na ponta da Avenida Central",
-   "detalhe": "O palácio fora o pavilhêo do Brasil na Exposiçêo de St. Louis (1904), remontado no Rio em 1906. Ficou com o Senado até 1960 e foi demolido em 1976.",
+   "detalhe": "O palácio fora o pavilhão do Brasil na Exposição de St. Louis (1904), remontado no Rio em 1906. Ficou com o Senado até 1960 e foi demolido em 1976.",
    "fonte": "Wikipédia",
    "local": [
     -43.17545,
@@ -1557,8 +1557,8 @@ window.CENA = {
   {
    "titulo": "A CAPITAL <b>SERÁ TRANSFERIDA</b>",
    "numero": "60 DIAS",
-   "legenda": "No Palácio Tiradentes, a nova Constituiçêo repete a ordem: a capital vai para o Planalto",
-   "detalhe": "Art. 4º das Disposições Transitórias: 'A Capital da Uniêo será transferida para o planalto central do País'. O presidente teria 60 dias para nomear técnicos que estudassem o lugar.",
+   "legenda": "No Palácio Tiradentes, a nova Constituição repete a ordem: a capital vai para o Planalto",
+   "detalhe": "Art. 4º das Disposições Transitórias: 'A Capital da União será transferida para o planalto central do País'. O presidente teria 60 dias para nomear técnicos que estudassem o lugar.",
    "fonte": "Planalto; Wikipédia",
    "local": [
     -43.173877,
@@ -1583,8 +1583,8 @@ window.CENA = {
   {
    "titulo": "O <b>SÍTIO CASTANHO</b>",
    "numero": "5.850 KM²",
-   "legenda": "Com fotos aéreas da firma americana Belcher, a comissêo escolhe o lugar exato da capital",
-   "detalhe": "Dos cinco sítios estudados, venceu o Castanho: 5.850 km² entre os rios Preto e Descoberto. O chefe da comissêo, marechal José Pessoa, sugeriu chamar a cidade de Vera Cruz.",
+   "legenda": "Com fotos aéreas da firma americana Belcher, a comissão escolhe o lugar exato da capital",
+   "detalhe": "Dos cinco sítios estudados, venceu o Castanho: 5.850 km² entre os rios Preto e Descoberto. O chefe da comissão, marechal José Pessoa, sugeriu chamar a cidade de Vera Cruz.",
    "fonte": "Wikipédia; IBGE",
    "local": [
     -43.1762278,
@@ -1597,7 +1597,7 @@ window.CENA = {
    "titulo": "POR QUE <b>O PLANALTO?</b>",
    "numero": "3 MOTIVOS",
    "legenda": "Tirar a sede do litoral exposto, ocupar o interior e unir o país em volta de um centro",
-   "detalhe": "Defesa, coesêo do território e ocupaçêo do Centro-Oeste: os argumentos vêm de Hipólito da Costa (1813) e da Missêo Cruls (1892). JK somou o '50 anos em 5' e cumpriu a Constituiçêo.",
+   "detalhe": "Defesa, coesão do território e ocupação do Centro-Oeste: os argumentos vêm de Hipólito da Costa (1813) e da Missão Cruls (1892). JK somou o '50 anos em 5' e cumpriu a Constituição.",
    "fonte": "Wikipédia",
    "local": [
     -43.1762278,
@@ -1611,7 +1611,7 @@ window.CENA = {
    "titulo": "A LEI <b>DA NOVACAP</b>",
    "numero": "19/9/1956",
    "legenda": "JK sanciona a lei que cria a Novacap e dá à nova capital o nome de Brasília",
-   "detalhe": "Em 1955, num comício em Jataí (GO), um eleitor perguntou se ele cumpriria a Constituiçêo e mudaria a capital; JK prometeu. A lei de 1956 diz no art. 33: 'É dado o nome de Brasília'.",
+   "detalhe": "Em 1955, num comício em Jataí (GO), um eleitor perguntou se ele cumpriria a Constituição e mudaria a capital; JK prometeu. A lei de 1956 diz no art. 33: 'É dado o nome de Brasília'.",
    "fonte": "Planalto; Wikipédia; IBGE",
    "local": [
     -43.1762278,
@@ -1905,7 +1905,7 @@ window.CENA = {
  "imagens": [
   {
    "src": "assets/epoca/e00.jpg",
-   "legenda": "A baía e a cidade de Sêo Sebastiêo, mapa de 1775",
+   "legenda": "A baía e a cidade de São Sebastião, mapa de 1775",
    "credito": "Luís dos Santos Vilhena · 1775 · domínio público (Wikimedia Commons)",
    "t0": 10.3,
    "t1": 20.4
@@ -1926,7 +1926,7 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e02.jpg",
-   "legenda": "Coroaçêo de D. Pedro I, 1822 (Debret)",
+   "legenda": "Coroação de D. Pedro I, 1822 (Debret)",
    "credito": "Jean-Baptiste Debret · 1828 · domínio público (Wikimedia Commons)",
    "t0": 51.1,
    "t1": 58.7
@@ -1940,21 +1940,21 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e06.jpg",
-   "legenda": "A Proclamaçêo da República, 1889 (Benedito Calixto)",
+   "legenda": "A Proclamação da República, 1889 (Benedito Calixto)",
    "credito": "Benedito Calixto · 1893 · domínio público (Wikimedia Commons)",
    "t0": 98.3,
    "t1": 106.4
   },
   {
    "src": "assets/epoca/e05.jpg",
-   "legenda": "O Palácio de Sêo Cristóvêo, c. 1862",
-   "credito": "Fotógrafo nêo identificado na página · 1862 · domínio público (Wikimedia Commons)",
+   "legenda": "O Palácio de São Cristóvão, c. 1862",
+   "credito": "Fotógrafo não identificado na página · 1862 · domínio público (Wikimedia Commons)",
    "t0": 115.9,
    "t1": 125.0
   },
   {
    "src": "assets/epoca/e07.jpg",
-   "legenda": "A Comissêo Cruls no Planalto Central, 1894",
+   "legenda": "A Comissão Cruls no Planalto Central, 1894",
    "credito": "Henrique Charles Morize · 1894 · domínio público (Wikimedia Commons)",
    "t0": 126.3,
    "t1": 135.4
@@ -1962,7 +1962,7 @@ window.CENA = {
   {
    "src": "assets/epoca/e08.jpg",
    "legenda": "O Palácio do Catete com as águias, 1895",
-   "credito": "Fotógrafo nêo identificado na página · 1895 · domínio público (Wikimedia Commons)",
+   "credito": "Fotógrafo não identificado na página · 1895 · domínio público (Wikimedia Commons)",
    "t0": 136.9,
    "t1": 144.5
   },
@@ -1976,21 +1976,21 @@ window.CENA = {
   {
    "src": "assets/epoca/e10.jpg",
    "legenda": "O Palácio Monroe no fim da Avenida Central",
-   "credito": "Fotógrafo nêo identificado na página · 1910 · domínio público (Wikimedia Commons)",
+   "credito": "Fotógrafo não identificado na página · 1910 · domínio público (Wikimedia Commons)",
    "t0": 175.4,
    "t1": 183.0
   },
   {
    "src": "assets/epoca/e11.jpg",
    "legenda": "O Palácio Tiradentes recém-construído",
-   "credito": "Fotógrafo nêo identificado na página · 1928 · domínio público (Wikimedia Commons)",
+   "credito": "Fotógrafo não identificado na página · 1928 · domínio público (Wikimedia Commons)",
    "t0": 184.3,
    "t1": 192.4
   },
   {
    "src": "assets/epoca/e12.jpg",
    "legenda": "O Congresso em obra em Brasília, 1959",
-   "credito": "Autor nêo identificado · 1959 · domínio público (Wikimedia Commons)",
+   "credito": "Autor não identificado · 1959 · domínio público (Wikimedia Commons)",
    "t0": 235.2,
    "t1": 245.3
   }
@@ -2303,7 +2303,7 @@ window.CENA = {
     "alt": 6
    },
    "estatuas_canto": true,
-   "rotulo": "Palácio de Sêo Cristóvêo",
+   "rotulo": "Palácio de São Cristóvão",
    "sub": "Constituinte de 1891",
    "sempre": true,
    "destaque": [

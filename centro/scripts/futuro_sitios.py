@@ -1,5 +1,5 @@
-"""Versêo centro: escolhe onde fica a CIDADE FUTURA (visêo, nêo é projeto) em lugares reais do recorte.
-- VLT sobre a antiga linha do trem (efeitos.json, linha "trem") perto da estaçêo-castelo
+"""Versão centro: escolhe onde fica a CIDADE FUTURA (visão, não é projeto) em lugares reais do recorte.
+- VLT sobre a antiga linha do trem (efeitos.json, linha "trem") perto da estação-castelo
 - parque linear no Canal do Viana (agua.geojson)
 - ciclovia na rua principal mais próxima da Matriz
 - torres de vidro moderadas e prédios de telhado verde sobre prédios grandes atuais (que somem em ANO_SOME)
@@ -62,7 +62,7 @@ trem = linemerge(trem) if trem.geom_type == "MultiLineString" else trem
 perto = trem.intersection(Point(0, 0).buffer(900))
 partes = list(perto.geoms) if hasattr(perto, "geoms") else [perto]
 vlt = max(partes, key=lambda g: g.length)
-est = Point(*ll2m(-43.777518, -22.874347))          # estaçêo-castelo: o bonde passa por ela logo no começo
+est = Point(*ll2m(-43.777518, -22.874347))          # estação-castelo: o bonde passa por ela logo no começo
 from shapely.ops import substring
 pe = vlt.project(est); vlt = substring(vlt, max(0, pe - 110), min(vlt.length, pe + 650))
 cam = [list(m2ll(*c)) for c in vlt.coords]
@@ -135,6 +135,6 @@ fim.tofile(f"{ASSETS}/pred_fim.f32")
 # ordem de nascimento: parque e ciclovia, VLT, telhados verdes, torres por último
 ordem = {"parque": 0, "ciclovia": 1, "vlt": 2, "telhado_verde": 3, "torre_vidro": 4}
 elem.sort(key=lambda e: ordem.get(e["tipo"], 9))
-json.dump({"elementos": elem, "arvores": arv, "_nota": "visêo imaginada (nêo é projeto); gerado por centro/scripts/futuro_sitios.py"},
+json.dump({"elementos": elem, "arvores": arv, "_nota": "visão imaginada (não é projeto); gerado por centro/scripts/futuro_sitios.py"},
           open(f"{DIR}/futuro_auto.json", "w"), ensure_ascii=False)
 print(f"futuro: {len(elem)} elementos ({[e['tipo'] for e in elem]}), {len(arv)} árvores, somem {int((fim < 9e4).sum())} prédios, vlt {vlt.length:.0f} m, parque {parque.area:.0f} m²")

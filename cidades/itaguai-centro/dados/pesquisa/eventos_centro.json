@@ -1,7 +1,7 @@
 {
   "_meta": {
     "gerado_em": "2026-10-22",
-    "nota": "Marcos do CENTRO de Itaguaí. Limites: titulo ≤ 30, legenda ≤ 95, detalhe ≤ 220 (validados por script). 'predio' = id em predios_historicos.json. Coordenadas: as do prédio; null quando nêo localizado. Eventos municipais gerais já estêo em ../../itaguai/dados/pesquisa/eventos.json — aqui só o que acontece no núcleo urbano.",
+    "nota": "Marcos do CENTRO de Itaguaí. Limites: titulo ≤ 30, legenda ≤ 95, detalhe ≤ 220 (validados por script). 'predio' = id em predios_historicos.json. Coordenadas: as do prédio; null quando não localizado. Eventos municipais gerais já estão em ../../itaguai/dados/pesquisa/eventos.json — aqui só o que acontece no núcleo urbano.",
     "abrev_fontes": {
       "PM": "https://itaguai.rj.gov.br/historia/index.html",
       "PMimg": "https://itaguai.rj.gov.br/historia/imagens.html",
@@ -25,7 +25,7 @@
       "ano": 1688,
       "titulo": "A PRIMEIRA CAPELA",
       "legenda": "Jesuítas erguem a primeira igreja do aldeamento de Itaguaí, ainda longe do centro atual",
-      "detalhe": "O lugar diverge: a Prefeitura diz regiêo de Coroa Grande; outro texto, ao norte do rio Itaguaí. A pesquisa municipal tem ainda a aldeia de Itinga (1627). O centro atual só nasce em 1718.",
+      "detalhe": "O lugar diverge: a Prefeitura diz região de Coroa Grande; outro texto, ao norte do rio Itaguaí. A pesquisa municipal tem ainda a aldeia de Itinga (1627). O centro atual só nasce em 1718.",
       "fontes": [
         "PM",
         "https://redescobrindoosvales.tur.br/rj/microrregiao-itaguai/itaguai/historia.php"
@@ -55,8 +55,8 @@
       "id": "matriz-1729",
       "ano": 1729,
       "titulo": "MATRIZ PRONTA",
-      "legenda": "Concluída em 3 de dezembro a igreja de Sêo Francisco Xavier, de pedra e cal, com uma torre",
-      "detalhe": "Frontêo triangular com óculo, porta de madeira almofadada e torre sineira com cúpula. É o 1º prédio da futura vila e ainda existe. Uma monografia do IBGE diz 1759, provável erro de 1729.",
+      "legenda": "Concluída em 3 de dezembro a igreja de São Francisco Xavier, de pedra e cal, com uma torre",
+      "detalhe": "Frontão triangular com óculo, porta de madeira almofadada e torre sineira com cúpula. É o 1º prédio da futura vila e ainda existe. Uma monografia do IBGE diz 1759, provável erro de 1729.",
       "fontes": [
         "COL",
         "PM",
@@ -75,7 +75,7 @@
       "ano": 1759,
       "titulo": "JESUÍTAS EXPULSOS",
       "legenda": "Pombal expulsa a Companhia de Jesus; a aldeia perde a escola, mas o povoado continua",
-      "detalhe": "O colégio do morro fica sem os padres. A Prefeitura escreve 1759 na linha do tempo e um guia regional escreve 1755; a data nacional da expulsêo é 1759.",
+      "detalhe": "O colégio do morro fica sem os padres. A Prefeitura escreve 1759 na linha do tempo e um guia regional escreve 1755; a data nacional da expulsão é 1759.",
       "fontes": [
         "PM",
         "https://redescobrindoosvales.tur.br/rj/microrregiao-itaguai/itaguai/historia.php"
@@ -91,7 +91,7 @@
       "id": "freguesia-1795",
       "ano": 1795,
       "titulo": "VIRA FREGUESIA",
-      "legenda": "Em 22 de dezembro, a aldeia passa a paróquia de Sêo Francisco Xavier de Itaguaí",
+      "legenda": "Em 22 de dezembro, a aldeia passa a paróquia de São Francisco Xavier de Itaguaí",
       "detalhe": "A antiga igreja jesuítica vira matriz da freguesia, por alvará que valia para todas as aldeias do Brasil.",
       "fontes": [
         "PM",
@@ -108,7 +108,7 @@
       "id": "vila-1818",
       "ano": 1818,
       "titulo": "VILA DE ITAGUAÍ",
-      "legenda": "Alvará de 5 de julho cria a Vila de Sêo Francisco Xavier de Itaguaí em volta da Matriz",
+      "legenda": "Alvará de 5 de julho cria a Vila de São Francisco Xavier de Itaguaí em volta da Matriz",
       "detalhe": "Suprimida em novembro de 1818, restaurada em 1819 e instalada em 11/02/1820. A data de 5 de julho deu nome à Praça 5 de Julho, hoje Vicente Cicarino.",
       "fontes": [
         "PM",
@@ -125,8 +125,8 @@
       "id": "aclamacao-1822",
       "ano": 1822,
       "titulo": "D. PEDRO NO ADRO",
-      "legenda": "D. Pedro para em Itaguaí na viagem a Sêo Paulo, no largo em frente à Matriz",
-      "detalhe": "O largo era chamado Praça da Aclamaçêo; hoje é a Praça Dom Luís Guanella. A Prefeitura diz que ele foi aclamado ali na volta; a Câmara fala só do pernoite. Fato contado sem documento primário.",
+      "legenda": "D. Pedro para em Itaguaí na viagem a São Paulo, no largo em frente à Matriz",
+      "detalhe": "O largo era chamado Praça da Aclamação; hoje é a Praça Dom Luís Guanella. A Prefeitura diz que ele foi aclamado ali na volta; a Câmara fala só do pernoite. Fato contado sem documento primário.",
       "fontes": [
         "PM",
         "CAM"
@@ -173,7 +173,7 @@
       "ano": 1841,
       "titulo": "PORTO REAL E 132 CASAS",
       "legenda": "Em 22 de março abre o Porto Real; com o café, a vila salta de 36 para 132 casas",
-      "detalhe": "Projeto de Frederico von Hoonholtz, pai do Barêo de Teffé, e Antônio Danemberg. O café descia em lombo de burro até o Trapiche do Barroso, no rio Itaguaí. Em 1840 o município tinha mais de 17 mil pessoas.",
+      "detalhe": "Projeto de Frederico von Hoonholtz, pai do Barão de Teffé, e Antônio Danemberg. O café descia em lombo de burro até o Trapiche do Barroso, no rio Itaguaí. Em 1840 o município tinha mais de 17 mil pessoas.",
       "fontes": [
         "PM"
       ],
@@ -202,8 +202,8 @@
       "id": "caridade-1858",
       "ano": 1858,
       "titulo": "CASA DE CARIDADE",
-      "legenda": "Em 31 de outubro nasce a Casa de Caridade, hoje Hospital Municipal Sêo Francisco Xavier",
-      "detalhe": "Mantida por uma associaçêo do Império, funcionou o século XX inteiro. Em 1968 fez o 1º reimplante de mêo do Brasil, e a Rainha Elizabeth II doou uma sala de cirurgia.",
+      "legenda": "Em 31 de outubro nasce a Casa de Caridade, hoje Hospital Municipal São Francisco Xavier",
+      "detalhe": "Mantida por uma associação do Império, funcionou o século XX inteiro. Em 1968 fez o 1º reimplante de mão do Brasil, e a Rainha Elizabeth II doou uma sala de cirurgia.",
       "fontes": [
         "PM"
       ],
@@ -215,7 +215,7 @@
       "id": "quintino-casa-1873",
       "ano": 1873,
       "titulo": "O SOBRADO DE QUINTINO",
-      "legenda": "Sobrado de 2 andares que a tradiçêo liga a Quintino Bocaiúva e à Guarda do Imperador",
+      "legenda": "Sobrado de 2 andares que a tradição liga a Quintino Bocaiúva e à Guarda do Imperador",
       "detalhe": "O jornal diz 'construída em 1873', mas a Prefeitura chama de casa onde ele nasceu (1836) e o livro municipal, de casa onde 'supostamente' morou. Tombada pela Câmara; interditada em 2023.",
       "fontes": [
         "JA2023",
@@ -264,7 +264,7 @@
       "id": "estacao-1910",
       "ano": 1910,
       "titulo": "A ESTAÇêO-CASTELO",
-      "legenda": "Em 14 de novembro abre a estaçêo do Ramal de Mangaratiba, um prédio com ameias de castelo",
+      "legenda": "Em 14 de novembro abre a estação do Ramal de Mangaratiba, um prédio com ameias de castelo",
       "detalhe": "Torre de 2 andares com janelas góticas e alas térreas, tudo coroado de ameias. Ligava Itaguaí ao Rio pelo trem 'Macaquinho'. O ramal chegou a Mangaratiba em 1914.",
       "fontes": [
         "EFB",
@@ -300,8 +300,8 @@
       "id": "forum-anos40",
       "ano": 1945,
       "titulo": "O FÓRUM",
-      "legenda": "Anos 1940: inaugurado o Fórum, prédio térreo de platibanda e cinco vêos",
-      "detalhe": "A data exata nêo aparece: a Prefeitura só diz 'década de 40'. O ano 1945 aqui é marcador do meio da década, nêo data real.",
+      "legenda": "Anos 1940: inaugurado o Fórum, prédio térreo de platibanda e cinco vãos",
+      "detalhe": "A data exata não aparece: a Prefeitura só diz 'década de 40'. O ano 1945 aqui é marcador do meio da década, não data real.",
       "fontes": [
         "PMimg"
       ],
@@ -314,7 +314,7 @@
       "ano": 1949,
       "titulo": "O ROCIO MUDA DE NOME",
       "legenda": "Em 20 de dezembro, a velha Rua do Rocio passa a se chamar Rua Amélia Louzada",
-      "detalhe": "Rocio era o campo público da vila para carroças, feiras e leilões. Fica na bifurcaçêo com a Rua Coronel Freitas, perto da Matriz.",
+      "detalhe": "Rocio era o campo público da vila para carroças, feiras e leilões. Fica na bifurcação com a Rua Coronel Freitas, perto da Matriz.",
       "fontes": [
         "COL"
       ],
@@ -346,8 +346,8 @@
       "id": "pracas-anos50",
       "ano": 1955,
       "titulo": "AS PRAÇAS NOVAS",
-      "legenda": "Anos 1950: o centro ganha as praças Barêo de Teffé e 5 de Julho (hoje Vicente Cicarino)",
-      "detalhe": "Fotos da Prefeitura mostram o terreno vazio e depois a praça pronta, com o Bar Lido. Ano exato nêo achado: 1955 é marcador da década.",
+      "legenda": "Anos 1950: o centro ganha as praças Barão de Teffé e 5 de Julho (hoje Vicente Cicarino)",
+      "detalhe": "Fotos da Prefeitura mostram o terreno vazio e depois a praça pronta, com o Bar Lido. Ano exato não achado: 1955 é marcador da década.",
       "fontes": [
         "PMimg"
       ],
@@ -380,7 +380,7 @@
       "ano": 1967,
       "titulo": "O RELÓGIO DE SOL",
       "legenda": "Um andarilho paraguaio, Gutierrez, faz o relógio de sol em frente ao cemitério",
-      "detalhe": "Mostrador redondo num canteiro de flores, com uma espátula no meio: a hora é lida pela sombra. Fica ao lado da Matriz, em frente ao Cemitério Sêo Francisco Xavier.",
+      "detalhe": "Mostrador redondo num canteiro de flores, com uma espátula no meio: a hora é lida pela sombra. Fica ao lado da Matriz, em frente ao Cemitério São Francisco Xavier.",
       "fontes": [
         "PM",
         "COL"
@@ -396,8 +396,8 @@
       "id": "se-1980",
       "ano": 1980,
       "titulo": "A MATRIZ VIRA SÉ",
-      "legenda": "Criada a Diocese de Itaguaí; o 1º bispo toma posse na catedral de Sêo Francisco Xavier",
-      "detalhe": "Diocese criada em 14/03/1980 e instalada em 22/06/1980. Por isso a igreja de 1729 é chamada 'Antiga Sé': depois a catedral passou a um prédio moderno na Rua Coronel Freitas (data nêo achada).",
+      "legenda": "Criada a Diocese de Itaguaí; o 1º bispo toma posse na catedral de São Francisco Xavier",
+      "detalhe": "Diocese criada em 14/03/1980 e instalada em 22/06/1980. Por isso a igreja de 1729 é chamada 'Antiga Sé': depois a catedral passou a um prédio moderno na Rua Coronel Freitas (data não achada).",
       "fontes": [
         "PTDIO",
         "IPEA",
@@ -414,8 +414,8 @@
       "id": "trem-fim-1980",
       "ano": 1980,
       "titulo": "O ÚLTIMO TREM",
-      "legenda": "Param os trens de passageiros além de Santa Cruz; a estaçêo de Itaguaí fica abandonada",
-      "detalhe": "A Prefeitura e o livro municipal dizem 1980; o site Estações Ferroviárias diz 'por volta de 1982' e 'meados dos anos 80'. Fotos de 2004 mostram a estaçêo abandonada.",
+      "legenda": "Param os trens de passageiros além de Santa Cruz; a estação de Itaguaí fica abandonada",
+      "detalhe": "A Prefeitura e o livro municipal dizem 1980; o site Estações Ferroviárias diz 'por volta de 1982' e 'meados dos anos 80'. Fotos de 2004 mostram a estação abandonada.",
       "fontes": [
         "PM",
         "COL",
@@ -433,7 +433,7 @@
       "ano": 1998,
       "titulo": "TEATRO MUNICIPAL",
       "legenda": "Em 19 de setembro, o velho Departamento de Cultura vira Teatro Municipal",
-      "detalhe": "Recebeu artistas como Fabiana Karla, Flávio Migliaccio e Rogéria. O endereço do prédio nêo foi achado nas fontes.",
+      "detalhe": "Recebeu artistas como Fabiana Karla, Flávio Migliaccio e Rogéria. O endereço do prédio não foi achado nas fontes.",
       "fontes": [
         "PM200"
       ],
@@ -445,7 +445,7 @@
       "id": "casa-cultura-2006",
       "ano": 2006,
       "titulo": "CASA DE CULTURA",
-      "legenda": "Em 13 de fevereiro, a estaçêo-castelo reformada reabre como Casa de Cultura",
+      "legenda": "Em 13 de fevereiro, a estação-castelo reformada reabre como Casa de Cultura",
       "detalhe": "Reformada em 2005, ganha salas de curso, exposições e a Biblioteca Municipal, nascida em 1880. A foto livre do Commons chama o prédio de 'Castelo da Biblioteca'.",
       "fontes": [
         "PM",
@@ -463,7 +463,7 @@
       "ano": 2006,
       "titulo": "MATRIZ TOMBADA",
       "legenda": "Em 25 de maio, o INEPAC tomba a Matriz, as imagens antigas e os pórticos do cemitério",
-      "detalhe": "Tombamento provisório estadual (processo E-18/001.478/2005): igreja, imagens de madeira de Sêo Francisco Xavier e N. Sra. do Pilar e os pórticos 1 e 2 do cemitério.",
+      "detalhe": "Tombamento provisório estadual (processo E-18/001.478/2005): igreja, imagens de madeira de São Francisco Xavier e N. Sra. do Pilar e os pórticos 1 e 2 do cemitério.",
       "fontes": [
         "INEPAC"
       ],
@@ -479,7 +479,7 @@
       "ano": 2019,
       "titulo": "FACHADAS PINTADAS",
       "legenda": "Iniciativa particular pinta 7 fachadas antigas da Rua General Bocaiúva, com o chafariz",
-      "detalhe": "Do vereador Nisan César com empresários, nêo da Prefeitura. Pintaram o Chafariz, o Candeeiro e a Padaria Panaro. Na época, a Matriz tinha arquiteto de restauro, Luciano Cavalcanti.",
+      "detalhe": "Do vereador Nisan César com empresários, não da Prefeitura. Pintaram o Chafariz, o Candeeiro e a Padaria Panaro. Na época, a Matriz tinha arquiteto de restauro, Luciano Cavalcanti.",
       "fontes": [
         "JA2019"
       ],
@@ -495,7 +495,7 @@
       "ano": 2023,
       "titulo": "CASA DE QUINTINO CAI",
       "legenda": "Defesa Civil interdita a Casa de Quintino Bocaiúva: teto e 2º andar desabaram em parte",
-      "detalhe": "O dono disse nêo poder pagar a obra. A Prefeitura abriu processo e estudo técnico para salvar a fachada. Nêo achei notícia de obra feita depois.",
+      "detalhe": "O dono disse não poder pagar a obra. A Prefeitura abriu processo e estudo técnico para salvar a fachada. Não achei notícia de obra feita depois.",
       "fontes": [
         "JA2023"
       ],

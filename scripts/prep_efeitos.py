@@ -2,7 +2,7 @@
 
 config["efeitos"]:
   linhas: {id: {nome_osm, tipos?}}              pontes/ferrovias/rodovias (linhas do OSM com esse nome em feicoes.geojson;
-                                                tipos padrêo ["ponte"]; use ["nome"] p/ feicoes_nomes, ["ref"] p/ feicoes_refs,
+                                                tipos padrão ["ponte"]; use ["nome"] p/ feicoes_nomes, ["ref"] p/ feicoes_refs,
                                                 ["ferrovia"] com nome_osm "" p/ ferrovias sem nome; bbox opcional recorta o trecho)
   fortes: {id: {nome_osm} | {ponto:[lon,lat], lado_m}}   polígonos para extrudar
   areas:  {id: {faixa: {bbox:[w,s,e,n], dist_m, zmax}, faixas: n}}   aterro = terra baixa junto ao mar atual,

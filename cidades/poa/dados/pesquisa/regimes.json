@@ -11,7 +11,7 @@
       "nome_tela": "BRASIL COLÔNIA",
       "nome_longo": "Brasil Colônia — Reino de Portugal",
       "bandeira_arquivo": "Flag_of_Portugal_(1750).svg",
-      "bandeira_descricao": "branca com o brasêo real português coroado ao centro",
+      "bandeira_descricao": "branca com o brasão real português coroado ao centro",
       "fonte": "https://en.wikipedia.org/wiki/United_Kingdom_of_Portugal,_Brazil_and_the_Algarves",
       "confianca": "alta",
       "obs": "Alternativa histórica: Flag_of_Portugal_(1707).svg (também existe no Commons)"
@@ -34,7 +34,7 @@
       "nome_longo": "Império do Brasil",
       "bandeira_arquivo": "Flag_of_Empire_of_Brazil_(1822-1870).svg",
       "bandeira_arquivo_apos_1870": "Flag_of_Empire_of_Brazil_(1870-1889).svg",
-      "bandeira_descricao": "verde com losango amarelo e as armas imperiais (coroa, esfera armilar, ramos de café e tabaco); a versêo de 1870 tem 20 estrelas no círculo azul",
+      "bandeira_descricao": "verde com losango amarelo e as armas imperiais (coroa, esfera armilar, ramos de café e tabaco); a versão de 1870 tem 20 estrelas no círculo azul",
       "fonte": "https://en.wikipedia.org/wiki/Flag_of_Brazil",
       "confianca": "alta",
       "obs": "Porto Alegre vira 'cidade' em 14/11/1822 (IBGE/DTB)"
@@ -43,13 +43,13 @@
       "inicio": 1835, "fim": 1836,
       "data_inicio": "21/09/1835", "data_fim": "15/06/1836",
       "nome_tela": "OCUPADA PELOS FARRAPOS",
-      "nome_longo": "Ocupaçêo farroupilha (antes da proclamaçêo da República Rio-Grandense)",
+      "nome_longo": "Ocupação farroupilha (antes da proclamação da República Rio-Grandense)",
       "tipo": "badge_opcional_sobreposto",
       "bandeira_arquivo": "Flag_of_Piratini_Republic.svg",
       "bandeira_descricao": "diagonal verde-vermelho-amarelo (bandeira da República Rio-Grandense, só adotada depois de 11/09/1836)",
       "fonte": "https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedosul/portoalegre.pdf",
       "confianca": "alta",
-      "obs": "Tecnicamente anacrônico mostrar a bandeira republicana em 1835–36; se usar, tratar como 'revolta farroupilha' e nêo 'República'. Para 1836–1840 usar badge 'SITIADA' sobre a bandeira do Império."
+      "obs": "Tecnicamente anacrônico mostrar a bandeira republicana em 1835–36; se usar, tratar como 'revolta farroupilha' e não 'República'. Para 1836–1840 usar badge 'SITIADA' sobre a bandeira do Império."
     },
     {
       "inicio": 1889, "fim": null,

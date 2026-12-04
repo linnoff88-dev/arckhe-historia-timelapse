@@ -2,15 +2,15 @@
   "_meta": {
     "gerado_em": "2026-10-24",
     "metodo": "Busca pela página HTML Special:Search do Commons (ns6); cada arquivo teve a página HTML https://commons.wikimedia.org/wiki/File:<arquivo> aberta em 24/10/2026, e data, autor e licença foram lidos dela (Summary/Licensing). Download por https://commons.wikimedia.org/wiki/Special:FilePath/<arquivo>?width=1600 (User-Agent do projeto), convertido para JPG RGB qualidade 90, no máximo 1600 px de largura. Conferidas numa folha de contato.",
-    "descartadas": "'23 11 2023 - -TBT A vida operária da Vila Planalto (53350972094).jpg' (CC BY 2.0 da Agência Brasília, mas a foto é 'Divulgaçêo/Arquivo Público DF' e mostra a 'Prefeitura Comunitária da Vila Planalto — sede provisória', que nêo é da época da obra). Fotos de Gautherot e croqui de Lúcio Costa: nêo buscados. Planaltina antiga (antes de 1956), Vila Amaury, Ermida em 1957, sede da Novacap na Candangolândia e Vila Planalto da época: nenhuma foto em domínio público achada no Commons.",
-    "alerta": "n03, n04 e n13 sêo fotos ATUAIS de lugares antigos (nêo usar como 'imagem da época'). n07/n08 sêo de 1960, depois do fechamento da barragem (12/09/1959)."
+    "descartadas": "'23 11 2023 - -TBT A vida operária da Vila Planalto (53350972094).jpg' (CC BY 2.0 da Agência Brasília, mas a foto é 'Divulgação/Arquivo Público DF' e mostra a 'Prefeitura Comunitária da Vila Planalto — sede provisória', que não é da época da obra). Fotos de Gautherot e croqui de Lúcio Costa: não buscados. Planaltina antiga (antes de 1956), Vila Amaury, Ermida em 1957, sede da Novacap na Candangolândia e Vila Planalto da época: nenhuma foto em domínio público achada no Commons.",
+    "alerta": "n03, n04 e n13 são fotos ATUAIS de lugares antigos (não usar como 'imagem da época'). n07/n08 são de 1960, depois do fechamento da barragem (12/09/1959)."
   },
   "imagens": [
     {
       "arquivo": "n00.jpg",
-      "arquivo_commons": "Morize - Comissêo Cruls.jpg",
+      "arquivo_commons": "Morize - Comissão Cruls.jpg",
       "ano": 1894,
-      "titulo": "Membros da Comissêo Exploradora do Planalto Central (Missêo Cruls), em grupo diante de um muro de pedra",
+      "titulo": "Membros da Comissão Exploradora do Planalto Central (Missão Cruls), em grupo diante de um muro de pedra",
       "autor": "Henrique Charles Morize (1860–1930) / Heliog. Dujardin",
       "licenca": "Domínio público (PD-old / PDM)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:Morize_-_Comiss%C3%A3o_Cruls.jpg",
@@ -19,9 +19,9 @@
     },
     {
       "arquivo": "n01.jpg",
-      "arquivo_commons": "Morize - Comissêo Cruls - acampamento.jpg",
+      "arquivo_commons": "Morize - Comissão Cruls - acampamento.jpg",
       "ano": 1894,
-      "titulo": "Acampamento da Comissêo Exploradora às margens do rio Paranaíba: barracas, tropa e uma canoa",
+      "titulo": "Acampamento da Comissão Exploradora às margens do rio Paranaíba: barracas, tropa e uma canoa",
       "autor": "Henrique Morize (m. 1930)",
       "licenca": "Domínio público (PD-old / PDM)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:Morize_-_Comiss%C3%A3o_Cruls_-_acampamento.jpg",
@@ -56,38 +56,38 @@
       "arquivo": "n04.jpg",
       "arquivo_commons": "IgrejaSSebastiao 01.jpg",
       "ano": 2015,
-      "titulo": "Foto atual: a Igreja de Sêo Sebastiêo, em Planaltina — capela térrea branca com portas azuis",
+      "titulo": "Foto atual: a Igreja de São Sebastião, em Planaltina — capela térrea branca com portas azuis",
       "autor": "Tony Winston / Agência Brasília",
       "licenca": "CC BY 2.0",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:IgrejaSSebastiao_01.jpg",
       "evento_id": "igreja-sao-sebastiao-planaltina",
-      "obs": "foto de 20/08/2015; crédito obrigatório. Alternativa CC0: 'Igrejinha de Sêo Sebastiêo em Planaltina 2.jpg' (Adeilton O. de Souza, 2024, vista aérea) — nêo baixada; o arquivo irmêo está na categoria 'Planaltina (Goiás)', entêo conferir se é Planaltina-DF antes de usar"
+      "obs": "foto de 20/08/2015; crédito obrigatório. Alternativa CC0: 'Igrejinha de São Sebastião em Planaltina 2.jpg' (Adeilton O. de Souza, 2024, vista aérea) — não baixada; o arquivo irmão está na categoria 'Planaltina (Goiás)', então conferir se é Planaltina-DF antes de usar"
     },
     {
       "arquivo": "n05.jpg",
-      "arquivo_commons": "Vistas de Brasília - NOVACAP - Departamento de Viaçêo e Obras.jpg",
+      "arquivo_commons": "Vistas de Brasília - NOVACAP - Departamento de Viação e Obras.jpg",
       "ano": 1958,
-      "titulo": "Barracêo de madeira da Novacap com a placa 'Departamento de Viaçêo e Obras' e um grupo de homens na frente",
+      "titulo": "Barracão de madeira da Novacap com a placa 'Departamento de Viação e Obras' e um grupo de homens na frente",
       "autor": "Agência Nacional (Fundo Agência Nacional, Arquivo Nacional)",
       "licenca": "Domínio público (Arquivo Nacional)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:Vistas_de_Bras%C3%ADlia_-_NOVACAP_-_Departamento_de_Via%C3%A7%C3%A3o_e_Obras.jpg",
       "evento_id": "novacap-sede-1956",
-      "obs": "o local exato do barracêo nêo está na página (pode ser na Candangolândia, nêo confirmado)"
+      "obs": "o local exato do barracão não está na página (pode ser na Candangolândia, não confirmado)"
     },
     {
       "arquivo": "n06.jpg",
-      "arquivo_commons": "Vistas de Brasília - Israel Pinheiro apresenta o projeto de construçêo de Brasília.jpg",
+      "arquivo_commons": "Vistas de Brasília - Israel Pinheiro apresenta o projeto de construção de Brasília.jpg",
       "ano": 1960,
-      "titulo": "Vala de fundaçêo e estruturas metálicas de prédios em obra (o título do arquivo cita Israel Pinheiro, que nêo aparece)",
+      "titulo": "Vala de fundação e estruturas metálicas de prédios em obra (o título do arquivo cita Israel Pinheiro, que não aparece)",
       "autor": "Agência Nacional (Fundo Agência Nacional, Arquivo Nacional)",
       "licenca": "Domínio público (Arquivo Nacional)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:Vistas_de_Bras%C3%ADlia_-_Israel_Pinheiro_apresenta_o_projeto_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia.jpg",
       "evento_id": "novacap-sede-1956",
-      "obs": "título e imagem nêo batem; usar como 'obra em andamento', sem citar Israel Pinheiro"
+      "obs": "título e imagem não batem; usar como 'obra em andamento', sem citar Israel Pinheiro"
     },
     {
       "arquivo": "n07.jpg",
-      "arquivo_commons": "Construçêo barragem Lago Paranoá 1960-1.jpg",
+      "arquivo_commons": "Construção barragem Lago Paranoá 1960-1.jpg",
       "ano": 1960,
       "titulo": "Estrada de terra sobre a crista da barragem do Paranoá, com o lago à esquerda",
       "autor": "Agência Nacional (Fundo Agência Nacional, Arquivo Nacional)",
@@ -98,7 +98,7 @@
     },
     {
       "arquivo": "n08.jpg",
-      "arquivo_commons": "Construçêo barragem Lago Paranoá 1960-2.jpg",
+      "arquivo_commons": "Construção barragem Lago Paranoá 1960-2.jpg",
       "ano": 1960,
       "titulo": "O lago já formado e a barragem ao fundo, vistos de um morro com cerrado",
       "autor": "Agência Nacional (Fundo Agência Nacional, Arquivo Nacional)",
@@ -120,7 +120,7 @@
     },
     {
       "arquivo": "n10.jpg",
-      "arquivo_commons": "Desmatamento para construçêo da Rodovia Belém-Brasília e regiêo amazônica.jpg",
+      "arquivo_commons": "Desmatamento para construção da Rodovia Belém-Brasília e região amazônica.jpg",
       "ano": 1959,
       "titulo": "Trator abre a mata para a Rodovia Belém–Brasília",
       "autor": "Agência Nacional (Fundo Agência Nacional, Arquivo Nacional)",
@@ -131,9 +131,9 @@
     },
     {
       "arquivo": "n11.jpg",
-      "arquivo_commons": "Estaçêo ferroviária de Anápolis (GO).tif",
+      "arquivo_commons": "Estação ferroviária de Anápolis (GO).tif",
       "ano": 1958,
-      "titulo": "A estaçêo ferroviária de Anápolis, ponta dos trilhos mais perto do canteiro",
+      "titulo": "A estação ferroviária de Anápolis, ponta dos trilhos mais perto do canteiro",
       "autor": "desconhecido (Fundo Correio da Manhê, Arquivo Nacional)",
       "licenca": "Domínio público (Arquivo Nacional)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_ferrovi%C3%A1ria_de_An%C3%A1polis_(GO).tif",
@@ -144,7 +144,7 @@
       "arquivo": "n12.jpg",
       "arquivo_commons": "0140 NOV B 01 Matriz da Igreja Sao Joao Bosco Nucleo Bandeirante DF 1957 1960.jpg",
       "ano": 1957,
-      "titulo": "A primeira igreja da Cidade Livre (Núcleo Bandeirante), galpêo de madeira com torre e cruz",
+      "titulo": "A primeira igreja da Cidade Livre (Núcleo Bandeirante), galpão de madeira com torre e cruz",
       "autor": "Mário Fontenelle (atribuída) / Arquivo Público do Distrito Federal",
       "licenca": "CC BY-SA 4.0",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:0140_NOV_B_01_Matriz_da_Igreja_Sao_Joao_Bosco_Nucleo_Bandeirante_DF_1957_1960.jpg",
@@ -166,12 +166,12 @@
       "arquivo": "n14.jpg",
       "arquivo_commons": "JK discursando depois de sancionar a lei que fixa o dia da mudança para Brasília - BR RJANRIO PH 0 FOT 00749 0062, Acervo do Arquivo Nacional.jpg",
       "ano": 1957,
-      "titulo": "JK discursa num salêo cheio, depois de sancionar a lei que fixa o dia da mudança para Brasília",
+      "titulo": "JK discursa num salão cheio, depois de sancionar a lei que fixa o dia da mudança para Brasília",
       "autor": "desconhecido (Fundo Correio da Manhê, Arquivo Nacional)",
       "licenca": "Domínio público (Arquivo Nacional)",
       "url_pagina_commons": "https://commons.wikimedia.org/wiki/File:JK_discursando_depois_de_sancionar_a_lei_que_fixa_o_dia_da_mudan%C3%A7a_para_Bras%C3%ADlia_-_BR_RJANRIO_PH_0_FOT_00749_0062,_Acervo_do_Arquivo_Nacional.jpg",
       "evento_id": "lei-3273-1957",
-      "obs": "data na página: 02/10/1957 (lei de 01/10/1957); o local nêo está na página"
+      "obs": "data na página: 02/10/1957 (lei de 01/10/1957); o local não está na página"
     }
   ]
 }

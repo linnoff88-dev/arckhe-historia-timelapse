@@ -1508,7 +1508,7 @@ window.CENA = {
   {
    "titulo": "A IGREJA MAIS <b>ANTIGA DO DF</b>",
    "numero": "1810",
-   "legenda": "Erguida em 1810, a capela de Sêo Sebastiêo, em Planaltina, é a igreja mais antiga do atual Distrito Federal",
+   "legenda": "Erguida em 1810, a capela de São Sebastião, em Planaltina, é a igreja mais antiga do atual Distrito Federal",
    "detalhe": "Erguida em taipa por promessa contra uma peste e ampliada no fim do século XIX, tem paredes de tijolo de barro, porta principal e duas laterais. Foi tombada pelo DF em 19/08/1982.",
    "fonte": "Wikipédia; IBGE",
    "local": [
@@ -1522,7 +1522,7 @@ window.CENA = {
    "titulo": "O ARRAIAL DE <b>MESTRE D'ARMAS</b>",
    "numero": "1859",
    "legenda": "Planaltina nasce como Mestre d'Armas, pouso da Estrada Real com nome de um ferreiro",
-   "detalhe": "A data de fundaçêo adotada é 19/8/1859. Junto à capela de Sêo Sebastiêo, um ferreiro, mestre em consertar armas, deu nome à vila. Já havia cemitério em 1812.",
+   "detalhe": "A data de fundação adotada é 19/8/1859. Junto à capela de São Sebastião, um ferreiro, mestre em consertar armas, deu nome à vila. Já havia cemitério em 1812.",
    "fonte": "Wikipédia; IBGE",
    "local": [
     -47.66226,
@@ -1534,7 +1534,7 @@ window.CENA = {
   {
    "titulo": "A MISSêO <b>CRULS CHEGA</b>",
    "numero": "22 HOMENS",
-   "legenda": "A Comissêo Exploradora chega a Mestre d'Armas: 22 homens e 9,6 toneladas em lombo de burro",
+   "legenda": "A Comissão Exploradora chega a Mestre d'Armas: 22 homens e 9,6 toneladas em lombo de burro",
    "detalhe": "Saiu do Rio de trem em 9/6/1892 até Uberaba, fim da linha da Mogiana, e seguiu a cavalo. Em 20/9 chegou à vila de Mestre d'Armas; no dia 21 a turma de Tasso Fragoso partiu para o vértice NW.",
    "fonte": "biblioteca.cl.df.gov.br; correiobraziliense.com.br; Wikipédia",
    "local": [
@@ -1548,7 +1548,7 @@ window.CENA = {
    "titulo": "O <b>QUADRILÁTERO CRULS</b>",
    "numero": "14.400 KM²",
    "legenda": "Quatro turmas marcam os cantos de um retângulo de 160 × 90 km: 14.400 km² para a futura capital",
-   "detalhe": "Dois arcos de paralelo (15°20' e 16°08'35\" S) e dois de meridiano. Tasso Fragoso marcou o NW, Cruls o SW, Juliêo de Oliveira o NE e Morize o SE. O retângulo inteiro é seis vezes o nosso mapa.",
+   "detalhe": "Dois arcos de paralelo (15°20' e 16°08'35\" S) e dois de meridiano. Tasso Fragoso marcou o NW, Cruls o SW, Julião de Oliveira o NE e Morize o SE. O retângulo inteiro é seis vezes o nosso mapa.",
    "fonte": "biblioteca.cl.df.gov.br; pirenopolis.tur.br; jornaldebrasilia.com.br",
    "local": [
     -48.10417,
@@ -1573,8 +1573,8 @@ window.CENA = {
   {
    "titulo": "A CAPITAL SERÁ <b>TRANSFERIDA</b>",
    "numero": "60 DIAS",
-   "legenda": "No Palácio Tiradentes, a nova Constituiçêo repete a ordem: a capital vai para o Planalto",
-   "detalhe": "Art. 4º das Disposições Transitórias: 'A Capital da Uniêo será transferida para o planalto central do País'. O presidente teria 60 dias para nomear técnicos que estudassem o lugar.",
+   "legenda": "No Palácio Tiradentes, a nova Constituição repete a ordem: a capital vai para o Planalto",
+   "detalhe": "Art. 4º das Disposições Transitórias: 'A Capital da União será transferida para o planalto central do País'. O presidente teria 60 dias para nomear técnicos que estudassem o lugar.",
    "fonte": "Planalto; Wikipédia",
    "local": [
     -47.8828,
@@ -1587,7 +1587,7 @@ window.CENA = {
    "titulo": "O <b>SÍTIO CASTANHO</b>",
    "numero": "867 PONTOS",
    "legenda": "Das cinco áreas do relatório Belcher, vence o Castanho; seu ponto mais alto é o atual Cruzeiro",
-   "detalhe": "A comissêo do marechal José Pessoa pontuou os sítios Amarelo, Azul, Verde, Castanho e Vermelho. O Castanho somou 867 pontos contra 800 do Verde. No alto dele, a 1.172 m, fica hoje a Praça do Cruzeiro.",
+   "detalhe": "A comissão do marechal José Pessoa pontuou os sítios Amarelo, Azul, Verde, Castanho e Vermelho. O Castanho somou 867 pontos contra 800 do Verde. No alto dele, a 1.172 m, fica hoje a Praça do Cruzeiro.",
    "fonte": "edicao.correiobraziliense.com.br; jornalopcao.com.br; jornaldebrasilia.com.br",
    "local": [
     -47.915365,
@@ -1600,7 +1600,7 @@ window.CENA = {
    "titulo": "A LEI <b>DA NOVACAP</b>",
    "numero": "19/9/1956",
    "legenda": "JK sanciona a lei que cria a Novacap e dá à nova capital o nome de Brasília",
-   "detalhe": "Em 1955, num comício em Jataí (GO), um eleitor perguntou se ele cumpriria a Constituiçêo e mudaria a capital; JK prometeu. A lei de 1956 diz no art. 33: 'É dado o nome de Brasília'.",
+   "detalhe": "Em 1955, num comício em Jataí (GO), um eleitor perguntou se ele cumpriria a Constituição e mudaria a capital; JK prometeu. A lei de 1956 diz no art. 33: 'É dado o nome de Brasília'.",
    "fonte": "Planalto; Wikipédia; IBGE",
    "local": [
     -47.8828,
@@ -1612,7 +1612,7 @@ window.CENA = {
   {
    "titulo": "JK PISA <b>NO CERRADO</b>",
    "numero": "2/10/1956",
-   "legenda": "Na 1ª visita ao sítio da capital, o presidente dorme na Fazenda do Gama: nêo há onde ficar",
+   "legenda": "Na 1ª visita ao sítio da capital, o presidente dorme na Fazenda do Gama: não há onde ficar",
    "detalhe": "Quinze dias depois surge a ideia de uma casa provisória de madeira para o presidente e a Novacap — o futuro Catetinho.",
    "fonte": "Wikipédia",
    "local": [
@@ -1638,7 +1638,7 @@ window.CENA = {
   {
    "titulo": "O QUARTEL-GENERAL <b>DA OBRA</b>",
    "numero": "1956–1959",
-   "legenda": "Num barracêo de madeira na Candangolândia, a Novacap de Israel Pinheiro comanda a construçêo",
+   "legenda": "Num barracão de madeira na Candangolândia, a Novacap de Israel Pinheiro comanda a construção",
    "detalhe": "Em volta da sede: alojamento para 1.200 solteiros, posto de saúde, o caixa-forte que pagava os operários em dinheiro vivo, escola e o restaurante do SAPS, com 1.500 refeições por dia.",
    "fonte": "digital.correiodamanha.com.br; jornaldebrasilia.com.br; IBGE",
    "local": [
@@ -1665,7 +1665,7 @@ window.CENA = {
    "titulo": "DE ONDE <b>SE MANDAVA</b>",
    "numero": "3 LUGARES",
    "legenda": "Rio: as leis e o governo · Catetinho: as visitas de JK · Novacap: o canteiro, todo dia",
-   "detalhe": "JK ia ao Catetinho e voltava ao Rio no mesmo dia. No barracêo da Candangolândia, Israel Pinheiro e os diretores Bernardo Sayêo, Ernesto Silva e Íris Meinberg tocavam a obra.",
+   "detalhe": "JK ia ao Catetinho e voltava ao Rio no mesmo dia. No barracão da Candangolândia, Israel Pinheiro e os diretores Bernardo Sayão, Ernesto Silva e Íris Meinberg tocavam a obra.",
    "fonte": "digital.correiodamanha.com.br; jornaldebrasilia.com.br; IBGE",
    "local": [
     -47.9498,
@@ -1717,7 +1717,7 @@ window.CENA = {
    "titulo": "DATA <b>MARCADA: 21/4/1960</b>",
    "numero": "1/10/1957",
    "legenda": "Do Rio, JK sanciona a lei que marca a mudança da capital para 21 de abril de 1960",
-   "detalhe": "O governo seguia despachando do Rio: a lei da Novacap (1956) e esta (1957) foram assinadas lá. No planalto, JK ia ao Catetinho e voltava no mesmo dia; morou no Catetêo de maio/1957 a junho/1958.",
+   "detalhe": "O governo seguia despachando do Rio: a lei da Novacap (1956) e esta (1957) foram assinadas lá. No planalto, JK ia ao Catetinho e voltava no mesmo dia; morou no Catetão de maio/1957 a junho/1958.",
    "fonte": "planalto.gov.br; Planalto; Wikipédia",
    "local": [
     -43.1762278,
@@ -1756,7 +1756,7 @@ window.CENA = {
    "titulo": "PALÁCIO <b>DA ALVORADA</b>",
    "numero": "18 MESES DE OBRA",
    "legenda": "O 1º palácio de concreto da nova capital: a residência do presidente, à beira do futuro lago",
-   "detalhe": "Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chêo.",
+   "detalhe": "Barra de vidro de 110 × 30,75 m cercada pelas colunas que só tocam o chão.",
    "fonte": "Wikipédia; ufrgs.br",
    "local": [
     -47.822175,
@@ -2218,14 +2218,14 @@ window.CENA = {
  "imagens": [
   {
    "src": "assets/epoca/n04.jpg",
-   "legenda": "A Igreja de Sêo Sebastiêo hoje (foto de 2015)",
+   "legenda": "A Igreja de São Sebastião hoje (foto de 2015)",
    "credito": "Tony Winston · 2015 · CC BY 2.0 (Wikimedia Commons)",
    "t0": 14.9,
    "t1": 23.0
   },
   {
    "src": "assets/epoca/n00.jpg",
-   "legenda": "Os membros da Missêo Cruls",
+   "legenda": "Os membros da Missão Cruls",
    "credito": "Henrique Charles Morize · 1894 · domínio público (Wikimedia Commons)",
    "t0": 33.2,
    "t1": 39.8
@@ -2253,7 +2253,7 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/n05.jpg",
-   "legenda": "Um barracêo de madeira da Novacap, 1958",
+   "legenda": "Um barracão de madeira da Novacap, 1958",
    "credito": "Agência Nacional · 1958 · domínio público (Wikimedia Commons)",
    "t0": 104.9,
    "t1": 112.5
@@ -2337,7 +2337,7 @@ window.CENA = {
   },
   {
    "src": "assets/epoca/e12.jpg",
-   "legenda": "JK hasteia a bandeira na inauguraçêo, 21/4/1960",
+   "legenda": "JK hasteia a bandeira na inauguração, 21/4/1960",
    "credito": "Fotógrafo desconhecido · 1960 · domínio público (Wikimedia Commons)",
    "t0": 244.6,
    "t1": 255.7
@@ -2419,7 +2419,7 @@ window.CENA = {
   ]
  },
  "fim": {
-  "titulo": "A construçêo de Brasília",
+  "titulo": "A construção de Brasília",
   "sub": "1892 Cruls demarca → 1956 Novacap → 41 meses de obra → 21/4/1960 → 2,8 milhões em 2022",
   "marca": "ARCKHÉ<span>.CLUB</span>",
   "fica": true,
@@ -6568,7 +6568,7 @@ window.CENA = {
    "pe": 6.5,
    "torres": 0,
    "cor": "ocre",
-   "rotulo": "Igreja de Sêo Sebastiêo",
+   "rotulo": "Igreja de São Sebastião",
    "sub": "1810 · a mais antiga do DF",
    "pronto": 1810.7,
    "destaque": [
@@ -7504,7 +7504,7 @@ window.CENA = {
    "assets/epoca/e07.jpg",
    "assets/epoca/e12.jpg"
   ],
-  "creditos": "Fotos e mapas em domínio público (Arquivo Nacional; Missêo Cruls, 1894) · Wikimedia Commons",
+  "creditos": "Fotos e mapas em domínio público (Arquivo Nacional; Missão Cruls, 1894) · Wikimedia Commons",
   "t0": 282.0,
   "t1": 293.7
  },

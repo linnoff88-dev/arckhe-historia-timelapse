@@ -1,4 +1,4 @@
-"""Versêo centro: os prédios comuns (OSM/Microsoft) que caem sob um marco histórico nunca aparecem (ano 9999).
+"""Versão centro: os prédios comuns (OSM/Microsoft) que caem sob um marco histórico nunca aparecem (ano 9999).
 Roda depois do modelo_anos.py. Raio por tipo (m). Uso: CIDADE=itaguai-centro .venv/bin/python -I centro/scripts/limpa_marcos.py"""
 import json, math, os, sys
 import numpy as np
@@ -16,7 +16,7 @@ for mc in rot.get("marcos", []):
     d = np.hypot((m["lon"] - mc["lon"]) * kl, (m["lat"] - mc["lat"]) * 111320)
     sel = d < r
     ano[sel] = 9999; tot += int(sel.sum()); print(mc["id"], int(sel.sum()))
-# praças do OSM sêo espaço aberto: prédio comum dentro delas nêo aparece
+# praças do OSM são espaço aberto: prédio comum dentro delas não aparece
 from shapely.geometry import shape, Point
 af = f"{BRUTOS}/areas.geojson"
 if os.path.exists(af):

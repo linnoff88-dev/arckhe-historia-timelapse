@@ -1,5 +1,5 @@
 """Capitais: esconde (ano 9999) os prédios comuns do OSM/Microsoft que caem no lote de cada marco do roteiro.
-Parte sempre do pred_ano.orig.f32 (cópia intocada), entêo pode rodar de novo quando o roteiro mudar.
+Parte sempre do pred_ano.orig.f32 (cópia intocada), então pode rodar de novo quando o roteiro mudar.
 Lote = retângulo larg × comp girado pelo rumo + folga (m), ou círculo `raio_limpa`.
 Uso: CIDADE=capitais-rio .venv/bin/python -I cidades/capitais/scripts/limpa.py"""
 import json, math, os, shutil, sys
