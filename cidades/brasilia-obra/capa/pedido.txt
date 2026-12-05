@@ -1,6 +1,6 @@
 Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como capa.png, formato PAISAGEM 16:9 (o maior tamanho horizontal disponível).
 
-Cena: fotografia aérea cARCKHÉtográfica e realista do canteiro de obras de Brasília em 1959, ao entardecer, no planalto de terra vermelha do cerrado:
+Cena: fotografia aérea cinematográfica e realista do canteiro de obras de Brasília em 1959, ao entardecer, no planalto de terra vermelha do cerrado:
 - no centro, o Congresso Nacional EM OBRA: as duas torres gêmeas em estrutura de aço com andaimes, a cúpula e a cuia de concreto ainda cinzentas, guindastes;
 - em volta, caminhões levantando poeira vermelha, galpões de madeira com telhado de zinco dos acampamentos, operários (candangos) pequenos ao longe;
 - ao fundo, os dois eixos riscados na terra formando uma cruz e o horizonte enorme do cerrado com árvores retorcidas, céu amplo com nuvens.

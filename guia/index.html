@@ -1,368 +1,208 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>historia-timelapse — a história da cidade em 3D</title>
-<meta name="description" content="Motor local que transforma a história de uma cidade num timelapse 3D: relevo real, prédios do OpenStreetMap nascendo ano a ano, linha do tempo e cartões com fonte. Exemplos: Porto Alegre e Florianópolis.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-historia-timelapse/" 
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>historia-timelapse — a história da cidade em 3D</title><meta name="description" content="Motor local que transforma a história de uma cidade num timelapse 3D: relevo real, prédios do OpenStreetMap nascendo ano a ano, linha do tempo e cartões com fonte. Exemplos: Porto Alegre e Florianópolis."><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-historia-timelapse/" 
 <link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-historia-timelapse/" 
 <link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-historia-timelapse/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
-    color-scheme:dark;
-  }
-  body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
-    color-scheme:light;
-  }
-  body.light .hero .glow{opacity:.5}
-  body.light pre{background:#0e0e14;color:#d6d6e0}
-  body.light pre .c{color:#8a8a98}
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
-  a{color:var(--amb);text-decoration:none}
-  code,pre{font-family:"JetBrains Mono",monospace}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-  .mut{color:var(--mut)} .amb{color:var(--amb)}
-  .chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
-  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
-  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
-  nav .brand .emoji{font-size:1.25rem}
-  nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
-  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .pro:hover{filter:brightness(1.15)}
-  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
-  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
-  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
-  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
-  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
-  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
-  .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-  @media(max-width:760px){nav .links a.sec{display:none}}
-  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
-  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
-  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
-  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
-  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
-  .hero figure img{width:100%;height:auto;display:block}
-  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
-  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
-  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
-  section{padding:62px 0;border-bottom:1px solid var(--line)}
-  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
-  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
-  .grid{display:grid;gap:16px}
-  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
-  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-  .card h3{font-size:1.05rem;margin-bottom:.4em}
-  .card p{color:var(--mut);font-size:.92rem;margin:0}
-  .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(226,162,59,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
-  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
-  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
-  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
-  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
-  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
-  .step>div,.card{min-width:0}
-  p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-  .step h3{font-size:1.12rem;margin-bottom:.3em}
-  .step p{color:var(--mut);margin:.2em 0 .7em}
-  .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media(max-width:680px){.ex{grid-template-columns:1fr}}
-  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-  .ex figure img{width:100%;height:auto;display:block}
-  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
-  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-  .phase:last-child{border:none}
-  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
-  .phase .d strong{display:block;margin-bottom:.2em}
-  .phase .d span{color:var(--mut);font-size:.92rem}
-  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
-  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-  .yt{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
-  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .vid h3{margin:.9em 0 .3em}.vid p{color:var(--mut);margin:0}
-</style>
-</head>
-<body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{
+--bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+--txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; 
+color-scheme:dark;
+}
+body.light{
+--bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+--txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; 
+color-scheme:light;
+}
+body.light .hero .glow{opacity:.5}
+body.light pre{background:#0e0e14;color:#d6d6e0}
+body.light pre .c{color:#8a8a98}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+a{color:var(--amb);text-decoration:none}
+code,pre{font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mut{color:var(--mut)} .amb{color:var(--amb)}
+.chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+nav .brand .emoji{font-size:1.25rem}
+nav .sep{color:var(--mut);opacity:.45}
+nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .ARCKHÉ:hover{filter:brightness(1.15)}
 
-<nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">🗺️</span> historia-timelapse</a>
-  <span class="sep">|</span>
-  <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
-  </span>
-  <div class="links">
-    <a class="sec" href="#exemplos">Vídeos</a>
-    <a class="sec" href="#oque">O que é</a>
-    <a class="sec" href="#fluxo">Como funciona</a>
-    <a class="sec" href="#guia">Guia de uso</a>
-    <a class="sec" href="#roadmap">Roadmap</a>
-    <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-historia-timelapse" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
 
-<header class="hero" id="top">
-  <div class="glow"></div>
-  <div class="wrap">
-    <div>
-      <span class="chip">Timelapse 3D · 100% local</span>
-      <h1>A história da cidade, crescendo <span class="amb">no mapa</span></h1>
-      <p class="lead">Do primeiro povoado até hoje: a cidade nasce e cresce em 3D, com ano, população, bandeira de cada época e cartões com fonte. Sem IA de vídeo e sem custo de render.</p>
-      <div class="cta">
-        <a class="btn" href="#exemplos">Ver os vídeos</a>
-        <a class="btn ghost" href="#guia">Começar o guia</a>
-      </div>
-    </div>
-    <figure><img src="../capa/capa.png" alt="Banner: História em 3D"></figure>
-  </div>
-</header>
-
-<section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
-  <p>O historia-timelapse é um conjunto de scripts que transforma a história de uma cidade num vídeo em 3D, em timelapse. Ele usa o relevo real do terreno e os prédios do OpenStreetMap: cada prédio "nasce" no ano em que o bairro dele foi ocupado, e a cidade cresce na tela junto com o contador de população do IBGE. Os acontecimentos aparecem em cartões com número, explicação e fonte. Para usar, você precisa de um computador com placa de vídeo, Python e Node, e de uma pesquisa histórica da cidade.</p>
-</div></section>
-
-<section id="exemplos"><div class="wrap">
-  <span class="chip">Vídeos</span>
-  <h2>Os vídeos</h2>
-  <p class="sub">Feitos com este motor, no canal Aventuras ARCKHÉ. Cada cidade tem versão sem narração e narrada.</p>
-  <div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px">
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/auBCnC78Xtk" title="Florianópolis — de Desterro à capital" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Florianópolis — de Desterro à capital</h3>
-      <p>6 min: sambaquis, Dias Velho, fortalezas, açorianos, a invasão espanhola de 1777, as pontes e os aterros. Narrada: <a href="https://www.youtube.com/watch?v=GBJRZvfHRVU" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=auBCnC78Xtk" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Ij4KsTN_SB0" title="Rio de Janeiro — de 1500 à metrópole" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Rio de Janeiro — de 1500 à metrópole</h3>
-      <p>7 min: tupinambás, França Antártica, a Corte em 1808, Império e República. Narrada: <a href="https://www.youtube.com/watch?v=Useg7_N_38E" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=Ij4KsTN_SB0" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/NY7K_vMYLx8" title="Itaguaí — da aldeia ao porto" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Itaguaí — da aldeia ao porto</h3>
-      <p>6 min: da aldeia jesuíta à fazenda de Santa Cruz e ao porto. Narrada: <a href="https://www.youtube.com/watch?v=CNwLpoIqQ_A" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=NY7K_vMYLx8" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/dalR1xWPFlE" title="Centro de Itaguaí — as ruas, de perto" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Centro de Itaguaí — as ruas, de perto</h3>
-      <p>5 min, com a câmera nas ruas e nos prédios históricos. Narrada: <a href="https://www.youtube.com/watch?v=XiF00d20oi8" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=dalR1xWPFlE" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/WzPVdaal1OY" title="Porto Alegre com luz real (Mitsuba)" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Porto Alegre com luz real (Mitsuba)</h3>
-      <p>1min35, narrado: o mesmo Porto Alegre com relevo e prédios iluminados por path tracing na GPU — sombras de verdade e prédios subindo no ano do bairro. <a href="https://www.youtube.com/watch?v=WzPVdaal1OY" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-    <div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/MBBZXnTh6Lg" title="Porto Alegre — 1772 a 2024" loading="lazy" allowfullscreen></iframe></div>
-      <h3>Porto Alegre — 1772 a 2024</h3>
-      <p>1min35, narrado (o piloto): fundação, cercos farroupilhas, a cheia de 1941, o Muro da Mauá e a cheia de 2024. <a href="https://www.youtube.com/watch?v=MBBZXnTh6Lg" target="_blank" rel="noopener">Abrir no YouTube</a></p></div>
-  </div>
-</div></section>
-
-<section id="oque"><div class="wrap">
-  <span class="chip">O que é</span>
-  <h2>Um motor de história em mapa 3D</h2>
-  <p class="sub">Dados reais em vez de imagens inventadas.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-historia-timelapse/guia/" alt="Banner com os recursos do historia-timelapse" loading="lazy" style="width:100%;display:block"></figure>
-  <div class="grid g3">
-    <div class="card"><h3>🏙️ A cidade nasce ano a ano</h3><p>Relevo Copernicus de 30 m e prédios do OpenStreetMap (com a base aberta da Microsoft onde o OSM tem pouco). Cada prédio ganha um ano pelo bairro e pela curva de população.</p></div>
-    <div class="card"><h3>📜 Cartões com fonte</h3><p>Cada evento tem título, número grande, explicação e fonte. Ano, população (censos do IBGE) e bandeira do regime mudam no canto da tela.</p></div>
-    <div class="card"><h3>🎬 Efeitos de história</h3><p>Globo com zoom até a cidade, linha do tempo, frotas navegando, cercos, fortalezas, pontes desenhadas, aterros crescendo em cor e cheias subindo.</p></div>
-  </div>
-</div></section>
-
-<section id="fluxo"><div class="wrap">
-  <span class="chip">Como funciona</span>
-  <h2>Do dado ao vídeo</h2>
-  <p class="sub">Tudo roda na sua máquina: deck.gl no Chrome com a GPU, cerca de 0,1 s por quadro em 1080p.</p>
-  <div class="flow">
-    <span>Pesquisa histórica</span><span class="arr">→</span>
-    <span>OSM + relevo</span><span class="arr">→</span>
-    <span>Ano de cada prédio</span><span class="arr">→</span>
-    <span>Roteiro (blocos)</span><span class="arr">→</span>
-    <span>Cena</span><span class="arr">→</span>
-    <span>Render + trilha</span>
-  </div>
-  <div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px">
-    <figure style="margin:0"><img src="assets/ex-globo.jpg" alt="Abertura com o globo" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Abertura: globo com zoom até a cidade</figcaption></figure>
-    <figure style="margin:0"><img src="assets/ex-floripa-forte.jpg" alt="Fortaleza de Anhatomirim em destaque" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Fortaleza de Anhatomirim (1739) em destaque</figcaption></figure>
-    <figure style="margin:0"><img src="assets/ex-floripa-ufsc.jpg" alt="Florianópolis em 1961" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Florianópolis em 1961: nasce a UFSC</figcaption></figure>
-    <figure style="margin:0"><img src="assets/ex-poa-cheia.jpg" alt="Porto Alegre na cheia de 2024" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Porto Alegre, maio de 2024: a água volta ao Centro</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="pre"><div class="wrap">
-  <span class="chip">Pré-requisitos</span>
-  <h2>O que precisa</h2>
-  <p class="sub">Linux com placa de vídeo, Python 3, Node 20+ e ffmpeg. Os dados são arquivos públicos baixados por um script; não há API nem custo.</p>
-  <div class="grid g3">
-    <div class="card"><h3>Programas</h3><p>Python, Node, ffmpeg e git.</p><pre><span class="k">sudo apt install</span> python3-venv ffmpeg git
-<span class="c"># Node 20+: via nvm (nvm install 20) ou NodeSource — o nodejs do apt é antigo</span></pre></div>
-    <div class="card"><h3>Placa de vídeo</h3><p>O render usa o Chrome com a GPU (Vulkan). Sem Vulkan, rode com <code>GL="--use-angle=gl"</code> antes do comando (mais lento).</p><pre><span class="c"># ~0,1 s por quadro em 1080p numa GPU NVIDIA</span></pre></div>
-    <div class="card"><h3>Espaço em disco</h3><p>O recorte regional do OSM tem centenas de MB (o Sul do Brasil, ~430 MB). Cada bloco de relevo tem 20–50 MB.</p><pre><span class="c"># tudo fica na pasta dl/ (fora do git)</span></pre></div>
-  </div>
-</div></section>
-
-<section id="guia"><div class="wrap">
-  <span class="chip">Guia de uso · passo a passo</span>
-  <h2>Faça o vídeo da sua cidade</h2>
-  <p class="sub">Cada cidade mora em <code>cidades/&lt;id&gt;/</code>. Os scripts leem a cidade pela variável <code>CIDADE</code>. Os exemplos usam Florianópolis (<code>floripa</code>): troque pelo id da sua cidade em todos os comandos e mantenha <code>export CIDADE=&lt;id&gt;</code> no terminal (sem ele os scripts param com aviso).</p>
-
-  <div class="step"><div class="b">0</div><div>
-    <h3>Baixe o projeto e instale</h3>
-    <p>Cria o ambiente Python (venv = uma pasta com as bibliotecas só deste projeto) e instala o Playwright, que abre o Chrome para gravar os quadros.</p>
-<pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-historia-timelapse && <span class="k">cd</span> historia-timelapse
-<span class="k">python3 -m venv .venv</span>
-<span class="k">.venv/bin/pip install</span> osmium tifffile imagecodecs \
-    shapely numpy pyproj scipy pillow
-<span class="k">cd motor && npm i && npx playwright install --with-deps chromium && cd ..</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">1</div><div>
-    <h3>Crie a configuração da cidade</h3>
-    <p><code>bbox</code> é o retângulo do mapa em graus: oeste, sul, leste, norte (dá para desenhar em bboxfinder.com). <code>municipio_osm</code> é o nome exato do município no OpenStreetMap. <code>centro_antigo</code> é o ponto onde a cidade começou.</p>
-<pre><span class="c"># cidades/floripa/config.json</span>
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
+nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(108,103,189,.12)}
+.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+.tgl:hover{border-color:var(--amb)}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+@media(max-width:760px){nav .links a.sec{display:none}}
+@media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(108,103,189,.22),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+.hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+.hero figure img{width:100%;height:auto;display:block}
+.resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+.resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+section{padding:62px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:1.05rem;margin-bottom:.4em}
+.card p{color:var(--mut);font-size:.92rem;margin:0}
+.num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(108,103,189,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+.flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+.step>div,.card{min-width:0}
+p code,li code,td code{overflow-wrap:anywhere}
+.step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.12rem;margin-bottom:.3em}
+.step p{color:var(--mut);margin:.2em 0 .7em}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:680px){.ex{grid-template-columns:1fr}}
+.ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.ex figure img{width:100%;height:auto;display:block}
+.ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+.phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.phase:last-child{border:none}
+.phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+.phase .d strong{display:block;margin-bottom:.2em}
+.phase .d span{color:var(--mut);font-size:.92rem}
+footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid h3{margin:.9em 0 .3em}.vid p{color:var(--mut);margin:0}
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="#top"><span class="emoji">🗺️</span> historia-timelapse</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="#exemplos">Vídeos</a><a class="sec" href="#oque">O que é</a><a class="sec" href="#fluxo">Como funciona</a><a class="sec" href="#guia">Guia de uso</a><a class="sec" href="#roadmap">Roadmap</a><span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-historia-timelapse" target="_blank" rel="noopener">GitHub</a></div></div></nav><header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Timelapse 3D · 100% local</span><h1>A história da cidade, crescendo <span class="amb">no mapa</span></h1><p class="lead">Do primeiro povoado até hoje: a cidade nasce e cresce em 3D, com ano, população, bandeira de cada época e cartões com fonte. Sem IA de vídeo e sem custo de render.</p><div class="cta"><a class="btn" href="#exemplos">Ver os vídeos</a><a class="btn ghost" href="#guia">Começar o guia</a></div></div><figure><img src="../capa/capa.png" alt="Banner: História em 3D"></figure></div></header><section id="resumo" class="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>O historia-timelapse é um conjunto de scripts que transforma a história de uma cidade num vídeo em 3D, em timelapse. Ele usa o relevo real do terreno e os prédios do OpenStreetMap: cada prédio "nasce" no ano em que o bairro dele foi ocupado, e a cidade cresce na tela junto com o contador de população do IBGE. Os acontecimentos aparecem em cartões com número, explicação e fonte. Para usar, você precisa de um computador com placa de vídeo, Python e Node, e de uma pesquisa histórica da cidade.</p></div></section><section id="exemplos"><div class="wrap"><span class="chip">Vídeos</span><h2>Os vídeos</h2><p class="sub">Feitos com este motor, no canal Aventuras ARCKHÉ. Cada cidade tem versão sem narração e narrada.</p><div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px"><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/auBCnC78Xtk" title="Florianópolis — de Desterro à capital" loading="lazy" allowfullscreen></iframe></div><h3>Florianópolis — de Desterro à capital</h3><p>6 min: sambaquis, Dias Velho, fortalezas, açorianos, a invasão espanhola de 1777, as pontes e os aterros. Narrada: <a href="https://www.youtube.com/watch?v=GBJRZvfHRVU" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=auBCnC78Xtk" target="_blank" rel="noopener">Abrir no YouTube</a></p></div><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/Ij4KsTN_SB0" title="Rio de Janeiro — de 1500 à metrópole" loading="lazy" allowfullscreen></iframe></div><h3>Rio de Janeiro — de 1500 à metrópole</h3><p>7 min: tupinambás, França Antártica, a Corte em 1808, Império e República. Narrada: <a href="https://www.youtube.com/watch?v=Useg7_N_38E" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=Ij4KsTN_SB0" target="_blank" rel="noopener">Abrir no YouTube</a></p></div><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/NY7K_vMYLx8" title="Itaguaí — da aldeia ao porto" loading="lazy" allowfullscreen></iframe></div><h3>Itaguaí — da aldeia ao porto</h3><p>6 min: da aldeia jesuíta à fazenda de Santa Cruz e ao porto. Narrada: <a href="https://www.youtube.com/watch?v=CNwLpoIqQ_A" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=NY7K_vMYLx8" target="_blank" rel="noopener">Abrir no YouTube</a></p></div><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/dalR1xWPFlE" title="Centro de Itaguaí — as ruas, de perto" loading="lazy" allowfullscreen></iframe></div><h3>Centro de Itaguaí — as ruas, de perto</h3><p>5 min, com a câmera nas ruas e nos prédios históricos. Narrada: <a href="https://www.youtube.com/watch?v=XiF00d20oi8" target="_blank" rel="noopener">aqui</a>. <a href="https://www.youtube.com/watch?v=dalR1xWPFlE" target="_blank" rel="noopener">Abrir no YouTube</a></p></div><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/WzPVdaal1OY" title="Porto Alegre com luz real (Mitsuba)" loading="lazy" allowfullscreen></iframe></div><h3>Porto Alegre com luz real (Mitsuba)</h3><p>1min35, narrado: o mesmo Porto Alegre com relevo e prédios iluminados por path tracing na GPU — sombras de verdade e prédios subindo no ano do bairro. <a href="https://www.youtube.com/watch?v=WzPVdaal1OY" target="_blank" rel="noopener">Abrir no YouTube</a></p></div><div class="vid"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/MBBZXnTh6Lg" title="Porto Alegre — 1772 a 2024" loading="lazy" allowfullscreen></iframe></div><h3>Porto Alegre — 1772 a 2024</h3><p>1min35, narrado (o piloto): fundação, cercos farroupilhas, a cheia de 1941, o Muro da Mauá e a cheia de 2024. <a href="https://www.youtube.com/watch?v=MBBZXnTh6Lg" target="_blank" rel="noopener">Abrir no YouTube</a></p></div></div></div></section><section id="oque"><div class="wrap"><span class="chip">O que é</span><h2>Um motor de história em mapa 3D</h2><p class="sub">Dados reais em vez de imagens inventadas.</p><figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-historia-timelapse/guia/" alt="Banner com os recursos do historia-timelapse" loading="lazy" style="width:100%;display:block"></figure><div class="grid g3"><div class="card"><h3>🏙️ A cidade nasce ano a ano</h3><p>Relevo Copernicus de 30 m e prédios do OpenStreetMap (com a base aberta da Microsoft onde o OSM tem pouco). Cada prédio ganha um ano pelo bairro e pela curva de população.</p></div><div class="card"><h3>📜 Cartões com fonte</h3><p>Cada evento tem título, número grande, explicação e fonte. Ano, população (censos do IBGE) e bandeira do regime mudam no canto da tela.</p></div><div class="card"><h3>🎬 Efeitos de história</h3><p>Globo com zoom até a cidade, linha do tempo, frotas navegando, cercos, fortalezas, pontes desenhadas, aterros crescendo em cor e cheias subindo.</p></div></div></div></section><section id="fluxo"><div class="wrap"><span class="chip">Como funciona</span><h2>Do dado ao vídeo</h2><p class="sub">Tudo roda na sua máquina: deck.gl no Chrome com a GPU, cerca de 0,1 s por quadro em 1080p.</p><div class="flow"><span>Pesquisa histórica</span><span class="arr">→</span><span>OSM + relevo</span><span class="arr">→</span><span>Ano de cada prédio</span><span class="arr">→</span><span>Roteiro (blocos)</span><span class="arr">→</span><span>Cena</span><span class="arr">→</span><span>Render + trilha</span></div><div class="grid g2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px"><figure style="margin:0"><img src="assets/ex-globo.jpg" alt="Abertura com o globo" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Abertura: globo com zoom até a cidade</figcaption></figure><figure style="margin:0"><img src="assets/ex-floripa-forte.jpg" alt="Fortaleza de Anhatomirim em destaque" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Fortaleza de Anhatomirim (1739) em destaque</figcaption></figure><figure style="margin:0"><img src="assets/ex-floripa-ufsc.jpg" alt="Florianópolis em 1961" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Florianópolis em 1961: nasce a UFSC</figcaption></figure><figure style="margin:0"><img src="assets/ex-poa-cheia.jpg" alt="Porto Alegre na cheia de 2024" loading="lazy" style="width:100%;border-radius:12px"><figcaption style="color:var(--mut);font-size:.9rem">Porto Alegre, maio de 2024: a água volta ao Centro</figcaption></figure></div></div></section><section id="pre"><div class="wrap"><span class="chip">Pré-requisitos</span><h2>O que precisa</h2><p class="sub">Linux com placa de vídeo, Python 3, Node 20+ e ffmpeg. Os dados são arquivos públicos baixados por um script; não há API nem custo.</p><div class="grid g3"><div class="card"><h3>Programas</h3><p>Python, Node, ffmpeg e git.</p><pre><span class="k">sudo apt install</span> python3-venv ffmpeg git
+<span class="c"># Node 20+: via nvm (nvm install 20) ou NodeSource — o nodejs do apt é antigo</span></pre></div><div class="card"><h3>Placa de vídeo</h3><p>O render usa o Chrome com a GPU (Vulkan). Sem Vulkan, rode com <code>GL="--use-angle=gl"</code> antes do comando (mais lento).</p><pre><span class="c"># ~0,1 s por quadro em 1080p numa GPU NVIDIA</span></pre></div><div class="card"><h3>Espaço em disco</h3><p>O recorte regional do OSM tem centenas de MB (o Sul do Brasil, ~430 MB). Cada bloco de relevo tem 20–50 MB.</p><pre><span class="c"># tudo fica na pasta dl/ (fora do git)</span></pre></div></div></div></section><section id="guia"><div class="wrap"><span class="chip">Guia de uso · passo a passo</span><h2>Faça o vídeo da sua cidade</h2><p class="sub">Cada cidade mora em <code>cidades/&lt;id&gt;/</code>. Os scripts leem a cidade pela variável <code>CIDADE</code>. Os exemplos usam Florianópolis (<code>floripa</code>): troque pelo id da sua cidade em todos os comandos e mantenha <code>export CIDADE=&lt;id&gt;</code> no terminal (sem ele os scripts param com aviso).</p><div class="step"><div class="b">0</div><div><h3>Baixe o projeto e instale</h3><p>Cria o ambiente Python (venv = uma pasta com as bibliotecas só deste projeto) e instala o Playwright, que abre o Chrome para gravar os quadros.</p><pre><span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-historia-timelapse && <span class="k">cd</span> historia-timelapse
+<span class="k">python3 -m venv .venv</span><span class="k">.venv/bin/pip install</span> osmium tifffile imagecodecs \
+shapely numpy pyproj scipy pillow
+<span class="k">cd motor && npm i && npx playwright install --with-deps chromium && cd ..</span></pre></div></div><div class="step"><div class="b">1</div><div><h3>Crie a configuração da cidade</h3><p><code>bbox</code> é o retângulo do mapa em graus: oeste, sul, leste, norte (dá para desenhar em bboxfinder.com). <code>municipio_osm</code> é o nome exato do município no OpenStreetMap. <code>centro_antigo</code> é o ponto onde a cidade começou.</p><pre><span class="c"># cidades/floripa/config.json</span>
 { "nome": "Florianópolis", "bbox": [-48.80, -27.92, -48.33, -27.33],
-  "pbf": "dl/sul.osm.pbf",
-  "pbf_url": "https://download.geofabrik.de/south-america/brazil/sul-latest.osm.pbf",
-  "municipio_osm": "Florianópolis", "centro_antigo": [-48.5490, -27.5965],
-  "pais_microsoft": "Brazil" }
-<span class="c"># opcionais: "efeitos" (pontes, fortes, aterros), "tex" (tamanho da textura),</span>
-<span class="c"># "agua_baixa_m", "pop_modelo_extra" — veja cidades/floripa/config.json</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">2</div><div>
-    <h3>Baixe os dados públicos</h3>
-    <p>O script baixa o recorte do OSM (formato <code>.pbf</code>), os blocos de relevo que cobrem o seu <code>bbox</code> e, com <code>--microsoft</code>, os prédios da Microsoft para onde o OSM tem pouco prédio.</p>
-<pre><span class="k">export CIDADE=floripa</span>
-<span class="k">.venv/bin/python -I scripts/baixar_dados.py</span> --microsoft</pre>
-  </div></div>
-
-  <div class="step"><div class="b">3</div><div>
-    <h3>Faça a pesquisa histórica</h3>
-    <p>Em <code>cidades/&lt;id&gt;/dados/pesquisa/</code> vão três arquivos. Copie os de Florianópolis como modelo e troque o conteúdo.</p>
-<pre><span class="c"># populacao.json — censos e estimativas</span>
+"pbf": "dl/sul.osm.pbf",
+"pbf_url": "https://download.geofabrik.de/south-america/brazil/sul-latest.osm.pbf",
+"municipio_osm": "Florianópolis", "centro_antigo": [-48.5490, -27.5965],
+"pais_microsoft": "Brazil" }
+<span class="c"># opcionais: "efeitos" (pontes, fortes, aterros), "tex" (tamanho da textura),</span><span class="c"># "agua_baixa_m", "pop_modelo_extra" — veja cidades/floripa/config.json</span></pre></div></div><div class="step"><div class="b">2</div><div><h3>Baixe os dados públicos</h3><p>O script baixa o recorte do OSM (formato <code>.pbf</code>), os blocos de relevo que cobrem o seu <code>bbox</code> e, com <code>--microsoft</code>, os prédios da Microsoft para onde o OSM tem pouco prédio.</p><pre><span class="k">export CIDADE=floripa</span><span class="k">.venv/bin/python -I scripts/baixar_dados.py</span> --microsoft</pre></div></div><div class="step"><div class="b">3</div><div><h3>Faça a pesquisa histórica</h3><p>Em <code>cidades/&lt;id&gt;/dados/pesquisa/</code> vão três arquivos. Copie os de Florianópolis como modelo e troque o conteúdo.</p><pre><span class="c"># populacao.json — censos e estimativas</span>
 { "serie": [ { "ano": 1872, "pop": 25709, "fonte_url": "https://..." } ] }
 <span class="c"># eventos.json — um evento por item, com coordenada e fonte</span>
 { "eventos": [ { "id": "ponte-hercilio", "ano": 1926, "titulo_curto_PT": "A PONTE HERCÍLIO LUZ",
-    "legenda": "...", "detalhe": "...", "numero_impacto": "821 METROS",
-    "local": { "lat": -27.5935, "lon": -48.5649 }, "fontes": ["https://..."] } ] }
+"legenda": "...", "detalhe": "...", "numero_impacto": "821 METROS",
+"local": { "lat": -27.5935, "lon": -48.5649 }, "fontes": ["https://..."] } ] }
 <span class="c"># bairros_epocas.json — ano em que cada bairro passou a ser ocupado</span>
-{ "bairros": [ { "bairro": "Trindade", "ano_aprox_ocupacao": 1960 } ] }</pre>
-  </div></div>
-
-  <div class="step"><div class="b">4</div><div>
-    <h3>Prepare o mapa</h3>
-    <p>Recorta prédios, água e bairros, monta o relevo com o mar, dá a cada prédio um ano de nascimento e prepara pontes, fortes e aterros.</p>
-<pre><span class="k">.venv/bin/python -I scripts/extrai_osm.py</span>   <span class="c"># usa o "pbf" do config</span>
-<span class="k">.venv/bin/python -I scripts/extrai_msbuild.py</span>   <span class="c"># só se baixou os prédios da Microsoft</span>
-<span class="k">.venv/bin/python -I scripts/prep_terreno.py</span>
-<span class="k">.venv/bin/python -I scripts/prep_predios.py</span>
-<span class="k">.venv/bin/python -I scripts/modelo_anos.py</span>
-<span class="k">.venv/bin/python -I scripts/extrai_feicoes.py</span>
-<span class="k">.venv/bin/python -I scripts/prep_efeitos.py</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">5</div><div>
-    <h3>Escreva o roteiro e gere a cena</h3>
-    <p>O <code>roteiro.json</code> é um objeto com a lista <code>"blocos"</code> (e, se usar, <code>"linhas"</code>, <code>"fortes"</code>, <code>"areas"</code> e <code>"regimes"</code>). Para uma cidade nova você escreve esse arquivo à mão, ou copia e adapta <code>cidades/floripa/roteiro_floripa.py</code>, que o monta a partir do <code>eventos.json</code>. Cada bloco tem os anos (início, ano do evento, fim), a câmera de ida e de chegada, a duração e o cartão. Em Florianópolis ele é montado por <code>roteiro_floripa.py</code> a partir da pesquisa; use como modelo.</p>
-<pre><span class="c"># um bloco do roteiro.json</span>
+{ "bairros": [ { "bairro": "Trindade", "ano_aprox_ocupacao": 1960 } ] }</pre></div></div><div class="step"><div class="b">4</div><div><h3>Prepare o mapa</h3><p>Recorta prédios, água e bairros, monta o relevo com o mar, dá a cada prédio um ano de nascimento e prepara pontes, fortes e aterros.</p><pre><span class="k">.venv/bin/python -I scripts/extrai_osm.py</span><span class="c"># usa o "pbf" do config</span><span class="k">.venv/bin/python -I scripts/extrai_msbuild.py</span><span class="c"># só se baixou os prédios da Microsoft</span><span class="k">.venv/bin/python -I scripts/prep_terreno.py</span><span class="k">.venv/bin/python -I scripts/prep_predios.py</span><span class="k">.venv/bin/python -I scripts/modelo_anos.py</span><span class="k">.venv/bin/python -I scripts/extrai_feicoes.py</span><span class="k">.venv/bin/python -I scripts/prep_efeitos.py</span></pre></div></div><div class="step"><div class="b">5</div><div><h3>Escreva o roteiro e gere a cena</h3><p>O <code>roteiro.json</code> é um objeto com a lista <code>"blocos"</code> (e, se usar, <code>"linhas"</code>, <code>"fortes"</code>, <code>"areas"</code> e <code>"regimes"</code>). Para uma cidade nova você escreve esse arquivo à mão, ou copia e adapta <code>cidades/floripa/roteiro_floripa.py</code>, que o monta a partir do <code>eventos.json</code>. Cada bloco tem os anos (início, ano do evento, fim), a câmera de ida e de chegada, a duração e o cartão. Em Florianópolis ele é montado por <code>roteiro_floripa.py</code> a partir da pesquisa; use como modelo.</p><pre><span class="c"># um bloco do roteiro.json</span>
 { "id": "ponte-hercilio", "anos": [1895, 1926, 1927], "pulo": 2.0, "dur": 9.5,
-  "cam": [ {"lon": -48.552, "lat": -27.600, "zoom": 14, "pitch": 58, "bearing": -40},
-           {"lon": -48.570, "lat": -27.602, "zoom": 13.7, "pitch": 60, "bearing": -70} ],
-  "cartao": { "numero": "821 METROS", "titulo": "A ponte <b>Hercílio Luz</b>",
-              "legenda": "...", "detalhe": "...", "fonte": "IBGE" },
-  "destaca": ["linha:hercilio"] }
-<span class="c"># anos: [início, ano do evento, fim]; "pulo": segundos em que o tempo corre até o ano do evento</span>
-<span class="c"># cam: lon/lat do centro, zoom (12 = bairro, 14 = quadra), pitch (inclinação 0–60), bearing (rumo em graus)</span>
-<span class="c"># "destaca": "linha:&lt;id&gt;" | "forte:&lt;id&gt;" | "area:&lt;id&gt;" — ids definidos em "efeitos" no config e listados no topo do roteiro</span>
-<span class="c"># ajuste a câmera olhando os quadros do passo 6</span>
-<span class="k">python3</span> cidades/floripa/roteiro_floripa.py
-<span class="k">.venv/bin/python -I scripts/gerar_cena.py</span>   <span class="c"># gera cidades/floripa/cena/cena.js</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">6</div><div>
-    <h3>Confira alguns quadros</h3>
-    <p>Grava só os segundos pedidos, para olhar enquadramento, cartões e efeitos antes do vídeo inteiro.</p>
-<pre><span class="k">cd motor && node render.mjs</span> ../cidades/floripa/cena --quadros 20,60,120 && <span class="k">cd ..</span>
-<span class="c"># as imagens q_*.jpg ficam em cidades/floripa/cena/</span></pre>
-  </div></div>
-
-  <div class="step"><div class="b">7</div><div>
-    <h3>Renderize, ponha a música e junte</h3>
-    <p>O render é feito em trechos de 60 s (o navegador reinicia entre eles, para não faltar memória). Ponha músicas instrumentais suas (.mp3) em <code>cidades/floripa/musica/</code>; elas tocam em ordem alfabética, em laço.</p>
-<pre><span class="k">bash motor/render_trechos.sh</span> cidades/floripa/cena cidades/floripa/final/video.mp4
-<span class="k">.venv/bin/python -I scripts/montar_musica.py</span>   <span class="c"># cidades/floripa/final/audio.wav</span>
-<span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio.wav \
-  -map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa.mp4</pre>
-  </div></div>
-
-  <div class="step"><div class="b">8</div><div>
-    <h3>Versão narrada (opcional)</h3>
-    <p>A narração é uma camada de áudio sobre o mesmo vídeo: um texto por bloco em <code>cidades/&lt;id&gt;/narracao.json</code>, encaixado no início de cada evento. A gravação usa um motor de voz local do autor (<code>cardshorts</code>, fora deste repositório); com outra voz, grave um arquivo por bloco e preencha <code>narracao/tempos.json</code>.</p>
-<pre><span class="c"># narracao/tempos.json, se gravar com outra voz: {"&lt;bloco&gt;": {"dur": 6.2, "wav": "caminho.wav", "texto": "...", "ouvido": "..."}}</span>
-<span class="k">python3 scripts/narrar.py</span>          <span class="c"># só com o cardshorts; com outra voz, pule e preencha o tempos.json</span>
-<span class="k">python3 scripts/montar_narrada.py</span>   <span class="c"># final/audio-narrado.wav</span>
-<span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio-narrado.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa-narrado.mp4</pre>
-  </div></div>
-  <div class="step"><div class="b">9</div><div>
-    <h3>Render com luz real (opcional, GPU NVIDIA)</h3>
-    <p>O mesmo vídeo com o relevo e os prédios iluminados por <em>path tracing</em> no <strong>Mitsuba 3</strong>: sombras entre os prédios, volume de maquete e prédios subindo no ano deles. O motor desenha por cima o HUD, os cartões e os efeitos, como sempre. Leva ~45 min para 95 s de vídeo (o render normal, ~5 min). Detalhes: <a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse/blob/main/docs/RENDER-LUZ-REAL.md">docs/RENDER-LUZ-REAL.md</a>.</p>
-    <p><strong>Os dois formatos e o Blender</strong> (mesmo roteiro, mesmos cartões e efeitos; muda só o relevo e os prédios):</p>
-    <ul>
-      <li><strong>Padrão</strong> (deck.gl no Chrome): 0,07–0,11 s por quadro. Porto Alegre (95 s) em ~5 min, Florianópolis (6 min) em ~17 min. É o de todo vídeo e toda revisão.</li>
-      <li><strong>Luz real</strong> (Mitsuba + motor por cima): ~0,75–0,95 s por quadro. Porto Alegre em ~45 min, Florianópolis em ~3 h (estimado). Versão de destaque, depois do padrão aprovado.</li>
-      <li><strong>Blender</strong> (não usado): aqui roda só pelo processador, ~40 s por quadro. Porto Alegre levaria ~32 h e Florianópolis ~5 dias. Não há Blender oficial com GPU para Linux ARM64.</li>
-    </ul>
-<pre><span class="k">.venv/bin/pip install</span> mitsuba==3.9.1 drjit==1.5.0 mapbox-earcut
-<span class="k">bash motor/render_luz.sh</span> cidades/floripa/cena cidades/floripa/final/floripa-mitsuba-video.mp4 64</pre>
-  </div></div>
-</div></section>
-
-<section id="roadmap"><div class="wrap">
-  <span class="chip">Roadmap</span>
-  <h2>Próximos passos</h2>
-  <p class="sub">O que já existe e o que vem.</p>
-  <div class="phase"><div class="tag">Feito</div><div class="d"><strong>Porto Alegre e Florianópolis</strong><span>Motor com globo, linha do tempo, cartões com fonte, cheias, cercos, fortalezas, pontes e aterros.</span></div></div>
-  <div class="phase"><div class="tag">Novo</div><div class="d"><strong>Luz real com Mitsuba (GPU)</strong><span>Sombras e luz de maquete por path tracing. <a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse/blob/main/docs/RENDER-GPU-ALTERNATIVAS.md">Comparação medida: deck.gl × Blender × Mitsuba</a>.</span></div></div>
-  <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Versão com imagens antigas</strong><span>Gravuras e fotos históricas em domínio público entrando junto dos eventos.</span></div></div>
-  <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais cidades e skill</strong><span>Transformar o fluxo numa skill para fazer uma cidade nova só com a pesquisa.</span></div></div>
-</div></section>
-
-<footer>
-  <div class="wrap">
-    <div class="pill">deck.gl</div><div class="pill">OpenStreetMap</div><div class="pill">Copernicus DEM</div><div class="pill">Playwright</div>
-    <p style="margin-top:18px">historia-timelapse · dados abertos, render local ·
-      <a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse">linnoff88-dev/historia-timelapse</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-  </div>
-</footer>
-<script>
-  (function(){
-    var KEY='historia-timelapse-theme'; // troque historia-timelapse pelo nome do projeto
-    var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
-    t.addEventListener('click',function(){
-      var light=b.classList.toggle('light');
-      t.textContent=light?'☀️':'🌙';
-      localStorage.setItem(KEY, light?'light':'dark');
+"cam": [ {"lon": -48.552, "lat": -27.600, "zoom": 14, "pitch": 58, "bearing": -40},
+{"lon": -48.570, "lat": -27.602, "zoom": 13.7, "pitch": 60, "bearing": -70} ],
+"cartao": { "numero": "821 METROS", "titulo": "A ponte <b>Hercílio Luz</b>",
+"legenda": "...", "detalhe": "...", "fonte": "IBGE" },
+"destaca": ["linha:hercilio"] }
+<span class="c"># anos: [início, ano do evento, fim]; "pulo": segundos em que o tempo corre até o ano do evento</span><span class="c"># cam: lon/lat do centro, zoom (12 = bairro, 14 = quadra), pitch (inclinação 0–60), bearing (rumo em graus)</span><span class="c"># "destaca": "linha:&lt;id&gt;" | "forte:&lt;id&gt;" | "area:&lt;id&gt;" — ids definidos em "efeitos" no config e listados no topo do roteiro</span><span class="c"># ajuste a câmera olhando os quadros do passo 6</span><span class="k">python3</span> cidades/floripa/roteiro_floripa.py
+<span class="k">.venv/bin/python -I scripts/gerar_cena.py</span><span class="c"># gera cidades/floripa/cena/cena.js</span></pre></div></div><div class="step"><div class="b">6</div><div><h3>Confira alguns quadros</h3><p>Grava só os segundos pedidos, para olhar enquadramento, cartões e efeitos antes do vídeo inteiro.</p><pre><span class="k">cd motor && node render.mjs</span> ../cidades/floripa/cena --quadros 20,60,120 && <span class="k">cd ..</span><span class="c"># as imagens q_*.jpg ficam em cidades/floripa/cena/</span></pre></div></div><div class="step"><div class="b">7</div><div><h3>Renderize, ponha a música e junte</h3><p>O render é feito em trechos de 60 s (o navegador reinicia entre eles, para não faltar memória). Ponha músicas instrumentais suas (.mp3) em <code>cidades/floripa/musica/</code>; elas tocam em ordem alfabética, em laço.</p><pre><span class="k">bash motor/render_trechos.sh</span> cidades/floripa/cena cidades/floripa/final/video.mp4
+<span class="k">.venv/bin/python -I scripts/montar_musica.py</span><span class="c"># cidades/floripa/final/audio.wav</span><span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio.wav \
+-map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa.mp4</pre></div></div><div class="step"><div class="b">8</div><div><h3>Versão narrada (opcional)</h3><p>A narração é uma camada de áudio sobre o mesmo vídeo: um texto por bloco em <code>cidades/&lt;id&gt;/narracao.json</code>, encaixado no início de cada evento. A gravação usa um motor de voz local do autor (<code>cardshorts</code>, fora deste repositório); com outra voz, grave um arquivo por bloco e preencha <code>narracao/tempos.json</code>.</p><pre><span class="c"># narracao/tempos.json, se gravar com outra voz: {"&lt;bloco&gt;": {"dur": 6.2, "wav": "caminho.wav", "texto": "...", "ouvido": "..."}}</span><span class="k">python3 scripts/narrar.py</span><span class="c"># só com o cardshorts; com outra voz, pule e preencha o tempos.json</span><span class="k">python3 scripts/montar_narrada.py</span><span class="c"># final/audio-narrado.wav</span><span class="k">ffmpeg</span> -i cidades/floripa/final/video.mp4 -i cidades/floripa/final/audio-narrado.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest cidades/floripa/final/floripa-narrado.mp4</pre></div></div><div class="step"><div class="b">9</div><div><h3>Render com luz real (opcional, GPU NVIDIA)</h3><p>O mesmo vídeo com o relevo e os prédios iluminados por <em>path tracing</em> no <strong>Mitsuba 3</strong>: sombras entre os prédios, volume de maquete e prédios subindo no ano deles. O motor desenha por cima o HUD, os cartões e os efeitos, como sempre. Leva ~45 min para 95 s de vídeo (o render normal, ~5 min). Detalhes: <a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse/blob/main/docs/RENDER-LUZ-REAL.md">docs/RENDER-LUZ-REAL.md</a>.</p><p><strong>Os dois formatos e o Blender</strong> (mesmo roteiro, mesmos cartões e efeitos; muda só o relevo e os prédios):</p><ul><li><strong>Padrão</strong> (deck.gl no Chrome): 0,07–0,11 s por quadro. Porto Alegre (95 s) em ~5 min, Florianópolis (6 min) em ~17 min. É o de todo vídeo e toda revisão.</li><li><strong>Luz real</strong> (Mitsuba + motor por cima): ~0,75–0,95 s por quadro. Porto Alegre em ~45 min, Florianópolis em ~3 h (estimado). Versão de destaque, depois do padrão aprovado.</li><li><strong>Blender</strong> (não usado): aqui roda só pelo processador, ~40 s por quadro. Porto Alegre levaria ~32 h e Florianópolis ~5 dias. Não há Blender oficial com GPU para Linux ARM64.</li></ul><pre><span class="k">.venv/bin/pip install</span> mitsuba==3.9.1 drjit==1.5.0 mapbox-earcut
+<span class="k">bash motor/render_luz.sh</span> cidades/floripa/cena cidades/floripa/final/floripa-mitsuba-video.mp4 64</pre></div></div></div></section><section id="roadmap"><div class="wrap"><span class="chip">Roadmap</span><h2>Próximos passos</h2><p class="sub">O que já existe e o que vem.</p><div class="phase"><div class="tag">Feito</div><div class="d"><strong>Porto Alegre e Florianópolis</strong><span>Motor com globo, linha do tempo, cartões com fonte, cheias, cercos, fortalezas, pontes e aterros.</span></div></div><div class="phase"><div class="tag">Novo</div><div class="d"><strong>Luz real com Mitsuba (GPU)</strong><span>Sombras e luz de maquete por path tracing. <a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse/blob/main/docs/RENDER-GPU-ALTERNATIVAS.md">Comparação medida: deck.gl × Blender × Mitsuba</a>.</span></div></div><div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Versão com imagens antigas</strong><span>Gravuras e fotos históricas em domínio público entrando junto dos eventos.</span></div></div><div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais cidades e skill</strong><span>Transformar o fluxo numa skill para fazer uma cidade nova só com a pesquisa.</span></div></div></div></section><footer><div class="wrap"><div class="pill">deck.gl</div><div class="pill">OpenStreetMap</div><div class="pill">Copernicus DEM</div><div class="pill">Playwright</div><p style="margin-top:18px">historia-timelapse · dados abertos, render local ·
+<a href="https://github.com/linnoff88-dev/arckhe-historia-timelapse">linnoff88-dev/historia-timelapse</a> ·
+<a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
+(function(){
+var KEY='historia-timelapse-theme'; // troque historia-timelapse pelo nome do projeto
+var b=document.body, t=document.getElementById('themeToggle');
+if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
+t.addEventListener('click',function(){
+var light=b.classList.toggle('light');
+t.textContent=light?'☀️':'🌙';
+localStorage.setItem(KEY, light?'light':'dark');
+});
+})();
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  })();
-</script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
