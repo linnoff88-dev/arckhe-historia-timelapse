@@ -83,4 +83,4 @@ Detalhes: comparação medida por cidade em [docs/RENDER-GPU-ALTERNATIVAS.md](do
 - `cidades/<id>/` — `config.json`, `dados/pesquisa/` (população, eventos, bairros, regimes, imagens), `roteiro.json`, `cena/`
 - Dados pesados (`dl/`, recortes, binários, vídeos) ficam fora do git e são regenerados pelos scripts.
 
-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-historia-timelapse
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-historia-timelapse/
